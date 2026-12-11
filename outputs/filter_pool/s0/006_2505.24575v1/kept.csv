@@ -1,0 +1,10 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,5,2410.12532,a23a02351d791db114546b13479c9c3e35e52753,MedAide: Information fusion and anatomy of medical intents via LLM-based agent collaboration,http://arxiv.org/abs/2410.12532,2024-10-16,seed
+2,16,2411.05227,e358261ccbbc28c252c5de16e3738b6d5942b63d,CHATTER: A Character Attribution Dataset for Narrative Understanding,http://arxiv.org/abs/2411.05227,2024-11-07,seed
+3,6,2504.09071,48b319242bbde9651b181470e74f462273ffe17b,Exploration of Plan-Guided Summarization for Narrative Texts: the Case of Small Language Models,http://arxiv.org/abs/2504.09071,2025-04-12,seed
+4,3,2401.07324,ff61aef2fef3a235bfaa123158a990c4f5f27d1a,Small LLMs Are Weak Tool Learners: A Multi-LLM Agent,http://arxiv.org/abs/2401.07324,2024-01-14,seed
+5,9,1809.07124,3feb79e8be23f0a9ef2beee964bfe4c36907dfc8,Pommerman: A Multi-Agent Playground,http://arxiv.org/abs/1809.07124,2018-09-19,seed
+6,8,2412.20138,e3dd4964c07c914a0ccca2e2f3ed6410f8a86a6a,TradingAgents: Multi-Agents LLM Financial Trading Framework,http://arxiv.org/abs/2412.20138,2024-12-28,seed
+7,43,2106.15550,340e2925099f5a05037eda6b251895a3b0560564,Unified Questioner Transformer for Descriptive Question Generation in Goal-Oriented Visual Dialogue,http://arxiv.org/abs/2106.15550,2021-06-29,seed
+8,69,1603.03011,7b96dfce6fb8ff94bee80730c20f7c701e299c40,Towards a Semantics-Aware Code Transformation Toolchain for Heterogeneous Systems,http://arxiv.org/abs/1603.03011,2016-03-09,seed
+9,1,1311.5108,08a71d16ccec159a8121949d3728ab27642f6104,A Methodology to Engineer and Validate Dynamic Multi-level Multi-agent Based Simulations,http://arxiv.org/abs/1311.5108,2012-06-04,seed

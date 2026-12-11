@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,0,2504.05181,ea9f2b40e15cf26943e16dcc3982b6168a31ec0b,Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval,http://arxiv.org/abs/2504.05181,2025-04-07,seed
+2,24,2412.13834,8518c5d276f25114b8733b56738b1c9c5771f3cf,Maybe you are looking for CroQS: Cross-modal Query Suggestion for Text-to-Image Retrieval,http://arxiv.org/abs/2412.13834,2024-12-18,seed
+3,11,2307.08803,63338c111870050ab8989d69c074f1d23a897804,Mixed-initiative Query Rewriting in Conversational Passage Retrieval,http://arxiv.org/abs/2307.08803,2023-07-17,seed
+4,69,2304.11095,65c0fcae2460b17a6b9f3a26ce583f481badf33c,Is Cross-Modal Information Retrieval Possible Without Training?,http://arxiv.org/abs/2304.11095,2023-04-20,seed
+5,44,2410.04350,0f1dc78331e78c090567e58c9aafdc0a62ff2368,TIS-DPO: Token-level Importance Sampling for Direct Preference Optimization With Estimated Weights,http://arxiv.org/abs/2410.04350,2024-10-06,seed
+6,61,2503.17876,c550fa19962962bb2e8df637a4ac198b7360e14d,Satisfactory Medical Consultation based on Terminology-Enhanced Information Retrieval and Emotional In-Context Learning,http://arxiv.org/abs/2503.17876,2025-03-22,seed
+7,54,2403.13468,e90f59c9b2c0b162fc08902fe38f9e9554fb676d,DESIRE-ME: Domain-Enhanced Supervised Information Retrieval Using Mixture-of-Experts,http://arxiv.org/abs/2403.13468,2024-03-20,seed
+8,33,1606.07660,c942361e346d6dfb60b55f1dd38510e4b3bca3a3,Deep Learning Relevance: Creating Relevant Information (as Opposed to Retrieving it),http://arxiv.org/abs/1606.07660,2016-06-24,seed
+9,43,2305.05973,82d226701ab9c829345809e95d3ec6b0b0791727,Synthetic Query Generation for Privacy-Preserving Deep Retrieval Systems using Differentially Private Language Models,http://arxiv.org/abs/2305.05973,2023-05-10,seed
+10,13,1606.04648,1bcc9a0d31075aa52b181f300cccb0ec18bae8fb,A Study of MatchPyramid Models on Ad-hoc Retrieval,http://arxiv.org/abs/1606.04648,2016-06-15,seed
+11,40,2303.11648,cb4d14b87a42be938947aa758a1afb1d8aa50e35,Improving Content Retrievability in Search with Controllable Query Generation,http://arxiv.org/abs/2303.11648,2023-03-21,seed
+12,76,2412.00657,3f34fe909313ce00bf61a3c69a369e0afab83650,Improving Vietnamese Legal Document Retrieval using Synthetic Data,http://arxiv.org/abs/2412.00657,2024-12-01,seed
+13,34,2307.00161,708bba8c97394a3882937423705601432817683b,"FFPDG: Fast, Fair and Private Data Generation",http://arxiv.org/abs/2307.00161,2023-06-30,seed
+14,16,1707.05409,06e7ba45e4def91c280360791031f2b24d9898e5,Neural Matching Models for Question Retrieval and Next Question Prediction in Conversation,http://arxiv.org/abs/1707.05409,2017-07-17,seed
+15,64,1401.6891,b2b92bae339b9e047f2abe87311c3c8b7658b99b,Unsupervised Visual and Textual Information Fusion in Multimedia Retrieval - A Graph-based Point of View,http://arxiv.org/abs/1401.6891,2014-01-27,seed
+16,4,2202.00373,9de4255f6cab1a3555b660c159e12ebd24671a19,Improving BERT-based Query-by-Document Retrieval with Multi-Task Optimization,http://arxiv.org/abs/2202.00373,2022-02-01,seed
+17,10,2404.07220,8f06a8cff762b5ce6337d3b617442c72a46374a4,Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retrievers,http://arxiv.org/abs/2404.07220,2024-03-22,seed
+18,73,2112.05662,60b5a1601b7d64bb656faed9ec07f6b00d6b06a1,Match Your Words! A Study of Lexical Matching in Neural Information Retrieval,http://arxiv.org/abs/2112.05662,2021-12-10,seed
+19,47,2407.20114,8f9904a1e657aeaa8255c23edd2bc45682027af2,FiCo-ITR: bridging fine-grained and coarse-grained image-text retrieval for comparative performance analysis,http://arxiv.org/abs/2407.20114,2024-07-29,seed
+20,3,1701.05311,dabe60e09c30422c7ca6853949aff4e0fffd353c,Collective Evolutionary Concept Distance Based Query Expansion for Effective Web Document Retrieval,http://arxiv.org/abs/1701.05311,2013-06-24,seed
+21,56,1601.04605,5a1906f2129a398d4276cbd9b9ce58da1ef21417,Dynamic Information Retrieval: Theoretical Framework and Application,http://arxiv.org/abs/1601.04605,2015-09-27,seed
+22,26,1707.06112,a4c34567626b119c3b267c24439a93a439a4dd35,Microblog Retrieval for Post-Disaster Relief: Applying and Comparing Neural IR Models,http://arxiv.org/abs/1707.06112,2017-07-19,seed
+23,38,2406.15126,ffeb4c933b81f06724379603e69e1b8f9cfbdb64,"On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey",http://arxiv.org/abs/2406.15126,2024-06-14,seed
+24,20,2407.19829,2ae422c1dfc170626143ca629a84633bf9dffe0b,Generative Retrieval with Preference Optimization for E-commerce Search,http://arxiv.org/abs/2407.19829,2024-07-29,seed
+25,29,2111.15645,a0aa9ff0a9eecab373d781401701e7fc0a7a7b34,Survey Descent: A Multipoint Generalization of Gradient Descent for Nonsmooth Optimization,http://arxiv.org/abs/2111.15645,2021-11-30,seed
+26,19,2407.12325,d61c38695f6dc5e83b97b87ee0fcab7a34b6f179,Optimizing Query Generation for Enhanced Document Retrieval in RAG,http://arxiv.org/abs/2407.12325,2024-07-17,seed
+27,45,2404.09473,75b0b2149a881d112917c07500ef7ed437e5a376,Exploring the Nexus Between Retrievability and Query Generation Strategies,http://arxiv.org/abs/2404.09473,2024-04-15,seed
+28,39,2412.03573,1241d2507bd7d95e493a381bcaa9f3fe58ec9ce7,Improving Tool Retrieval by Leveraging Large Language Models for Query Generation,http://arxiv.org/abs/2412.03573,2024-11-17,seed
+29,35,2406.06729,0136f3911fdb18da5fd61b96f162ed3e2160ccf5,Synthetic Query Generation using Large Language Models for Virtual Assistants,http://arxiv.org/abs/2406.06729,2024-06-10,seed
+30,14,2102.11903,e9aa703d07e945d3e59b86786bd01f721e54caa8,Neural ranking models for document retrieval,http://arxiv.org/abs/2102.11903,2021-02-23,seed

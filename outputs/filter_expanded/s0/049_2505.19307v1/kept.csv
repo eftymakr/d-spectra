@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,83,2305.18290,0d1c76d45afa012ded7ab741194baf142117c495,Direct Preference Optimization: Your Language Model is Secretly a Reward Model,http://arxiv.org/abs/2305.18290,2023-05-29,ref
+2,268,1704.08803,c7a59fc69aee480e53cd1f869bad4c83170d1328,Neural Ranking Models with Weak Supervision,http://arxiv.org/abs/1704.08803,2017-04-28,ref
+3,356,2503.15191,8c321c3a2cb7737d23014879096bd709b01e44c5,Optimizing Retrieval Strategies for Financial Question Answering Documents in Retrieval-Augmented Generation Systems,http://arxiv.org/abs/2503.15191,2025-03-19,citer
+4,178,2310.12036,f3460dc3ae5cfd41099d576a3bb77411e1fc2e3f,A General Theoretical Paradigm to Understand Learning from Human Preferences,http://arxiv.org/abs/2310.12036,2023-10-18,ref
+5,0,2504.05181,ea9f2b40e15cf26943e16dcc3982b6168a31ec0b,Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval,http://arxiv.org/abs/2504.05181,2025-04-07,seed
+6,132,2003.06713,f6e0164466e827112fd415afdc28ddf8e0eb1ba3,Document Ranking with a Pretrained Sequence-to-Sequence Model,http://arxiv.org/abs/2003.06713,2020-03-14,ref
+7,364,,8bd0bac933600ccae6d8ab31c465bfc6894daa45,Retrievability Bias Estimation Using Synthetically Generated Queries,https://www.semanticscholar.org/paper/8bd0bac933600ccae6d8ab31c465bfc6894daa45,2023-10-21,ref
+8,98,2104.08051,7b577ba0e4230b2ac58d297b3d2cfc3d2f1aaace,Optimizing Dense Retrieval Model Training with Hard Negatives,http://arxiv.org/abs/2104.08051,2021-04-16,ref
+9,116,2104.06967,4deed74a3eee7e629dce2b8ef1e437ca74b2e64a,Efficiently Teaching an Effective Dense Retriever with Balanced Topic Aware Sampling,http://arxiv.org/abs/2104.06967,2021-04-14,ref
+10,176,2402.13228,07038b2d2da9f1785a1e8e260a75c8215bd36ac7,Smaug: Fixing Failure Modes of Preference Optimisation with DPO-Positive,http://arxiv.org/abs/2402.13228,2024-02-20,ref
+11,441,2312.11229,0745d15cc1dc969f0e571fa099e5b7f57ede13a8,CaseGNN: Graph Neural Networks for Legal Case Retrieval with Text-Attributed Graphs,http://arxiv.org/abs/2312.11229,2023-12-18,citer
+12,378,2502.11181,53837c484316d4a826fb7f8338bb667f53c44c6b,Improving Scientific Document Retrieval with Concept Coverage-based Query Set Generation,http://arxiv.org/abs/2502.11181,2025-02-16,citer
+13,392,2501.13958,908d45b0d2b88ba72ee501c368eb618d29d61ce0,A Survey of Graph Retrieval-Augmented Generation for Customized Large Language Models,http://arxiv.org/abs/2501.13958,2025-01-21,citer
+14,445,,2af00c926ad96b9b27c4d3899d26262625a4d17c,CLosER: Conversational Legal Longformer with Expertise-Aware Passage Response Ranker for Long Contexts,https://www.semanticscholar.org/paper/2af00c926ad96b9b27c4d3899d26262625a4d17c,2023-10-21,citer
+15,165,2306.15222,70bc71200aabbab55bf0a3c749e324645c642940,Learning to Rank in Generative Retrieval,http://arxiv.org/abs/2306.15222,2023-06-27,ref
+16,113,2209.11755,e86009d9f9b1cdf083a48d087552bc4153784451,Promptagator: Few-shot Dense Retrieval From 8 Examples,http://arxiv.org/abs/2209.11755,2022-09-23,ref
+17,161,2112.09118,4f4a409f701f7552d45c46a5b0fea69dca6f8e84,Unsupervised Dense Information Retrieval with Contrastive Learning,http://arxiv.org/abs/2112.09118,2021-12-16,ref
+18,333,2503.11701,a5558a4a7d24d6083a26fe287fa2e2d2337114f0,A Survey of Direct Preference Optimization,http://arxiv.org/abs/2503.11701,2025-03-12,citer
+19,44,2410.04350,0f1dc78331e78c090567e58c9aafdc0a62ff2368,TIS-DPO: Token-level Importance Sampling for Direct Preference Optimization With Estimated Weights,http://arxiv.org/abs/2410.04350,2024-10-06,seed
+20,437,2405.11791,3f2f627b549702d2976bc688d3e38278d2c2f2ee,LEXA: Legal case retrieval via graph contrastive learning with contextualised LLM embeddings,http://arxiv.org/abs/2405.11791,2024-05-20,citer
+21,118,2206.10128,23af448f60ddbad785402055e96366b65464fa8f,Bridging the Gap Between Indexing and Retrieval for Differentiable Search Index with Query Generation,http://arxiv.org/abs/2206.10128,2022-06-21,ref
+22,40,2303.11648,cb4d14b87a42be938947aa758a1afb1d8aa50e35,Improving Content Retrievability in Search with Controllable Query Generation,http://arxiv.org/abs/2303.11648,2023-03-21,seed
+23,239,2102.07662,494e730f73035376736b36cecf2023ea6deb3cbe,Overview of the TREC 2020 Deep Learning Track,http://arxiv.org/abs/2102.07662,2021-02-15,ref
+24,206,2201.04458,c5c053e3ddc969ed42e566b8dfe47ee4b872b2a8,Diagnosing BERT with Retrieval Heuristics,http://arxiv.org/abs/2201.04458,2020-03-17,ref
+25,457,2504.08231,e6e620215fd03d9c77cfdf1a76ba4eed477a8d5d,Out of Style: RAG's Fragility to Linguistic Variation,http://arxiv.org/abs/2504.08231,2025-04-11,citer
+26,89,1901.04085,85e07116316e686bf787114ba10ca60f4ea7c5b2,Passage Re-ranking with BERT,http://arxiv.org/abs/1901.04085,2019-01-13,ref
+27,170,2006.15498,a90548155c28085ac4cd7f502ab6be09562ebcd7,RepBERT: Contextualized Text Embeddings for First-Stage Retrieval,http://arxiv.org/abs/2006.15498,2020-06-28,ref
+28,354,1707.00189,e8bd38a75c12659b4aeb31e2f7199fcc5f591dfd,Content-Based Weak Supervision for Ad-Hoc Re-Ranking,http://arxiv.org/abs/1707.00189,2017-07-01,ref
+29,237,2204.02311,094ff971d6a8b8ff870946c9b3ce5aa173617bfb,PaLM: Scaling Language Modeling with Pathways,http://arxiv.org/abs/2204.02311,2022-04-05,ref
+30,438,2403.17473,24037ed50294d5f2f62df56b640589233f4367ee,Document Set Expansion with Positive-Unlabeled Learning Using Intractable Density Estimation,http://arxiv.org/abs/2403.17473,2024-03-26,citer

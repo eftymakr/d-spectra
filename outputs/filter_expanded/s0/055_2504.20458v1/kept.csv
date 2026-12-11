@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,5,2310.20109,f7ea50dea238913894dde804d696f22b13c7cbdf,Multi-Objective Intrinsic Reward Learning for Conversational Recommender Systems,http://arxiv.org/abs/2310.20109,2023-10-31,seed
+2,407,,f1db003cba70a0fb31b9354e5222241a0ea50323,Graph-based dynamic attribute clipping for conversational recommendation,https://www.semanticscholar.org/paper/f1db003cba70a0fb31b9354e5222241a0ea50323,2024-05-10,citer
+3,484,2503.11924,4b88592493c207e6d4495500df1fcd0639c3ac67,REGEN: A Dataset and Benchmarks with Natural Language Critiques and Narratives,http://arxiv.org/abs/2503.11924,2025-03-14,citer
+4,418,2209.06129,9cacab8d9f7275523df388426981f03477baf0e0,Hierarchical Conversational Preference Elicitation with Bandit Feedback,http://arxiv.org/abs/2209.06129,2022-09-06,citer
+5,431,2211.02848,5b1a4ad14662be9e48e3b4cf67a4b43adbe9eee1,Aligning Recommendation and Conversation via Dual Imitation,http://arxiv.org/abs/2211.02848,2022-11-05,citer
+6,106,2412.02415,c76ad046268e78a56a1793e2efd3c9d9aedbbc6d,Knowledge-Enhanced Conversational Recommendation via Transformer-Based Sequential Modeling,http://arxiv.org/abs/2412.02415,2024-07-12,seed
+7,422,,0056038b89647afcee84226adf19feb1023a54c0,Learning to Infer User Implicit Preference in Conversational Recommendation,https://www.semanticscholar.org/paper/0056038b89647afcee84226adf19feb1023a54c0,2022-07-06,ref
+8,419,2208.14614,8c1a9f5e279c1c2c95c5a80a0e76fceae718fb85,Rethinking Conversational Recommendations: Is Decision Tree All You Need?,http://arxiv.org/abs/2208.14614,2022-08-31,citer
+9,415,2302.06656,3561b5b7a1982740c7127b8d2ab14d7e07c9c0cd,Enhancing User Personalization in Conversational Recommenders,http://arxiv.org/abs/2302.06656,2023-02-13,citer
+10,372,,b3fceb8807367ca2c6e454749708470061c9ee5c,Multi-Interest Multi-Round Conversational Recommendation System with Fuzzy Feedback Based User Simulator,https://www.semanticscholar.org/paper/b3fceb8807367ca2c6e454749708470061c9ee5c,2023-08-24,citer
+11,369,2408.06809,6cbbe20c5a78de6ee27cd254f6695e5daf0ce553,Reformulating Conversational Recommender Systems as Tri-Phase Offline Policy Learning,http://arxiv.org/abs/2408.06809,2024-08-13,citer
+12,368,,bdb696958887126f4666c0a8271076dda0b33e6e,Augmentation with Neighboring Information for Conversational Recommendation,https://www.semanticscholar.org/paper/bdb696958887126f4666c0a8271076dda0b33e6e,2025-01-17,citer
+13,155,,33e0fe2d4cf01b16da89ab0c180cdcbf37b3be17,Adapting User Preference to Online Feedback in Multi-round Conversational Recommendation,https://www.semanticscholar.org/paper/33e0fe2d4cf01b16da89ab0c180cdcbf37b3be17,2021-03-08,ref
+14,361,,bb5dec8581cf5ffdc2c473ca288586a950603580,DeepCPR: Deep Path Reasoning Using Sequence of User-Preferred Attributes for Conversational Recommendation,https://www.semanticscholar.org/paper/bb5dec8581cf5ffdc2c473ca288586a950603580,2023-07-25,citer
+15,360,2504.10921,d15d9647c214722c34578807f5a0d08ce3b7f25e,MSCRS: Multi-modal Semantic Graph Prompt Learning Framework for Conversational Recommender Systems,http://arxiv.org/abs/2504.10921,2025-04-15,citer
+16,115,2002.09102,1abe8ff4bd56c93b3c6c560783e1949d104546e9,Estimation-Action-Reflection: Towards Deep Interaction Between Conversational and Recommender Systems,http://arxiv.org/abs/2002.09102,2020-01-20,ref
+17,268,,a61c5ab2503fb1d2e9efdd30a66a18966f1853f2,Latent Linear Critiquing for Conversational Recommender Systems,https://www.semanticscholar.org/paper/a61c5ab2503fb1d2e9efdd30a66a18966f1853f2,2020-04-19,ref
+18,40,2309.10691,12b233752c7097ea6525622bed238ae2d2193c5a,MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback,http://arxiv.org/abs/2309.10691,2023-09-19,seed
+19,132,2004.00646,1eb747ce0431f6f9c3a97fcea6f7b235191c3813,A Survey on Conversational Recommender Systems,http://arxiv.org/abs/2004.00646,2020-04-01,ref
+20,375,2306.04487,3eb9879355059f19a2d07e862e54699b278328e5,Vague Preference Policy Learning for Conversational Recommendation,http://arxiv.org/abs/2306.04487,2023-06-07,citer
+21,101,2112.05197,d37992505c37252285345e3b08109db17d1f2775,Self-Supervised Bot Play for Conversational Recommendation with Justifications,http://arxiv.org/abs/2112.05197,2021-12-09,seed
+22,408,,b28c935ab85f10cbabafd155c5f3fc143b74bd06,UCRI: A Unified Conversational Recommender System Based on Item-Guided Conditional Generation,https://www.semanticscholar.org/paper/b28c935ab85f10cbabafd155c5f3fc143b74bd06,2024-01-01,citer
+23,397,2305.07961,0f2d11ac3202997b914efafaedb56b564ff9d3a7,Leveraging Large Language Models in Conversational Recommender Systems,http://arxiv.org/abs/2305.07961,2023-05-13,citer
+24,367,2504.17427,8c7754e4a74122e463b2d20945ae32afa1dfc97e,Beyond Whole Dialogue Modeling: Contextual Disentanglement for Conversational Recommendation,http://arxiv.org/abs/2504.17427,2025-04-24,citer
+25,93,2304.09093,be1962ea7f3c504a6271af3d165661c83c6a43ac,Improving Items and Contexts Understanding with Descriptive Graph for Conversational Recommendation,http://arxiv.org/abs/2304.09093,2023-04-11,seed
+26,424,2206.14468,6938a8e90ea49bc5c16caa4ce8ea610e29bac868,Minimalist and High-performance Conversational Recommendation with Uncertainty Estimation for User Preference,http://arxiv.org/abs/2206.14468,2022-06-29,citer
+27,27,2310.14609,336495b66d12b74786696fefbc460bda1464523c,Long Short-Term Planning for Conversational Recommendation Systems,http://arxiv.org/abs/2310.14609,2023-10-23,seed
+28,129,2007.00194,d8c674374546bb7fd4599e4619dcef75f3a594c3,Interactive Path Reasoning on Graph for Conversational Recommendation,http://arxiv.org/abs/2007.00194,2020-07-01,ref
+29,82,2005.12979,8da96c82c9618782fe427b466120ec2c12ef1f93,Seamlessly Unifying Attributes and Items: Conversational Recommendation for Cold-start Users,http://arxiv.org/abs/2005.12979,2020-05-23,seed
+30,449,2411.16646,b6b7a7fe30623f06a627d3ddbe34f40cb96a982f,Self-Generated Critiques Boost Reward Modeling for Language Models,http://arxiv.org/abs/2411.16646,2024-11-25,citer

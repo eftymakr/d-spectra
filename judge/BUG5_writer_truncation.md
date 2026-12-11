@@ -22,9 +22,17 @@ the judged `intro.md` files end mid-sentence; held-out introductions average 385
   reports with complete GPT-4.1-mini reports. Model strength and truncation are confounded there.
 - Not affected: every retrieval result (recall, AUC, capacity experiments), the selection lists,
   DeepScholar-base's own reports and cost logs (Mateo's wrapper), the GPT-4.1-mini reports.
-- The earlier note that our rerun of DeepScholar-base's lists scored lower claim coverage than
-  Mateo's own reports (0.33 against 0.61, attributed to "a different writer version") is probably
-  this bug.
+- Correction (11-29): an earlier version of this note guessed that the bug explains the gap in
+  claim coverage between Mateo's own reports (0.33) and our rerun of the same lists (0.61). It does
+  not: the corrected rerun scores 0.608 against 0.609 for the truncated one.
+
+## Result of the corrected run (11-29; results/judged_fix, results doc section 3.25)
+Seed 0, 43 held-out queries, same local Llama-70B judge. Nugget coverage: baseline rerun 0.052, the
+six methods 0.048-0.071 (every Holm p = 1.0), oracle 0.144 (+0.091 over the baseline, 15 wins / 2
+losses, Holm p = 0.005; on the truncated reports +0.046, Holm 0.087). Reference coverage is above
+the baseline for every graph method (+0.074 to +0.103). So the tie between the methods and the
+baseline holds on complete reports, and the oracle now separates: the earlier reading that this
+judge cannot resolve retrieval differences is withdrawn.
 
 ## Fix and rerun
 - `run_writer.py` now passes each stage model explicitly with max_tokens 10,000 and asserts it.

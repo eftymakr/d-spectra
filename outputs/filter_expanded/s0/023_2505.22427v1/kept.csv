@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,50,2305.15883,90d61404fcfc6d7585adbc061a824c1c8cc22309,RC-BEVFusion: A Plug-In Module for Radar-Camera Bird's Eye View Feature Fusion,http://arxiv.org/abs/2305.15883,2023-05-25,seed
+2,10,2309.00787,dd83bef80ecc1769583571d350d028594f2ab09f,Online Targetless Radar-Camera Extrinsic Calibration Based on the Common Features of Radar and Camera,http://arxiv.org/abs/2309.00787,2023-08-28,seed
+3,351,2504.16368,9b501c90cddea40408f5bceb83ec35bf3c16bc02,RCAlign: Revisiting Radar Camera Alignment by Contrastive Learning for 3D Object Detection,http://arxiv.org/abs/2504.16368,2025-04-23,citer
+4,393,2509.05785,8637b6c1052afa90c888f45a3a57e1df107a430a,CRAB: Camera-Radar Fusion for Reducing Depth Ambiguity in Backward Projection Based View Transformation,http://arxiv.org/abs/2509.05785,2025-05-19,citer
+5,31,2404.16548,28e27b0085b0184f12422e5c97ec43eceeedc6f1,Cross-Domain Spatial Matching for Camera and Radar Sensor Data Fusion in Autonomous Vehicle Perception System,http://arxiv.org/abs/2404.16548,2024-04-25,seed
+6,185,2106.02778,e4aef4816ea7de92889dcd8e8af88c1d7058dfbe,Radar-Camera Pixel Depth Association for Depth Completion,http://arxiv.org/abs/2106.02778,2021-06-01,ref
+7,272,2403.07746,9816cec785d45d45b0fcd10a291e5c79b08a0d7e,"Unleashing HyDRa: Hybrid Fusion, Depth Consistency and Radar for Unified 3D Perception",http://arxiv.org/abs/2403.07746,2024-03-12,ref
+8,398,,98ff50ddee85a1b936c4397d9ce1107a14b20a9b,ROME: Radar Sparsity Improvement and Omnimodal Enhancement for 3D Object Detection in Bird’s Eye Views,https://www.semanticscholar.org/paper/98ff50ddee85a1b936c4397d9ce1107a14b20a9b,2025-04-06,citer
+9,45,2410.19872,c5bc8bf367532092e35cf1573c68d01bc76b7518,Radar and Camera Fusion for Object Detection and Tracking: A Comprehensive Survey,http://arxiv.org/abs/2410.19872,2024-10-24,seed
+10,360,,d2745dfb48594ed2b1f74b583893c2106ce55006,RVIFNet: Radar–Visual Information Fusion Network for All-Weather Vehicle Perception in Roadside Monitoring Scenarios,https://www.semanticscholar.org/paper/d2745dfb48594ed2b1f74b583893c2106ce55006,2024-12-01,citer
+11,23,2211.01871,d0d55c93f802fbd32f9c659807c4ae98b9c17a62,Spatiotemporal Calibration of 3-D Millimetre-Wavelength Radar-Camera Pairs,http://arxiv.org/abs/2211.01871,2022-11-03,seed
+12,34,2404.03015,33b0fccb09d849c9a676b50441242c562fe6a6a4,DPFT: Dual Perspective Fusion Transformer for Camera-Radar-Based Object Detection,http://arxiv.org/abs/2404.03015,2024-04-03,seed
+13,32,2103.07505,3aa50fb06e3cc1ace654c6bd81a0a6649a5085c6,A Continuous-Time Approach for 3D Radar-to-Camera Extrinsic Calibration,http://arxiv.org/abs/2103.07505,2021-03-12,seed
+14,101,2011.04841,a7c88d4d3b6ebd0c69625053921730001f2c2a15,CenterFusion: Center-based Radar and Camera Fusion for 3D Object Detection,http://arxiv.org/abs/2011.04841,2020-11-10,ref
+15,284,2009.08428,2e8fd178c02a364d0e7bed6b2f0b101e725d811a,Radar-Camera Sensor Fusion for Joint Object Detection and Distance Estimation in Autonomous Vehicles,http://arxiv.org/abs/2009.08428,2020-09-17,ref
+16,19,1903.11027,9e475a514f54665478aac6038c262e5a6bac5e64,nuScenes: A Multimodal Dataset for Autonomous Driving,http://arxiv.org/abs/1903.11027,2019-03-26,seed
+17,55,2502.13071,2f852cc3e8da98e7c918ed122fd05ca22c8524e7,RobuRCDet: Enhancing Robustness of Radar-Camera Fusion in Bird's Eye View for 3D Object Detection,http://arxiv.org/abs/2502.13071,2025-02-18,seed
+18,4,1904.08743,e7ae8175bb9909d63ad28976f8bbeab570be3ea5,Targetless Rotational Auto-Calibration of Radar and Camera for Intelligent Transportation Systems,http://arxiv.org/abs/1904.08743,2019-04-18,seed
+19,13,2307.15264,409847f0017d96e85d323142d71895dd797c468b,3D Radar and Camera Co-Calibration: A flexible and Accurate Method for Target-based Extrinsic Calibration,http://arxiv.org/abs/2307.15264,2023-05-01,seed
+20,126,,4d4dbbcf27d991aeab43dafb82a105bb5512b799,"An Extrinsic Calibration Tool for Radar, Camera and Lidar",https://www.semanticscholar.org/paper/4d4dbbcf27d991aeab43dafb82a105bb5512b799,2019-05-01,ref
+21,270,,46c28f698576b7fd61e683d75f48821abeb33119,Pedestrian Detection Based on Fusion of Millimeter Wave Radar and Vision,https://www.semanticscholar.org/paper/46c28f698576b7fd61e683d75f48821abeb33119,2018-08-18,ref
+22,231,2211.09445,8656a666e64f6d7dc5b48d6cff3ed8ac6f33602f,aiMotive Dataset: A Multimodal Dataset for Robust Autonomous Driving with Long-Range Perception,http://arxiv.org/abs/2211.09445,2022-11-17,ref
+23,263,2208.03849,516b864728568b21a9f535d2d3852328b0393081,RadSegNet: A Reliable Approach to Radar Camera Fusion,http://arxiv.org/abs/2208.03849,2022-08-08,ref
+24,236,,90d807f4e4999443ce9910ba451675f3b9ce4ba0,Spatiotemporal Multisensor Calibration via Gaussian Processes Moving Target Tracking,https://www.semanticscholar.org/paper/90d807f4e4999443ce9910ba451675f3b9ce4ba0,2021-03-26,ref
+25,408,2406.00714,d2ad1fe8459325329c706f19dd81045521b95bc8,A Survey of Deep Learning Based Radar and Vision Fusion for 3D Object Detection in Autonomous Driving,http://arxiv.org/abs/2406.00714,2024-06-02,citer
+26,40,2411.10293,79f8867c5dc08bef559410eedfa8a52adecf2bc8,RETR: Multi-View Radar Detection Transformer for Indoor Perception,http://arxiv.org/abs/2411.10293,2024-11-15,seed
+27,469,,b4ab96f16fa56db97bcfeae6c1c2fbec1b48a6e9,ST-MVDNet++: Improve Vehicle Detection with Lidar-Radar Geometrical Augmentation via Self-Training,https://www.semanticscholar.org/paper/b4ab96f16fa56db97bcfeae6c1c2fbec1b48a6e9,2023-06-04,citer
+28,384,2305.01135,e42e485df83cb3481d17ddc2ddebf8a06d8fd514,A New Wave in Robotics: Survey on Recent MmWave Radar Applications in Robotics,http://arxiv.org/abs/2305.01135,2023-05-02,citer
+29,118,1911.10150,8648f59b62dda3900d597e944abe8af51a18f665,PointPainting: Sequential Fusion for 3D Object Detection,http://arxiv.org/abs/1911.10150,2019-11-22,ref
+30,230,,fd0f0607ad6ea49c4dc886a08ea19afa1a2be3eb,Robust Target Recognition and Tracking of Self-Driving Cars With Radar and Camera Information Fusion Under Severe Weather Conditions,https://www.semanticscholar.org/paper/fd0f0607ad6ea49c4dc886a08ea19afa1a2be3eb,2021-02-24,ref

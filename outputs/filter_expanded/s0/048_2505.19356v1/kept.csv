@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,412,2402.15059,c74e7d696e0fc1a0cab14787a02808e301d0e0ba,ColBERT-XM: A Modular Multi-Vector Representation Model for Zero-Shot Multilingual Information Retrieval,http://arxiv.org/abs/2402.15059,2024-02-23,citer
+2,250,2107.11976,152d380c07a0206e74f1474d98579266cf7e9b47,One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval,http://arxiv.org/abs/2107.11976,2021-07-26,ref
+3,206,2112.09118,4f4a409f701f7552d45c46a5b0fea69dca6f8e84,Unsupervised Dense Information Retrieval with Contrastive Learning,http://arxiv.org/abs/2112.09118,2021-12-16,ref
+4,38,2408.11942,d241497fa7f3d3d4fba8834006970e33d6af7cfd,What are the limits of cross-lingual dense passage retrieval for low-resource languages?,http://arxiv.org/abs/2408.11942,2024-08-21,seed
+5,364,2403.13737,7bf024694ee3d55465538f6c238179b401fd81b8,EthioLLM: Multilingual Large Language Models for Ethiopian Languages with Task Evaluation,http://arxiv.org/abs/2403.13737,2024-03-20,citer
+6,43,2108.06279,26f23cdd302b20cdbc127b9b679b9b94b2badfc8,On Single and Multiple Representations in Dense Passage Retrieval,http://arxiv.org/abs/2108.06279,2021-08-13,seed
+7,63,2201.08471,d1ccffb8eb1b7a99cd586723074b82fa5399bdd2,Transfer Learning Approaches for Building Cross-Language Dense Retrieval Models,http://arxiv.org/abs/2201.08471,2022-01-20,seed
+8,105,2004.12832,60b8ad6177230ad5402af409a6edb5af441baeb4,ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT,http://arxiv.org/abs/2004.12832,2020-04-27,ref
+9,44,2301.12566,fe6fa381e6b826c8411d5c4e6d717f0e4ef23755,Improving Cross-lingual Information Retrieval on Low-Resource Languages via Optimal Transport Distillation,http://arxiv.org/abs/2301.12566,2023-01-29,seed
+10,113,2007.00808,c9b8593db099869fe7254aa1fa53f3c9073b0176,Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval,http://arxiv.org/abs/2007.00808,2020-07-01,ref
+11,132,2108.13897,972808b92159a782f5ca1c1ab3a8ed3867acfb2d,mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset,http://arxiv.org/abs/2108.13897,2021-08-31,ref
+12,353,2205.09707,8bff647e74028bbaccdcf3e8f42f8d649ecd4cdf,PLAID: An Efficient Engine for Late Interaction Retrieval,http://arxiv.org/abs/2205.09707,2022-05-19,ref
+13,401,,8282c6b141c335fc144818f20d86e68800691a01,"Reproducibility, Replicability, and Insights into Dense Multi-Representation Retrieval Models: from ColBERT to Col*",https://www.semanticscholar.org/paper/8282c6b141c335fc144818f20d86e68800691a01,2023-07-18,citer
+14,371,2505.07166,1222e750626d257fe661d3eb6fcdd257d99514ff,Pre-training vs. Fine-tuning: A Reproducibility Study on Dense Retrieval Knowledge Acquisition,http://arxiv.org/abs/2505.07166,2025-05-12,citer
+15,64,2304.00114,0f35b77f69f16849d0b3e4eec8fec4ac6a53e49f,Dense Sparse Retrieval: Using Sparse Language Models for Inference Efficient Dense Retrieval,http://arxiv.org/abs/2304.00114,2023-03-31,seed
+16,243,2010.12309,455cdafd55a5b5ddefa029bf97801327e142646d,A Survey on Recent Approaches for Natural Language Processing in Low-Resource Scenarios,http://arxiv.org/abs/2010.12309,2020-10-23,ref
+17,26,2107.03844,906e8bae5249b8581ed5ae558494bf6b87911ff8,A Review of Bangla Natural Language Processing Tasks and the Utility of Transformer Models,http://arxiv.org/abs/2107.03844,2021-07-08,seed
+18,233,1903.06902,47354d4d1915ae3d286d401005ba8a44af7d1fa5,A Deep Look into Neural Ranking Models for Information Retrieval,http://arxiv.org/abs/1903.06902,2019-03-16,ref
+19,402,2406.15948,e03648463405a77515c6af6cae4947a029b465ae,Teaching LLMs to Abstain across Languages via Multilingual Feedback,http://arxiv.org/abs/2406.15948,2024-06-22,citer
+20,320,1910.11856,fd6bc84144c2d77068bf3f077cb509d539f5f8e2,On the Cross-lingual Transferability of Monolingual Representations,http://arxiv.org/abs/1910.11856,2019-10-25,ref
+21,118,1711.08611,d51ed05fd05b9d222427a05a87ed88217447b44f,A Deep Relevance Matching Model for Ad-hoc Retrieval,http://arxiv.org/abs/1711.08611,2016-10-24,ref
+22,420,2305.03950,2157a00d97636599f4b6060e43d81d8d50b8c7f5,Augmenting Passage Representations with Query Generation for Enhanced Cross-Lingual Dense Retrieval,http://arxiv.org/abs/2305.03950,2023-05-06,ref
+23,94,2103.08052,5e8da0a332906a2cc5262483ddc27eb9b792dbaf,Crowdsourced Phrase-Based Tokenization for Low-Resourced Neural Machine Translation: The Case of Fon Language,http://arxiv.org/abs/2103.08052,2021-03-14,seed
+24,338,2305.15115,efaedc173a0e8cafa6c24c3d799e2e4e9a21d340,Semantic-Enhanced Differentiable Search Index Inspired by Learning Strategies,http://arxiv.org/abs/2305.15115,2023-05-24,ref
+25,189,2010.02666,102f40abbd5f64a0f7c341ceaf8af4fb536e35f8,Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation,http://arxiv.org/abs/2010.02666,2020-10-06,ref
+26,60,2212.10448,1cbda360984107cdaaf04ffbdc0617998fff94cf,Parameter-efficient Zero-shot Transfer for Cross-Language Dense Retrieval with Adapters,http://arxiv.org/abs/2212.10448,2022-12-20,seed
+27,370,2305.06897,481d29cc4cd7d5d41faed2c3a84bbb19ebc5b027,AfriQA: Cross-lingual Open-Retrieval Question Answering for African Languages,http://arxiv.org/abs/2305.06897,2023-05-11,citer
+28,127,2112.07899,9f2cf7b35224aad3a8d261e4456fe2d65a5f5d3e,Large Dual Encoders Are Generalizable Retrievers,http://arxiv.org/abs/2112.07899,2021-12-15,ref
+29,226,2004.07180,a3e4ceb42cbcd2c807d53aff90a8cb1f5ee3f031,SPECTER: Document-level Representation Learning using Citation-informed Transformers,http://arxiv.org/abs/2004.07180,2020-04-15,ref
+30,399,2402.10712,9f1b3fdf2af592c850b7e50c0022cb7cce2ae103,An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference,http://arxiv.org/abs/2402.10712,2024-02-16,citer

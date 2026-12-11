@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,443,,429031ed6276865068037e34904118e3e1b7ca02,Emergent Compositional Concept Communication through Mutual Information in Multi-Agent Teams,https://www.semanticscholar.org/paper/429031ed6276865068037e34904118e3e1b7ca02,2023-05-30,citer
+2,355,,44e027aa6ebdec1d5ee460538dd4ce33526ea297,TMAC: a Transformer-based partially observable multi-agent communication method,https://www.semanticscholar.org/paper/44e027aa6ebdec1d5ee460538dd4ce33526ea297,2025-04-04,citer
+3,118,1910.13461,395de0bd3837fdf4b4b5e5f04835bcc69c279481,"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",http://arxiv.org/abs/1910.13461,2019-10-29,ref
+4,166,1908.08960,af93e1accba69994cdc36254ef93584af307fd8a,Neural Text Summarization: A Critical Evaluation,http://arxiv.org/abs/1908.08960,2019-08-23,ref
+5,123,1409.0473,fa72afa9b2cbc8f0d7b05d52548906610ffbb9c5,Neural Machine Translation by Jointly Learning to Align and Translate,http://arxiv.org/abs/1409.0473,2014-09-01,ref
+6,3,2401.07324,ff61aef2fef3a235bfaa123158a990c4f5f27d1a,Small LLMs Are Weak Tool Learners: A Multi-LLM Agent,http://arxiv.org/abs/2401.07324,2024-01-14,seed
+7,455,2210.06274,c42910a684d321ed533f6c1ba1b8b7c93ac9d12b,Centralized Training with Hybrid Execution in Multi-Agent Reinforcement Learning,http://arxiv.org/abs/2210.06274,2022-10-12,citer
+8,165,2109.07958,77d956cdab4508d569ae5741549b78e715fd0749,TruthfulQA: Measuring How Models Mimic Human Falsehoods,http://arxiv.org/abs/2109.07958,2021-09-08,ref
+9,69,1603.03011,7b96dfce6fb8ff94bee80730c20f7c701e299c40,Towards a Semantics-Aware Code Transformation Toolchain for Heterogeneous Systems,http://arxiv.org/abs/1603.03011,2016-03-09,seed
+10,99,1312.5602,2319a491378867c7049b3da055c5df60e1671158,Playing Atari with Deep Reinforcement Learning,http://arxiv.org/abs/1312.5602,2013-12-19,ref
+11,92,1803.11485,ffc211476f2e40e79466ffc198c919a97da3bb76,QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning,http://arxiv.org/abs/1803.11485,2018-03-30,ref
+12,1,1311.5108,08a71d16ccec159a8121949d3728ab27642f6104,A Methodology to Engineer and Validate Dynamic Multi-level Multi-agent Based Simulations,http://arxiv.org/abs/1311.5108,2012-06-04,seed
+13,6,2504.09071,48b319242bbde9651b181470e74f462273ffe17b,Exploration of Plan-Guided Summarization for Narrative Texts: the Case of Small Language Models,http://arxiv.org/abs/2504.09071,2025-04-12,seed
+14,16,2411.05227,e358261ccbbc28c252c5de16e3738b6d5942b63d,CHATTER: A Character Attribution Dataset for Narrative Understanding,http://arxiv.org/abs/2411.05227,2024-11-07,seed
+15,52,2009.04508,3e38357f2ed6eeabd5d3c518ed90586427f1d2e3,Narrative Maps,http://arxiv.org/abs/2009.04508,2020-09-09,seed
+16,429,,aeef9ae0c7e9022d4f1a6a49fa9cec62bbead84e,Accelerating Multi-Agent DDPG on CPU-FPGA Heterogeneous Platform,https://www.semanticscholar.org/paper/aeef9ae0c7e9022d4f1a6a49fa9cec62bbead84e,2023-09-25,citer
+17,149,2203.11171,5f19ae1135a9500940978104ec15a5b8751bc7d2,Self-Consistency Improves Chain of Thought Reasoning in Language Models,http://arxiv.org/abs/2203.11171,2022-03-21,ref
+18,430,2309.06021,24cb88f735558faad8377ae901cd2bd482e21c1c,Emergent Communication in Multi-Agent Reinforcement Learning for Future Wireless Networks,http://arxiv.org/abs/2309.06021,2023-09-12,citer
+19,142,2106.09685,a8ca46b171467ceb2d7652fbfb67fe701ad86092,LoRA: Low-Rank Adaptation of Large Language Models,http://arxiv.org/abs/2106.09685,2021-06-17,ref
+20,280,1901.03887,664baaa4ae6685a5748f3ff2336c6d6744ca44fb,Improving coordination in small-scale multi-agent deep reinforcement learning through memory-driven communication,http://arxiv.org/abs/1901.03887,2019-01-12,ref
+21,88,2005.14165,90abbc2cf38462b954ae1b772fac9532e2ccd8b0,Language Models are Few-Shot Learners,http://arxiv.org/abs/2005.14165,2020-05-28,ref
+22,126,1911.10715,e5b6919ea708977f59b2992055a1546155a1445b,Multi-Agent Game Abstraction via Graph Attention Neural Network,http://arxiv.org/abs/1911.10715,2019-11-25,ref
+23,8,2412.20138,e3dd4964c07c914a0ccca2e2f3ed6410f8a86a6a,TradingAgents: Multi-Agents LLM Financial Trading Framework,http://arxiv.org/abs/2412.20138,2024-12-28,seed
+24,162,,455afd748e8834ef521e4b67c7c056d3c33429e2,Hierarchical Attention Networks for Document Classification,https://www.semanticscholar.org/paper/455afd748e8834ef521e4b67c7c056d3c33429e2,2016-06-13,ref
+25,373,2502.19717,3e00ce67e42215dd85fdbc1b881debdd1571889f,Exponential Topology-enabled Scalable Communication in Multi-agent Reinforcement Learning,http://arxiv.org/abs/2502.19717,2025-02-27,citer
+26,152,2003.08839,3f5f13c6f5c659754086a7faa51d6bc60f577cd1,Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning,http://arxiv.org/abs/2003.08839,2020-03-19,ref
+27,203,,d4168c0480bc8e060599fe954de9be1007529c93,hdbscan: Hierarchical density based clustering,https://www.semanticscholar.org/paper/d4168c0480bc8e060599fe954de9be1007529c93,2017-03-21,ref
+28,367,2503.02256,2f53d84ee93baa63eecf82497bb17cbd9820b4fe,Multi-Robot Data-Free Continual Communicative Learning (CCL) from Black-Box Visual Place Recognition Models,http://arxiv.org/abs/2503.02256,2025-03-04,citer
+29,132,1703.04908,5d2f5c2dc11c18c0d45203e2b980fe375a56d774,Emergence of Grounded Compositional Language in Multi-Agent Populations,http://arxiv.org/abs/1703.04908,2017-03-15,ref
+30,9,1809.07124,3feb79e8be23f0a9ef2beee964bfe4c36907dfc8,Pommerman: A Multi-Agent Playground,http://arxiv.org/abs/1809.07124,2018-09-19,seed

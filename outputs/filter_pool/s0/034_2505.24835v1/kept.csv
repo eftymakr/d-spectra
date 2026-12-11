@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,53,2005.12496,431f6c6fbce87e643c40e366252dbd7ea35ebce1,Improving Regression Uncertainty Estimates with an Empirical Prior,http://arxiv.org/abs/2005.12496,2020-05-26,seed
+2,60,2503.06928,7d4a6b0e88ae88608b589288de00f0dd60c18794,FinTSBridge: A New Evaluation Suite for Real-world Financial Prediction with Advanced Time Series Models,http://arxiv.org/abs/2503.06928,2025-03-10,seed
+3,17,2406.05239,48df1dedb5096f48ebaa7d6a36609d464c3d0163,Risk-Aware Finite-Horizon Social Optimal Control of Mean-Field Coupled Linear-Quadratic Subsystems,http://arxiv.org/abs/2406.05239,2024-06-07,seed
+4,24,2406.06453,5f27149df9a67b32c8200a8dab9b6a75eebb8015,"Time Series Analysis: yesterday, today, tomorrow",http://arxiv.org/abs/2406.06453,2024-06-10,seed
+5,112,2502.18410,2e3f796b7c9675e9878d4f41556339c138400bb3,TSKANMixer: Kolmogorov-Arnold Networks with MLP-Mixer Model for Time Series Forecasting,http://arxiv.org/abs/2502.18410,2025-02-25,seed
+6,47,1801.08007,a9e80c8a37d7e4cbd1d4f9b2bf42cfcd4c83e611,Financial density forecasts: A comprehensive comparison of risk-neutral and historical schemes,http://arxiv.org/abs/1801.08007,2018-01-24,seed
+7,106,2407.02641,7d4b412399f89c9cd66cffc4ab811b74172dcc63,Learning Graph Structures and Uncertainty for Accurate and Calibrated Time-series Forecasting,http://arxiv.org/abs/2407.02641,2024-07-02,seed
+8,29,2407.06390,b21605b67376e0377590d3cdfb99e3c43495b865,JANET: Joint Adaptive predictioN-region Estimation for Time-series,http://arxiv.org/abs/2407.06390,2024-07-08,seed
+9,117,2410.23356,4315bb0130a324bd6212bd8c5d1f629675aed88e,Sequential Order-Robust Mamba for Time Series Forecasting,http://arxiv.org/abs/2410.23356,2024-10-30,seed
+10,54,2304.04912,3dd06f96577016d923d3d8da0e283286fa237c13,Financial Time Series Forecasting using CNN and Transformer,http://arxiv.org/abs/2304.04912,2023-04-11,seed
+11,85,1208.3789,60c120f8459d27a1a5cd2b17da5d4ba4c9ffe874,On global stability of financial networks,http://arxiv.org/abs/1208.3789,2012-08-18,seed
+12,11,2112.14436,df4d9ee095fc9bf6be0f91cab4c8b271460ac36f,Monte Carlo EM for Deep Time Series Anomaly Detection,http://arxiv.org/abs/2112.14436,2021-12-29,seed
+13,31,2306.12086,2c0bf423b46b911918519f65a5853dd2eaf238da,What Constitutes Good Contrastive Learning in Time-Series Forecasting?,http://arxiv.org/abs/2306.12086,2023-06-21,seed
+14,90,1211.4108,a833f200e50f17d37b88ced24cfb3afff30151ec,On the Risk Management with Application of Econophysics Analysis in Central Banks and Financial Institutions,http://arxiv.org/abs/1211.4108,2012-11-17,seed
+15,36,2411.09312,88b383d8ccbf2bb0d08a3a18c5e1a8c7c12b5325,Approximate Probabilistic Inference for Time-Series Data A Robust Latent Gaussian Model With Temporal Awareness,http://arxiv.org/abs/2411.09312,2024-11-14,seed
+16,498,,,Combining domain knowledge and statistical models in time series analysis,,2007-02-27,seed
+17,28,2306.06024,4d5797b16e6c606f1c096b6a455f962a5d9f0476,Self-Interpretable Time Series Prediction with Counterfactual Explanations,http://arxiv.org/abs/2306.06024,2023-06-09,seed
+18,12,2107.03743,d51e574afe057309dc7aa785d77224aed2ab2f38,Probabilistic Time Series Forecasting with Implicit Quantile Networks,http://arxiv.org/abs/2107.03743,2021-07-08,seed
+19,75,1811.11079,5043f3403797a2dcf62f99f0c99f62e256de520a,Robust Classification of Financial Risk,http://arxiv.org/abs/1811.11079,2018-11-27,seed
+20,19,2206.03186,c4dc7d1437a41fce6904f49ac71c13835488ee07,Time Series Aggregation for Optimization: One-Size-Fits-All?,http://arxiv.org/abs/2206.03186,2022-06-07,seed
+21,73,2407.06567,0b41a6899c29a04e1217e6cc80a3d915ea18e2d8,FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making,http://arxiv.org/abs/2407.06567,2024-07-09,seed
+22,89,2403.14724,80f123e00bb71e6d9e0e1f6e030d5b50ccca43ee,Six Levels of Privacy: A Framework for Financial Synthetic Data,http://arxiv.org/abs/2403.14724,2024-03-20,seed
+23,88,2301.09279,13e4e72303a630c4b7e581d59facfc014c846a24,StockEmotions: Discover Investor Emotions for Financial Sentiment Analysis and Multivariate Time Series,http://arxiv.org/abs/2301.09279,2023-01-23,seed
+24,96,2112.13215,b75ec9515ba90e568343a48f49dd9d5295860507,Continual Learning for Unsupervised Anomaly Detection in Continuous Auditing of Financial Accounting Data,http://arxiv.org/abs/2112.13215,2021-12-25,seed
+25,71,1112.6390,d4e772e326052505f1fca104ee719283e0b39d43,Early Warning with Calibrated and Sharper Probabilistic Forecasts,http://arxiv.org/abs/1112.6390,2011-12-29,seed
+26,110,2311.13247,09d211a3a9ce2aa5dd4c61aa9ffff4b40b4b36af,A projected nonlinear state-space model for forecasting time series signals,http://arxiv.org/abs/2311.13247,2023-11-22,seed
+27,111,2410.14630,1d6ccf45768991eca4c46c76b41246e675494885,On the Regularization of Learnable Embeddings for Time Series Forecasting,http://arxiv.org/abs/2410.14630,2024-10-18,seed
+28,39,1809.03561,ca4473b7b0c69f960859f160b338fa8227e04c58,Quantile regression for the qualifying match of GEFCom2017 probabilistic load forecasting,http://arxiv.org/abs/1809.03561,2018-09-10,seed
+29,83,2503.04873,c14af0c23ea3e8f2da7e5c68d4845e0b2e8df06b,Are Large Language Models Good In-context Learners for Financial Sentiment Analysis?,http://arxiv.org/abs/2503.04873,2025-03-06,seed
+30,87,2404.09260,6872272b70337024a9b8637c1fee9bde19cb20a9,JaFIn: Japanese Financial Instruction Dataset,http://arxiv.org/abs/2404.09260,2024-04-14,seed

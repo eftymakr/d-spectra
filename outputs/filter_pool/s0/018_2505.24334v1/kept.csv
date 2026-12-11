@@ -1,0 +1,25 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,12,2303.03611,a8dd2e1e47b998bcf9dbffbc99c9c856c72d60b1,TinyAD: Memory-Efficient Anomaly Detection for Time-Series Data in Industrial IoT,http://arxiv.org/abs/2303.03611,2023-03-07,seed
+2,14,2405.13571,29dc78d0726f66555414941b9d9dd478376068bd,Incomplete multimodal industrial anomaly detection via cross-modal distillation,http://arxiv.org/abs/2405.13571,2024-05-22,seed
+3,6,2505.17551,1cf3d2b2d2e1e6fb0dc7f9f429477ff347a3e3e6,Center-Aware Residual Anomaly Synthesis for Multiclass Industrial Anomaly Detection,http://arxiv.org/abs/2505.17551,2025-05-23,seed
+4,8,2408.15113,92ba7fe2fc34771dfc9691702d4f5902650078be,AnomalousPatchCore: Exploring the Use of Anomalous Samples in Industrial Anomaly Detection,http://arxiv.org/abs/2408.15113,2024-08-27,seed
+5,38,2012.12111,ab96c776f96e10f10d88ac5abbe9335afe935c81,MOCCA: Multilayer One-Class Classification for Anomaly Detection,http://arxiv.org/abs/2012.12111,2020-12-09,seed
+6,3,2307.11085,d4fbf4c75e67d6c93f82484caa3b7e17ef4946e2,"Representation Learning in Anomaly Detection: Successes, Limits and a Grand Challenge",http://arxiv.org/abs/2307.11085,2023-07-20,seed
+7,41,2505.07998,b4e13e937b08fecf49f6ed16be3c7e8c3e915398,Vision Foundation Model Embedding-Based Semantic Anomaly Detection,http://arxiv.org/abs/2505.07998,2025-05-12,seed
+8,52,2109.01303,81018a7a3d33379d9350ec9704f573bcf4d77505,Self-supervised pseudo multi-class pre-training for unsupervised anomaly detection and segmentation in medical images,http://arxiv.org/abs/2109.01303,2021-09-03,seed
+9,34,1911.04831,ef132b46e67962cb88023daf52811047978b3b62,Anomaly Detection for Industrial Control Systems Using Sequence-to-Sequence Neural Networks,http://arxiv.org/abs/1911.04831,2019-09-26,seed
+10,4,2404.06832,304b045a8aea83104a9a87a596909c180d3b62e0,SplatPose & Detect: Pose-Agnostic 3D Anomaly Detection,http://arxiv.org/abs/2404.06832,2024-04-10,seed
+11,1,2012.03586,12eb51d5b63f1bdf1a99bdab4db3017e3f14592b,No Need to Know Physics: Resilience of Process-based Model-free Anomaly Detection for Industrial Control Systems,http://arxiv.org/abs/2012.03586,2020-12-07,seed
+12,44,2411.01431,7a879eedbc677cd2309d23225d5979e70ad3ce0b,Efficient Deep Learning Infrastructures for Embedded Computing Systems: A Comprehensive Survey and Future Envision,http://arxiv.org/abs/2411.01431,2024-10-24,seed
+13,57,2404.04518,c66e0c138087a033c55b3067483d380205f5c877,MedIAnomaly: A comparative study of anomaly detection in medical images,http://arxiv.org/abs/2404.04518,2024-04-06,seed
+14,61,2504.17875,76dfd226669d81c9b5b6df709495b696b021ab0e,Enabling Deep Visibility into VxWorks-Based Embedded Controllers in Cyber-Physical Systems for Anomaly Detection,http://arxiv.org/abs/2504.17875,2025-04-24,seed
+15,30,2504.08115,ef68886c9ef94708b6b34647ea524c99fa00c0cd,Benchmarking suite for synthetic aperture radar imagery anomaly detection (SARIAD) algorithms,http://arxiv.org/abs/2504.08115,2025-04-10,seed
+16,21,2212.00966,498b7a69c9f7a511ef48dccdbeba5883e39213a3,A Hybrid Deep Learning Anomaly Detection Framework for Intrusion Detection,http://arxiv.org/abs/2212.00966,2022-05-01,seed
+17,27,2210.01707,8d43a17066f01e030f951c21ed15cc0d5f4dc956,Multiple Instance Learning for Detecting Anomalies over Sequential Real-World Datasets,http://arxiv.org/abs/2210.01707,2022-10-04,seed
+18,9,2212.05478,4979be7e1fba65cbfb1327aad43f415b358c3d2b,Mul-GAD: a semi-supervised graph anomaly detection framework via aggregating multi-view information,http://arxiv.org/abs/2212.05478,2022-12-11,seed
+19,17,2107.02821,9f4b92dcd2ce5c4001a1d321d0b2d7fe7c134893,New Methods and Datasets for Group Anomaly Detection From Fundamental Physics,http://arxiv.org/abs/2107.02821,2021-07-06,seed
+20,7,2202.07787,79cbac6f9502480e4a1657e4375b78ff5bcea8e0,Trustworthy Anomaly Detection: A Survey,http://arxiv.org/abs/2202.07787,2022-02-15,seed
+21,33,2305.08977,e2d4d98f4a0ba9d1fb58147810343035a82e756a,Autoencoder-based Anomaly Detection in Streaming Data with Incremental Learning and Concept Drift Adaptation,http://arxiv.org/abs/2305.08977,2023-05-15,seed
+22,28,2412.19286,cd0f6a6c4ea94cb714632a2ac9acd737d7b77c86,Time Series Foundational Models: Their Role in Anomaly Detection and Prediction,http://arxiv.org/abs/2412.19286,2024-12-26,seed
+23,13,2503.07253,4b1762867180c2654f54ef3638995772821d293a,AnomalyPainter: Vision-Language-Diffusion Synergy for Zero-Shot Realistic and Diverse Industrial Anomaly Synthesis,http://arxiv.org/abs/2503.07253,2025-03-10,seed
+24,23,2305.02496,379e7ba8d724e95363526d67ebbe0bc9ec2dafdd,Revisiting Graph Contrastive Learning for Anomaly Detection,http://arxiv.org/abs/2305.02496,2023-05-04,seed

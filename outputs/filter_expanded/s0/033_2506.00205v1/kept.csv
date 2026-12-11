@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,19,2302.05836,823f2ad9fe793916f1d7aa869be5178d576e4a5e,Theory on Forgetting and Generalization of Continual Learning,http://arxiv.org/abs/2302.05836,2023-02-12,seed
+2,11,2401.12617,0bf7de1850a34ceb4108cbb07d2a8fe59c95aada,The Joint Effect of Task Similarity and Overparameterization on Catastrophic Forgetting - An Analytical Model,http://arxiv.org/abs/2401.12617,2024-01-23,seed
+3,36,2408.16939,684f55d1ce1c31d8ce6f9cf97b502341024c49f5,Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning,http://arxiv.org/abs/2408.16939,2024-08-29,seed
+4,456,2306.03534,0e52059a6a42e1c6a3d388fefc4221f88b63b059,Continual Learning in Linear Classification on Separable Data,http://arxiv.org/abs/2306.03534,2023-06-06,ref
+5,469,2205.13323,0b29987bd6bd6a372258b6632f7d284159973a60,The Effect of Task Ordering in Continual Learning,http://arxiv.org/abs/2205.13323,2022-05-26,ref
+6,89,2203.14544,516f19c1cdf2dfd130b262fa53ce876fd015b86f,Gradient-Matching Coresets for Rehearsal-Based Continual Learning,http://arxiv.org/abs/2203.14544,2022-03-28,seed
+7,425,2303.10263,51f7f1e6658d55bce7f9cba3545f4462cae840bc,Fixed Design Analysis of Regularization-Based Continual Learning,http://arxiv.org/abs/2303.10263,2023-03-17,ref
+8,10,2502.10442,bc82541586ce06bbb2a74757c8f7a4302d5e8ebe,Analysis of Overparameterization in Continual Learning under a Linear Model,http://arxiv.org/abs/2502.10442,2025-02-11,seed
+9,420,2405.20236,26c4c095b424e73e11b0d6a9ef43892589362194,Disentangling and Mitigating the Impact of Task Similarity for Continual Learning,http://arxiv.org/abs/2405.20236,2024-05-30,citer
+10,28,2503.18511,648cd0be421581e68b417de055f98814637352be,Global Convergence of Continual Learning on Non-IID Data,http://arxiv.org/abs/2503.18511,2025-03-24,seed
+11,238,2205.09588,7e13b79542b2b80f826f1b2c494fa745dc04b0be,How catastrophic can catastrophic forgetting be in linear regression?,http://arxiv.org/abs/2205.09588,2022-05-19,ref
+12,2,2405.17583,43c16086367d3b8aedbbfc2b4f812fd8aae7343f,Understanding Forgetting in Continual Learning with Linear Regression,http://arxiv.org/abs/2405.17583,2024-05-27,seed
+13,379,,a45b47fe103e732cafd1bc0b2876c9b7a5bd7860,Pseudo-Labeling for Class Incremental Learning,https://www.semanticscholar.org/paper/a45b47fe103e732cafd1bc0b2876c9b7a5bd7860,,citer
+14,257,2101.10423,7f092f1925bb094daa6d87992e224397e1daeab1,Online Continual Learning in Image Classification: An Empirical Survey,http://arxiv.org/abs/2101.10423,2021-01-25,ref
+15,298,2002.10211,5f9b009b5f8c5ac9fa9efd93c3ead2ed102ff6e0,Mnemonics Training: Multi-Class Incremental Learning Without Forgetting,http://arxiv.org/abs/2002.10211,2020-02-24,ref
+16,385,2207.04543,296efa8421e3d304e6f7aaeff3aff089a31e52ae,Challenging Common Assumptions about Catastrophic Forgetting and Knowledge Accumulation,http://arxiv.org/abs/2207.04543,2022-07-10,citer
+17,448,2205.00147,4563cb5e067f7cc6cf4f225cd01c228979e46491,DIRA: Dynamic Incremental Regularised Adaptation,http://arxiv.org/abs/2205.00147,2022-04-30,citer
+18,141,1801.01423,3aa673abd49f0837ed2fbf5cffcada9ba6f48693,Overcoming catastrophic forgetting with hard attention to the task,http://arxiv.org/abs/1801.01423,2018-01-04,ref
+19,190,1902.10486,853a5a6950827c3000b421702ae986ccef364ff6,Continual Learning with Tiny Episodic Memories,http://arxiv.org/abs/1902.10486,2019-02-27,ref
+20,493,2406.16437,1dcfdab0bfe179d2b5f7e2d06261c9b6e9903fbe,Theory on Mixture-of-Experts in Continual Learning,http://arxiv.org/abs/2406.16437,2024-06-24,citer
+21,382,2504.04579,ef8e6ec7ea05bce6636d0b147ec086bf3d8f1428,From Continual Learning to SGD and Back: Better Rates for Continual Linear Models,http://arxiv.org/abs/2504.04579,2025-04-06,citer
+22,296,2004.11545,4c21b46a123e46ee3139daff8c515c7d0f187bb4,Dropout as an Implicit Gating Mechanism For Continual Learning,http://arxiv.org/abs/2004.11545,2020-04-24,ref
+23,368,2312.10549,ac600c158da25da2d4a5da237dde10a67c857295,Catastrophic Forgetting in Deep Learning: A Comprehensive Taxonomy,http://arxiv.org/abs/2312.10549,2023-12-16,citer
+24,413,2007.00487,ecb025b1b15ef3a076f42e27e327a67fee38d36a,Continual Learning: Tackling Catastrophic Forgetting in Deep Neural Networks with Replay Processes,http://arxiv.org/abs/2007.00487,2020-06-12,ref
+25,1,2203.17269,8a30134f6480dfdb0e48f5997df2bb24367ddce4,A Closer Look at Rehearsal-Free Continual Learning *,http://arxiv.org/abs/2203.17269,2022-03-31,seed
+26,494,2306.16817,cf0fc9f0c1956c5dba7b2dc4d3b116ba1c9288e0,Improving Online Continual Learning Performance and Stability with Temporal Ensembles,http://arxiv.org/abs/2306.16817,2023-06-29,ref
+27,275,2103.16788,b903eaeff1955d168e3521bd4e84f1d5c11e18d8,DER: Dynamically Expandable Representation for Class Incremental Learning,http://arxiv.org/abs/2103.16788,2021-03-31,ref
+28,472,2112.10017,8fd1c63e996098757caffed113e88bd85bf96897,Continual Learning of a Mixed Sequence of Similar and Dissimilar Tasks,http://arxiv.org/abs/2112.10017,2021-12-18,ref
+29,256,2110.10031,272e9e9fc81b4620f2226e77a59ad899fdcadb5b,Online Continual Learning on Class Incremental Blurry Task Configuration with Anytime Inference,http://arxiv.org/abs/2110.10031,2021-10-19,ref
+30,423,2312.01795,9e90e9c306d6669de34dfbe3b154a76aa668f74c,Distributed Continual Learning With CoCoA in High-Dimensional Linear Regression,http://arxiv.org/abs/2312.01795,2023-12-04,citer

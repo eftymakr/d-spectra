@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,410,2410.14211,b925fddf61b19f4f5351f8dfb681d987abaf41ed,Paths-over-Graph: Knowledge Graph Empowered Large Language Model Reasoning,http://arxiv.org/abs/2410.14211,2024-10-18,citer
+2,385,2505.20099,b75edc38e07900ca1f5d77735fae656803ccd2c5,Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities,http://arxiv.org/abs/2505.20099,2025-05-26,citer
+3,369,2410.20724,16b459de55727171aff6ea674535bea499e58261,Simple is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation,http://arxiv.org/abs/2410.20724,2024-10-28,citer
+4,329,2010.00796,37bf0bf34603145246c3311df19e2afdf6e0270a,JAKET: Joint Pre-training of Knowledge Graph and Language Understanding,http://arxiv.org/abs/2010.00796,2020-10-02,ref
+5,41,2505.12348,e2e670d4efa2f42a814921edf9c5a3f8b966aefe,Reasoning-CV: Fine-tuning Powerful Reasoning LLMs for Knowledge-Assisted Claim Verification,http://arxiv.org/abs/2505.12348,2025-05-18,seed
+6,392,2504.07087,d265196b112d613b06de780f4479ec33854cbfce,KG-LLM-Bench: A Scalable Benchmark for Evaluating LLM Reasoning on Textualized Knowledge Graphs,http://arxiv.org/abs/2504.07087,2025-04-09,citer
+7,411,2410.12298,851140763fde212f71f9fe21e79eb4ee6b7d96c5,Pyramid-Driven Alignment: Pyramid Principle Guided Integration of Large Language Models and Knowledge Graphs,http://arxiv.org/abs/2410.12298,2024-10-16,citer
+8,430,2405.13873,f8d9decb348a2a6daeb54c8cad82350bfec3e1b0,FiDeLiS: Faithful Reasoning in Large Language Model for Knowledge Graph Question Answering,http://arxiv.org/abs/2405.13873,2024-05-22,citer
+9,19,2410.11588,9d1e2ff8f18dc7fcdef1722fc840a90feb33970e,Causal Reasoning in Large Language Models: A Knowledge Graph Approach,http://arxiv.org/abs/2410.11588,2024-10-15,seed
+10,239,2305.13269,e468ed6b824e60f45ba9a20b034e4090c6630751,Chain-of-Knowledge: Grounding Large Language Models via Dynamic Knowledge Adapting over Heterogeneous Sources,http://arxiv.org/abs/2305.13269,2023-05-22,ref
+11,481,,f00b9c7d9f52d66a16968bc96eae3d8d8f2e09aa,Erect: Evidence Refinement Enhanced Complex Claim Verification With Large Language Models,https://www.semanticscholar.org/paper/f00b9c7d9f52d66a16968bc96eae3d8d8f2e09aa,2024-12-18,citer
+12,302,1510.05911,d86f71e7b7d2a05a16cae2564c4bd2775c2760f4,Discriminative predicate path mining for fact checking in knowledge graphs,http://arxiv.org/abs/1510.05911,2015-10-20,ref
+13,25,2109.04223,57baa478fd06ed18f3d271fefe9de5e833f47961,KELM: Knowledge Enhanced Pre-Trained Language Representations with Message Passing on Hierarchical Relational Graphs,http://arxiv.org/abs/2109.04223,2021-09-09,seed
+14,314,2310.01061,b47e96762351b2dbf7e863ece4640df6194bcc0c,Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning,http://arxiv.org/abs/2310.01061,2023-10-02,ref
+15,454,2312.02783,67239d6e9c2c5f8a6d19cb35154e5aa7eaa00f51,Large Language Models on Graphs: A Comprehensive Survey,http://arxiv.org/abs/2312.02783,2023-12-05,citer
+16,4,2306.08302,9e8b7b0d4c628c12b6a65ab56ac5f33a35eff2e6,Unifying Large Language Models and Knowledge Graphs: A Roadmap,http://arxiv.org/abs/2306.08302,2023-06-14,seed
+17,48,2412.15443,7c062628c7d4bd660961b0fb9f418caef76c678e,SKETCH: Structured Knowledge Enhanced Text Comprehension for Holistic Retrieval,http://arxiv.org/abs/2412.15443,2024-12-19,seed
+18,373,2311.09862,a7f801222c4d053c1ac49fb91ce3a4f750e8343b,"Which Modality should I use - Text, Motif, or Image? : Understanding Graphs with Large Language Models",http://arxiv.org/abs/2311.09862,2023-11-16,citer
+19,417,2409.05925,f0fc4c8ab5b5417ea98482fe2ad92f80800965fb,Assessing SPARQL Capabilities of Large Language Models,http://arxiv.org/abs/2409.05925,2024-09-09,ref
+20,398,2502.12767,eb991401b43919ef1f41dc9c52d5f785cc43269d,R2-KG: General-Purpose Dual-Agent Framework for Reliable Reasoning on Knowledge Graphs,http://arxiv.org/abs/2502.12767,2025-02-18,citer
+21,319,2305.09645,e0f27336698c84709bd60b6b7f4ce588cbae66bf,StructGPT: A General Framework for Large Language Model to Reason over Structured Data,http://arxiv.org/abs/2305.09645,2023-05-16,ref
+22,109,2505.05583,77d62b765d488db60ea11f5fb08d697802ec108d,KG-HTC: Integrating Knowledge Graphs into LLMs for Effective Zero-shot Hierarchical Text Classification,http://arxiv.org/abs/2505.05583,2025-05-08,seed
+23,11,2310.05253,d75387fcf6a839f2aa8af5778aa6931eea5ec969,Explainable Claim Verification via Knowledge-Grounded Reasoning with Large Language Models,http://arxiv.org/abs/2310.05253,2023-10-08,seed
+24,133,1803.05355,b1d24e8e08435b7c52335485a0d635abf9bc604c,FEVER: a Large-scale Dataset for Fact Extraction and VERification,http://arxiv.org/abs/1803.05355,2018-03-14,ref
+25,13,2408.14317,7c689e168a1b07f8c2cc320f88e0fc89ef1ac73d,Claim Verification in the Age of Large Language Models: A Survey,http://arxiv.org/abs/2408.14317,2024-08-26,seed
+26,434,2404.14809,4773398fd2fdf1feddb194aa3e90da270fd3db11,"A Survey of Large Language Models on Generative Graph Analytics: Query, Learning, and Applications",http://arxiv.org/abs/2404.14809,2024-04-23,citer
+27,316,2308.09729,ca261cb681b082e90ca6c7a9d325b4265ed1dc28,MindMap: Knowledge Graph Prompting Sparks Graph of Thoughts in Large Language Models,http://arxiv.org/abs/2308.09729,2023-08-17,ref
+28,423,2407.13909,e46225b4d13ff8337ede7876d48093db7c86a9ff,PRAGyan - Connecting the Dots in Tweets,http://arxiv.org/abs/2407.13909,2024-07-18,citer
+29,428,2406.01238,d7c5e66318dfe6d5094e2cf9fc1ded43117095b0,EffiQA: Efficient Question-Answering with Strategic Multi-Model Collaboration on Knowledge Graphs,http://arxiv.org/abs/2406.01238,2024-06-03,citer
+30,421,2408.08921,9ab45aa875b56335303398e84a59a3756cd9d530,Graph Retrieval-Augmented Generation: A Survey,http://arxiv.org/abs/2408.08921,2024-08-15,ref

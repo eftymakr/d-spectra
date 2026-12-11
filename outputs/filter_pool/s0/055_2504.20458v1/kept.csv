@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,109,2405.17740,032f64cec623c6fd6cfe896cff769abac9e79e76,MobileConvRec: A Conversational Dataset for Mobile Apps Recommendations,http://arxiv.org/abs/2405.17740,2024-05-28,seed
+2,106,2412.02415,c76ad046268e78a56a1793e2efd3c9d9aedbbc6d,Knowledge-Enhanced Conversational Recommendation via Transformer-Based Sequential Modeling,http://arxiv.org/abs/2412.02415,2024-07-12,seed
+3,5,2310.20109,f7ea50dea238913894dde804d696f22b13c7cbdf,Multi-Objective Intrinsic Reward Learning for Conversational Recommender Systems,http://arxiv.org/abs/2310.20109,2023-10-31,seed
+4,28,2410.16780,d7e8ec5d1378f6ffdeae0c7227d8bd770acb739e,Beyond Retrieval: Generating Narratives in Conversational Recommender Systems,http://arxiv.org/abs/2410.16780,2024-10-22,seed
+5,79,2501.04410,b04a31a92568589b5cf3f71f1d24036107f8a31c,"User Simulation in the Era of Generative AI: User Modeling, Synthetic Data Generation, and System Evaluation",http://arxiv.org/abs/2501.04410,2025-01-08,seed
+6,93,2304.09093,be1962ea7f3c504a6271af3d165661c83c6a43ac,Improving Items and Contexts Understanding with Descriptive Graph for Conversational Recommendation,http://arxiv.org/abs/2304.09093,2023-04-11,seed
+7,103,2105.09710,70fa17ccd5fc71b63e5a9ef0275ae060d3ca4831,Unified Conversational Recommendation Policy Learning via Graph-based Reinforcement Learning,http://arxiv.org/abs/2105.09710,2021-05-20,seed
+8,20,2208.08035,a61acb84fa9c63ec4cadec563acf872b60373b25,EGCR: Explanation Generation for Conversational Recommendation,http://arxiv.org/abs/2208.08035,2022-08-17,seed
+9,82,2005.12979,8da96c82c9618782fe427b466120ec2c12ef1f93,Seamlessly Unifying Attributes and Items: Conversational Recommendation for Cold-start Users,http://arxiv.org/abs/2005.12979,2020-05-23,seed
+10,110,2211.14935,34e6b18267e3f4c692037bf7e8afc3ca5dc140be,RecXplainer: Amortized Attribute-based Personalized Explanations for Recommender Systems,http://arxiv.org/abs/2211.14935,2022-11-27,seed
+11,101,2112.05197,d37992505c37252285345e3b08109db17d1f2775,Self-Supervised Bot Play for Conversational Recommendation with Justifications,http://arxiv.org/abs/2112.05197,2021-12-09,seed
+12,16,2503.00999,0583fb8c1d1bc9070a35d545f00491726919962d,Federated Conversational Recommender System,http://arxiv.org/abs/2503.00999,2025-03-02,seed
+13,40,2309.10691,12b233752c7097ea6525622bed238ae2d2193c5a,MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback,http://arxiv.org/abs/2309.10691,2023-09-19,seed
+14,0,2103.08733,01c0503606f22a773ee0e0c9de61206a0dbaa2c6,Category Aware Explainable Conversational Recommendation,http://arxiv.org/abs/2103.08733,2021-03-15,seed
+15,108,2408.01342,d0e36484b079445ec898d23f8b2af175b854b7dd,Leveraging Knowledge Graph Embedding for Effective Conversational Recommendation,http://arxiv.org/abs/2408.01342,2024-08-02,seed
+16,27,2310.14609,336495b66d12b74786696fefbc460bda1464523c,Long Short-Term Planning for Conversational Recommendation Systems,http://arxiv.org/abs/2310.14609,2023-10-23,seed
+17,32,1709.05067,100636ca50edf63d4336bb071f3e172cb0ebccaa,Deep Reinforcement Learning for Conversational AI,http://arxiv.org/abs/1709.05067,2017-09-15,seed
+18,98,2409.07367,97cd9dc883534a0fac174e6e4015ab1fec1cc1e2,Enhancing Sequential Music Recommendation with Negative Feedback-informed Contrastive Learning,http://arxiv.org/abs/2409.07367,2024-09-11,seed
+19,31,2002.00741,41e2874e8ee0abe309724494ad635d9f9f9a74fa,Déjà vu: A Contextualized Temporal Attention Mechanism for Sequential Recommendation,http://arxiv.org/abs/2002.00741,2020-01-29,seed
+20,26,1107.0029,d112ed70054052f423096974ba76e02d9d3173ef,A Personalized System for Conversational Recommendations,http://arxiv.org/abs/1107.0029,2011-06-30,seed
+21,80,2310.04805,97631b86c0ec9e47458e53a5aeb86ea70f5d5423,User's Position-Dependent Strategies in Consumer-Generated Media with Monetary Rewards,http://arxiv.org/abs/2310.04805,2023-10-07,seed
+22,86,2312.06145,a41ba3b5fec34ac5c21b4c411cd596f76ad7bf00,Proxy-based Item Representation for Attribute and Context-aware Recommendation,http://arxiv.org/abs/2312.06145,2023-12-11,seed
+23,36,2409.02392,1d82f61ee52331a94141a50b59b186ccf105f6a9,Building Math Agents with Multi-Turn Iterative Preference Learning,http://arxiv.org/abs/2409.02392,2024-09-04,seed
+24,99,2204.02162,591b17cee77802290fbb35678f7924622d03e60d,Positive and Negative Critiquing for VAE-based Recommenders,http://arxiv.org/abs/2204.02162,2022-04-05,seed
+25,73,1708.04378,06d086b45cb34e5589ba5b8e74b528b4bcb1f49c,Towards Learning Reward Functions from User Interactions,http://arxiv.org/abs/1708.04378,2017-08-15,seed
+26,14,2410.23180,288ba03fd161df4d6d1aab03638e2b175890e083,ReasoningRec: Bridging Personalized Recommendations and Human-Interpretable Explanations through LLM Reasoning,http://arxiv.org/abs/2410.23180,2024-10-30,seed
+27,107,2303.06791,a24ab4c0d758fa62ce18ce8afa2d904563c365c8,Beyond Single Items: Exploring User Preferences in Item Sets with the Conversational Playlist Curation Dataset,http://arxiv.org/abs/2303.06791,2023-03-13,seed
+28,46,2208.12715,94e8d19b4ef0ad3a6b173446abd0ec89964b35cc,ICEBOAT: An Interactive User Behavior Analysis Tool for Automotive User Interfaces,http://arxiv.org/abs/2208.12715,2022-08-26,seed
+29,22,1707.09258,0d343c21053eea4309be19275fd9ce3d36b7643d,Patterns of Multistakeholder Recommendation,http://arxiv.org/abs/1707.09258,2017-07-28,seed
+30,8,2203.11026,baeb1407327cffcc085043dca369adb625977537,"An Introduction to Matrix factorization and Factorization Machines in Recommendation System, and Beyond",http://arxiv.org/abs/2203.11026,2022-03-12,seed

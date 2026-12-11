@@ -1,0 +1,12 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,64,2004.03072,f1e624001f789b6722b791b0ac19831703f54661,Characterizing and Modeling Distributed Training with Transient Cloud GPU Servers,http://arxiv.org/abs/2004.03072,2020-04-07,seed
+2,15,2412.16117,24ef9c055b8d86cb2ea61d8404929f08ddf4c610,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,http://arxiv.org/abs/2412.16117,2024-12-20,seed
+3,67,2209.12769,c9706e8421d086348845b97f53c96f34254dfd79,Optimizing DNN Compilation for Distributed Training With Joint OP and Tensor Fusion,http://arxiv.org/abs/2209.12769,2022-09-26,seed
+4,4,2402.14679,a33064a26f736fbc568fa4d9b8c88e95fd97a731,Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality,http://arxiv.org/abs/2402.14679,2024-02-22,seed
+5,62,1512.07516,85b62bb8ed12d2be73f7165f98b5dc65a18f020d,Exact Worst-Case Performance of First-Order Methods for Composite Convex Optimization,http://arxiv.org/abs/1512.07516,2015-12-23,seed
+6,55,2106.03998,3122c9c8c1b09cdff7efe01473ffedfc26a81a75,Asynchronous Distributed Optimization with Redundancy in Cost Functions,http://arxiv.org/abs/2106.03998,2021-06-07,seed
+7,14,2310.00905,72e05fac8cf01593f70c63e16385a7bf6fd0fe09,All Languages Matter: On the Multilingual Safety of Large Language Models,http://arxiv.org/abs/2310.00905,2023-10-02,seed
+8,52,2111.15645,a0aa9ff0a9eecab373d781401701e7fc0a7a7b34,Survey Descent: A Multipoint Generalization of Gradient Descent for Nonsmooth Optimization,http://arxiv.org/abs/2111.15645,2021-11-30,seed
+9,6,2407.01505,5580ad685438d871923ded77e49b415316e6f101,Self-Cognition in Large Language Models: An Exploratory Study,http://arxiv.org/abs/2407.01505,2024-07-01,seed
+10,11,2502.04355,1c7af480f939d89faa37f8fab1f428f72a9d1bc7,LLM-ProS: Analyzing Large Language Models’ Performance in Competitive Problem Solving,http://arxiv.org/abs/2502.04355,2025-02-04,seed
+11,66,2107.12246,72abb774f783c36807c9b7b32be9a5c7571c9487,On the Quantum Performance Evaluation of Two Distributed Quantum Architectures,http://arxiv.org/abs/2107.12246,2021-07-26,seed

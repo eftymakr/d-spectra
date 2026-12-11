@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,111,1908.04509,613542a22dbcc04990867577f77a6d96943a1729,On the complexity of checking transactional consistency,http://arxiv.org/abs/1908.04509,2019-08-13,ref
+2,125,,cbe191bda20907994d45bc835d20446968370add,Plume: Efficient and Complete Black-Box Checking of Weak Isolation Levels,https://www.semanticscholar.org/paper/cbe191bda20907994d45bc835d20446968370add,2024-10-08,ref
+3,200,2211.13312,7731ea2e12b436db7cdad24f17917f7faf56d06e,A Moment-Matching Approach to Testable Learning and a New Characterization of Rademacher Complexity,http://arxiv.org/abs/2211.13312,2022-11-23,ref
+4,151,,322ca3c1911230a84aab81b0f5ff8c2b543c56f7,Static serializability analysis for causal consistency,https://www.semanticscholar.org/paper/322ca3c1911230a84aab81b0f5ff8c2b543c56f7,2018-04-15,ref
+5,127,,9f96a48d2bc0e77004b32960495685be6c301c63,Viper: A Fast Snapshot Isolation Checker,https://www.semanticscholar.org/paper/9f96a48d2bc0e77004b32960495685be6c301c63,2023-05-08,ref
+6,117,2003.10554,e5b238dd439d54375f6a599253ca9f0c9e54b7ef,Elle: Inferring Isolation Anomalies from Experimental Observations,http://arxiv.org/abs/2003.10554,2020-03-23,ref
+7,128,2301.07313,48940f3075c839fb21bf4c0d8cf7730db71defe9,Efficient Black-box Checking of Snapshot Isolation in Databases,http://arxiv.org/abs/2301.07313,2023-01-18,ref
+8,87,2501.14421,247333bde4393391b074ae1e44b538f4f900e56d,Reasoning about Weak Isolation Levels in Separation Logic,http://arxiv.org/abs/2501.14421,2025-01-24,seed
+9,71,2504.01477,870f521aed330ecf5c9c704ad63785bce0c0915e,Online Timestamp-Based Transactional Isolation Checking of Database Systems,http://arxiv.org/abs/2504.01477,2025-04-02,seed
+10,187,2305.14270,da95d61179594cfa3582708bb786696fd8df6e27,NCC: Natural Concurrency Control for Strictly Serializable Datastores by Avoiding the Timestamp-Inversion Pitfall,http://arxiv.org/abs/2305.14270,2023-05-23,ref
+11,32,2504.02344,6ef65daf447b323af5cffe3ac99c229a1cbce063,Boosting End-to-End Database Isolation Checking via Mini-Transactions,http://arxiv.org/abs/2504.02344,2025-04-03,seed
+12,185,,04178561c9d8cd42904ed0a836e08e55b84703cf,Validating Database System Isolation Level Implementations with Version Certificate Recovery,https://www.semanticscholar.org/paper/04178561c9d8cd42904ed0a836e08e55b84703cf,2024-04-22,ref
+13,39,1110.1658,d09e46b3989e5fe0a91a74c8ab4dd26e4e6728af,Algorithm that Solves 3-SAT in Polynomial Time,http://arxiv.org/abs/1110.1658,2011-10-05,seed
+14,190,1302.0309,b21892553163a076aef6229939f0de5c8eebbeb8,Highly Available Transactions: Virtues and Limitations,http://arxiv.org/abs/1302.0309,2013-02-01,ref
+15,149,1905.08406,dcaaa4a12f8d276b4d09c769bcdb0027ee25a5af,Checking Robustness Against Snapshot Isolation,http://arxiv.org/abs/1905.08406,2019-05-21,ref
+16,7,1709.09951,fca6c5e232d1d6bb490411e03c37e9e12081840b,Asymptotically tight worst case complexity bounds for initial-value problems with nonadaptive information,http://arxiv.org/abs/1709.09951,2017-09-28,seed
+17,12,2204.08348,04e9b207e34031babe1309ad5ca4b688b78e2a1d,Automated test generation for REST APIs: no time to rest yet,http://arxiv.org/abs/2204.08348,2022-04-18,seed
+18,0,2202.12139,63a535c8dae9e5be8f3e4545176c3a8bf0ab5dd5,Testing Deep Learning Models: A First Comparative Study of Multiple Testing Techniques,http://arxiv.org/abs/2202.12139,2022-02-24,seed
+19,475,,2b5e0c663a2071e38e276aad1b19752b6b478c1a,varCADD: large sets of standing genetic variation enable genome-wide pathogenicity prediction,https://www.semanticscholar.org/paper/2b5e0c663a2071e38e276aad1b19752b6b478c1a,2024-09-25,citer
+20,292,1812.00140,fcc555601887ac9f6466dde8ac8b6f2a19deff4c,"The Art, Science, and Engineering of Fuzzing: A Survey",http://arxiv.org/abs/1812.00140,2018-12-01,ref
+21,76,2303.12606,f6be508aaeeeb1f79c404457d6fc0eaeccd4f771,Dynamic Partial Order Reduction for Checking Correctness against Transaction Isolation Levels,http://arxiv.org/abs/2303.12606,2023-03-22,seed
+22,21,1606.02442,8f38d146fdfa1b86334d5c58daa80190d810395a,An Approach for Isolated Testing of Self-Organization Algorithms,http://arxiv.org/abs/1606.02442,2016-06-08,seed
+23,116,,615ff2896b52bee2cbfd64ced324106a29b73397,MonkeyDB: effectively testing correctness under weak isolation levels,https://www.semanticscholar.org/paper/615ff2896b52bee2cbfd64ced324106a29b73397,2021-10-15,ref
+24,45,2001.10881,0318140c2e48ddb1619aada880990a03b17f60dc,Provably Secure Isolation for Interruptible Enclaved Execution on Small Microprocessors,http://arxiv.org/abs/2001.10881,2020-01-29,seed
+25,104,2109.07960,44cce7f081cb556993fc623ca8f0f8e17f1b9d52,Efficient and Effective Generation of Test Cases for Pedestrian Detection - Search-based Software Testing of Baidu Apollo in SVL,http://arxiv.org/abs/2109.07960,2021-08-01,seed
+26,86,2010.05473,28a32ec1690bfc27ffa9fa9477771e2931647fe1,The Impact of Isolation Kernel on Agglomerative Hierarchical Clustering Algorithms,http://arxiv.org/abs/2010.05473,2020-10-12,seed
+27,93,2410.16603,9994b19c7a99ddeabda6cc455a31d02f01e0009f,Efficient and Effective Algorithms for A Family of Influence Maximization Problems with A Matroid Constraint,http://arxiv.org/abs/2410.16603,2024-10-01,seed
+28,9,2103.02830,6b320293e4d837f71e267cfe27285ded4c612594,MonkeyDB: Effectively Testing Correctness against Weak Isolation Levels,http://arxiv.org/abs/2103.02830,2021-03-04,seed
+29,141,,0250b5c0f7a414dec8c7a0aa7be20c9637eeb6ec,Finding community structure in networks using the eigenvectors of matrices.,https://www.semanticscholar.org/paper/0250b5c0f7a414dec8c7a0aa7be20c9637eeb6ec,2006-05-10,ref
+30,382,,b75da38f0a181294d58b002f7457cadd871cac8b,Mobile Transaction Processing for a Distributed War Environment,https://www.semanticscholar.org/paper/b75da38f0a181294d58b002f7457cadd871cac8b,2019-08-01,citer

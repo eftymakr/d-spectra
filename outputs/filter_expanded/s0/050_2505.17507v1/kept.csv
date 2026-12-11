@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,399,2401.13177,5bdd1f19d5a54988d8cbe74714f3d3749fff0109,"Deep Learning Model Reuse in the HuggingFace Community: Challenges, Benefit and Trends",http://arxiv.org/abs/2401.13177,2024-01-24,ref
+2,391,,05eb2cedfbfabfd035dc9a2b6c300f754f140d1d,Constructing a metadata knowledge graph as an atlas for demystifying AI pipeline optimization,https://www.semanticscholar.org/paper/05eb2cedfbfabfd035dc9a2b6c300f754f140d1d,2025-01-07,citer
+3,60,2405.13058,e68a15b356c3ae91607cfa417f0c5be85716b918,The AI community building the future? A quantitative analysis of development activity on Hugging Face Hub,http://arxiv.org/abs/2405.13058,2024-05-20,seed
+4,377,2409.10472,80ccc683beddd2c15a00c3b3c7a4d12a7631d184,Towards semantic versioning of open pre-trained language model releases on hugging face,http://arxiv.org/abs/2409.10472,2024-09-16,citer
+5,11,2011.01103,e89b870f2ac6a8807bb9ec98901f195983ff459f,Generating Knowledge Graphs by Employing Natural Language Processing and Machine Learning Techniques within the Scholarly Domain,http://arxiv.org/abs/2011.01103,2020-10-28,seed
+6,460,2505.15657,9593f859e708680e144cab36432f219468913d4e,LCDB 1.1: A Database Illustrating Learning Curves Are More Ill-Behaved Than Previously Thought,http://arxiv.org/abs/2505.15657,2025-05-21,citer
+7,128,1810.04805,df2b0e26d0599ce3e70df8a9da02e51594e0e992,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,http://arxiv.org/abs/1810.04805,,ref
+8,267,1712.02446,334fc78d4575049cb6adeccbf3d50ee6a5cd5366,HyperPower: Power- and memory-constrained hyper-parameter optimization for neural networks,http://arxiv.org/abs/1712.02446,2017-12-06,ref
+9,177,1809.07426,75a927501749c2cbc0e19a58f798f04de59df64a,Personalized Top-N Sequential Recommendation via Convolutional Sequence Embedding,http://arxiv.org/abs/1809.07426,2018-02-02,ref
+10,500,,7c41edb59c67154e65aed3234d7cc0e95db36ec5,MASIF: Meta-learned Algorithm Selection using Implicit Fidelity Information,https://www.semanticscholar.org/paper/7c41edb59c67154e65aed3234d7cc0e95db36ec5,,citer
+11,370,1511.06335,f44ff4fc0ed0142cb18472a5ba421bb538aa837e,Unsupervised Deep Embedding for Clustering Analysis,http://arxiv.org/abs/1511.06335,2015-11-19,ref
+12,27,2207.10896,af10e2205b6162ac4b76e01ba140056c9a43a32b,Privacy and transparency in graph machine learning: A unified perspective,http://arxiv.org/abs/2207.10896,2022-07-22,seed
+13,378,2408.02963,fbeb068e367362892a8a01301ed9fd88ae1ec9fe,Adversarial Robustness of Open-source Text Classification Models and Fine-Tuning Chains,http://arxiv.org/abs/2408.02963,2024-08-06,citer
+14,229,2106.05081,b05a5424d0fce45896b6b8a847cf540a38f556bc,Global Context Enhanced Graph Neural Networks for Session-based Recommendation,http://arxiv.org/abs/2106.05081,2020-07-25,ref
+15,484,2305.08413,4f29ca26b9c34577f7f3029d6334626ae4fa6524,"Artificial Intelligence to Advance Earth Observation: A review of models, recent trends, and pathways forward",http://arxiv.org/abs/2305.08413,2023-05-15,citer
+16,421,2408.09748,ad7c42139e513fd6bf881d7136df50d3a2623ff1,"Revisiting Reciprocal Recommender Systems: Metrics, Formulation, and Method",http://arxiv.org/abs/2408.09748,2024-08-19,citer
+17,167,,95cd83603a0d2b6918a8e34a5637a8f382da96f5,"MIMIC-III, a freely accessible critical care database",https://www.semanticscholar.org/paper/95cd83603a0d2b6918a8e34a5637a8f382da96f5,2016-05-01,ref
+18,138,,ca235ce0decdb4f80024a429a20ae4437ceae09e,ArcFace: Additive Angular Margin Loss for Deep Face Recognition,https://www.semanticscholar.org/paper/ca235ce0decdb4f80024a429a20ae4437ceae09e,2018-01-23,ref
+19,256,,c27db32efa8137cbf654902f8f728f338e55cd1c,Mastering the game of Go without human knowledge,https://www.semanticscholar.org/paper/c27db32efa8137cbf654902f8f728f338e55cd1c,2017-10-19,ref
+20,255,,6d12a1d23b21a9b170118a56386552bc5d4727de,A Mathematical Theory of Communication,https://www.semanticscholar.org/paper/6d12a1d23b21a9b170118a56386552bc5d4727de,,ref
+21,259,,8df72c48a7ce4418c683c4dd9bb300558ac71d47,"Deep learning for healthcare: review, opportunities and challenges",https://www.semanticscholar.org/paper/8df72c48a7ce4418c683c4dd9bb300558ac71d47,2018-11-27,ref
+22,272,,1eb131a34fbb508a9dd8b646950c65901d6f1a5b,Hidden Technical Debt in Machine Learning Systems,https://www.semanticscholar.org/paper/1eb131a34fbb508a9dd8b646950c65901d6f1a5b,2015-12-07,ref
+23,298,,30bf9aba742640fca91bc8857420688c55f4fe23,An experimental investigation of kernels on graphs for collaborative recommendation and semisupervised classification,https://www.semanticscholar.org/paper/30bf9aba742640fca91bc8857420688c55f4fe23,2012-07-01,ref
+24,261,,0023582fde36430c7e3ae81611a14e558c8f4bae,The Algorithmic Foundations of Differential Privacy,https://www.semanticscholar.org/paper/0023582fde36430c7e3ae81611a14e558c8f4bae,2014-08-11,ref
+25,469,,86893709c94751b99a7ca6ebb008676e984dd00a,Efficient Hyperparameter Optimization with Adaptive Fidelity Identification,https://www.semanticscholar.org/paper/86893709c94751b99a7ca6ebb008676e984dd00a,2024-06-16,citer
+26,199,1803.09010,0df347f5e3118fac7c351917e3a497899b071d1e,Datasheets for datasets,http://arxiv.org/abs/1803.09010,2018-03-23,ref
+27,406,2105.09939,497ab53abff70ddbb3d1e0622791d763d030e29f,"Face, Body, Voice: Video Person-Clustering with Multiple Modalities",http://arxiv.org/abs/2105.09939,2021-05-20,citer
+28,447,2402.12994,3e3f9411776a36572cd021f0f0f992029b9a6fd5,Distributionally Robust Graph-based Recommendation System,http://arxiv.org/abs/2402.12994,2024-02-20,citer
+29,340,,2930168f3be575781939a57f4bb92e6b29c33b08,SMR: Medical Knowledge Graph Embedding for Safe Medicine Recommendation,https://www.semanticscholar.org/paper/2930168f3be575781939a57f4bb92e6b29c33b08,2020-11-30,ref
+30,95,2206.07351,02c7fe8bbae8257305089f6ca9c7ca40bf454f20,RecBole 2.0: Towards a More Up-to-Date Recommendation Library,http://arxiv.org/abs/2206.07351,2022-06-15,seed

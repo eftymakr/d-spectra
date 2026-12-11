@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,11,2201.07422,4b635a788d4ce3533bd575b140af32be03890490,Self-Supervised Deep Blind Video Super-Resolution,http://arxiv.org/abs/2201.07422,2022-01-19,seed
+2,102,2307.11118,ccf57fa0d47b456ddd964122f7ada695297513b5,Diffusion Sampling with Momentum for Mitigating Divergence Artifacts,http://arxiv.org/abs/2307.11118,2023-07-20,seed
+3,93,2205.10195,8818a3548c4264dfd4f4542907b30f163b93a88b,Unsupervised Flow-Aligned Sequence-to-Sequence Learning for Video Restoration,http://arxiv.org/abs/2205.10195,2022-05-20,seed
+4,108,2407.01960,e38465adb9cc82285872779ffb28ca9048bf658f,Zero-shot Video Restoration and Enhancement Using Pre-Trained Image Diffusion Model,http://arxiv.org/abs/2407.01960,2024-07-02,seed
+5,29,2402.00300,9dc9f34677892fe5ac406db3c1c7370f2e95b440,Self-supervised learning of video representations from a child's perspective,http://arxiv.org/abs/2402.00300,2024-02-01,seed
+6,90,2503.09679,16cca69311367987607c8c805cc3df21bb7168f6,DRESS: Disentangled Representation-based Self-Supervised Meta-Learning for Diverse Tasks,http://arxiv.org/abs/2503.09679,2025-03-12,seed
+7,122,2401.12945,94f7d8bce3bb848d127c8f113afc5bb0243579df,Lumiere: A Space-Time Diffusion Model for Video Generation,http://arxiv.org/abs/2401.12945,2024-01-23,seed
+8,1,2212.11187,e191db42e846991f340acdea9d27e45d235055ad,Similarity contrastive estimation for image and video soft contrastive self-supervised learning,http://arxiv.org/abs/2212.11187,2022-12-21,seed
+9,32,2312.06640,95a1305f252f53d5d7bed8cf9d9091d6dbdeb0ab,Upscale-A-Video: Temporal-Consistent Diffusion Model for Real-World Video Super-Resolution,http://arxiv.org/abs/2312.06640,2023-12-11,seed
+10,111,2204.09924,f000212286056d79461b8aa6b341fc7a13fc0bb5,Progressive Training of A Two-Stage Framework for Video Restoration,http://arxiv.org/abs/2204.09924,2022-04-21,seed
+11,0,2405.02171,0b351e5e098c9a3f5249334508625762589da861,Self-Supervised Learning for Real-World Super-Resolution From Dual and Multiple Zoomed Observations,http://arxiv.org/abs/2405.02171,2024-03-20,seed
+12,105,2407.01519,83fc693d5cf61a6c7e9c74849c6d9d54bdf28200,DiffIR2VR-Zero: Zero-Shot Video Restoration with Diffusion-based Image Restoration Models,http://arxiv.org/abs/2407.01519,2024-07-01,seed
+13,84,2307.01556,7198d6780e81aa58c2be74ef804c9404e3919953,Spatio-Temporal Perception-Distortion Trade-Off in Learned Video SR,http://arxiv.org/abs/2307.01556,2023-07-04,seed
+14,94,1905.02716,28b3833743ab00904da1f4a30cd6c771cc164c0d,EDVR: Video Restoration With Enhanced Deformable Convolutional Networks,http://arxiv.org/abs/1905.02716,2019-05-07,seed
+15,121,2303.17599,782838a8699e10b80a0a359f2f7c448aef2ee429,Zero-Shot Video Editing Using Off-The-Shelf Image Diffusion Models,http://arxiv.org/abs/2303.17599,2023-03-30,seed
+16,42,2306.06082,fe9704058044ef2e8b83b8aadfaa8e12cad7f1e5,Augmentation-aware self-supervised learning with conditioned projector,http://arxiv.org/abs/2306.06082,2023-05-31,seed
+17,104,2312.06662,905ba940236b00bebb2fd348d4d932e7887b0c0a,Photorealistic Video Generation with Diffusion Models,http://arxiv.org/abs/2312.06662,2023-12-11,seed
+18,45,2207.07929,4d45ec3e94b38ccf8b6579849500f459e9e2b0b8,Towards Lightweight Super-Resolution With Dual Regression Learning,http://arxiv.org/abs/2207.07929,2022-07-16,seed
+19,3,2104.07473,414836b8de0bfd9291f3c1f9647d7db4e3a39340,Zooming SlowMo: An Efficient One-Stage Framework for Space-Time Video Super-Resolution,http://arxiv.org/abs/2104.07473,2021-04-15,seed
+20,39,2103.10081,01293ff1653ab12277cb2e85eecb72bc2840b0ae,Self-Supervised Adaptation for Video Super-Resolution,http://arxiv.org/abs/2103.10081,2021-03-18,seed
+21,4,2011.09634,f416cdb1cd51a73fdb7f8f4194308798ae57033c,Watch and Learn: Mapping Language and Noisy Real-world Videos with Self-supervision,http://arxiv.org/abs/2011.09634,2020-11-19,seed
+22,101,2210.02303,498ac9b2e494601d20a3d0211c16acf2b7954a54,Imagen Video: High Definition Video Generation with Diffusion Models,http://arxiv.org/abs/2210.02303,2022-10-05,seed
+23,36,2103.13716,a122250dddb137f41ffbb534878794f46f740e00,Vectorization and Rasterization: Self-Supervised Learning for Sketch and Handwriting,http://arxiv.org/abs/2103.13716,2021-03-25,seed
+24,40,2410.03810,c785c4144d3ab565e828f89057251bccbfa7839a,Exploring the Limitations of Mamba in COPY and CoT Reasoning,http://arxiv.org/abs/2410.03810,2024-10-04,seed
+25,30,2211.05304,455b16586ff3b4721f77c775c7dbcc519cd23cbc,Contrastive Self-Supervised Learning for Skeleton Representations,http://arxiv.org/abs/2211.05304,2022-11-10,seed
+26,88,1901.09005,a970d6b162cfdde4258cc2c356190cf516927b51,Revisiting Self-Supervised Visual Representation Learning,http://arxiv.org/abs/1901.09005,2019-01-25,seed
+27,63,2112.04585,9dfc490bef504d1a7a8070374919b13119e45d6c,MASTAF: A Model-Agnostic Spatio-Temporal Attention Fusion Network for Few-shot Video Classification,http://arxiv.org/abs/2112.04585,2021-12-08,seed
+28,117,2403.18636,64ab133d1054fffb131908711e4176958e2c6c58,A Diffusion-Based Generative Equalizer for Music Restoration,http://arxiv.org/abs/2403.18636,2024-03-27,seed
+29,82,2207.03774,ba0445eb665aa7d815388699f168f767df63fe24,Spatio-temporal error concealment in video by denoised temporal extrapolation refinement,http://arxiv.org/abs/2207.03774,2013-09-01,seed
+30,25,2103.13634,11ebbdf63f5aee64523e3487c80dfe2355a78db2,Asymmetric CNN for Image Superresolution,http://arxiv.org/abs/2103.13634,2021-03-25,seed

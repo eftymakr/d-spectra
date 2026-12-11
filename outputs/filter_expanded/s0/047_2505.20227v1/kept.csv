@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,22,2211.11191,76258d71923ec46e2f24a043c1a53359e67fab30,Correlative Preference Transfer with Hierarchical Hypergraph Network for Multi-Domain Recommendation,http://arxiv.org/abs/2211.11191,2022-11-21,seed
+2,25,2302.05990,5b5767b3b21cd24985b7f5c7c815cd4567566714,Exploiting Graph Structured Cross-Domain Representation for Multi-Domain Recommendation,http://arxiv.org/abs/2302.05990,2023-02-12,seed
+3,15,2202.12524,28e2a50fb05c5fc7a3c19a17d8548e48d9153991,MAMDR: A Model Agnostic Learning Framework for Multi-Domain Recommendation,http://arxiv.org/abs/2202.12524,2022-02-25,seed
+4,298,,e776b35d50f07998e0c4fdca6bfe1f21c364fddf,AutoTransfer: Instance Transfer for Cross-Domain Recommendations,https://www.semanticscholar.org/paper/e776b35d50f07998e0c4fdca6bfe1f21c364fddf,2023-07-18,ref
+5,343,,756e3e6c0956d1daa19367eb13115151b20eeb7f,Multi-Domain Sequential Recommendation via Domain Space Learning,https://www.semanticscholar.org/paper/756e3e6c0956d1daa19367eb13115151b20eeb7f,2024-07-10,ref
+6,413,2501.15118,93603d857bae2ab4caab03492f78542684f855ea,ABXI: Invariant Interest Adaptation for Task-Guided Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2501.15118,2025-01-25,citer
+7,197,2211.11964,40c66e4907df81b91b3620f12ad1026eaadeb9b7,"One for All, All for One: Learning and Transferring User Embeddings for Cross-Domain Recommendation",http://arxiv.org/abs/2211.11964,2022-11-22,ref
+8,100,1804.06769,a2fc3c1d4c546aa9a6f6031369b2a7f8c4551e27,CoNet: Collaborative Cross Networks for Cross-Domain Recommendation,http://arxiv.org/abs/1804.06769,2018-04-18,ref
+9,405,,1e2d7089ca778d34db6871fb68ab89b96e2fd5f1,A Multi-view Graph Contrastive Learning Framework for Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/1e2d7089ca778d34db6871fb68ab89b96e2fd5f1,2024-09-13,citer
+10,59,2311.13188,ff0cd1956b4325b0ec53ba7a117bd7d17f5bb38a,Cracking the Code of Negative Transfer: A Cooperative Game Theoretic Approach for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2311.13188,2023-10-21,seed
+11,17,2309.06217,e0d1066f8a3dfdd1ab22749c4f9b0eca0f440101,HAMUR: Hyper Adapter for Multi-Domain Recommendation,http://arxiv.org/abs/2309.06217,2023-09-12,seed
+12,289,2108.07976,36bc92e78aa2f8e2cb333d954958f0bd2d6c3800,A Unified Framework for Cross-Domain and Cross-System Recommendations,http://arxiv.org/abs/2108.07976,2021-08-18,ref
+13,228,1805.08727,0cf8acc092f6cb9ac317481940c9d57f2d3f3128,Algorithms and Theory for Multiple-Source Adaptation,http://arxiv.org/abs/1805.08727,2018-05-20,ref
+14,389,2206.12808,897625bd2170c385c1d67b7f3e80e885b9e02ca6,Memory-Guided Multi-View Multi-Domain Fake News Detection,http://arxiv.org/abs/2206.12808,2022-06-26,citer
+15,61,2303.01003,1efc31dc00504ffca9656d08aefd1e3264650c50,Target Domain Data induces Negative Transfer in Mixed Domain Training with Disjoint Classes,http://arxiv.org/abs/2303.01003,2023-03-02,seed
+16,407,2310.14304,71aa4204cc7ce745cbe0073ea78a1d197132596a,One Model for All: Large Language Models Are Domain-Agnostic Recommendation Systems,http://arxiv.org/abs/2310.14304,2023-10-22,citer
+17,202,,05b1fba34674cd7b7ed3fd1baffc4166961a95b9,Your Tweets Reveal What You Like: Introducing Cross-media Content Information into Multi-domain Recommendation,https://www.semanticscholar.org/paper/05b1fba34674cd7b7ed3fd1baffc4166961a95b9,2018-07-01,ref
+18,311,2012.04357,6427b12aa3ddb4c89b7879c43267cd4a9f0ad1c7,DE-RRD: A Knowledge Distillation Framework for Recommender System,http://arxiv.org/abs/2012.04357,2020-10-19,ref
+19,206,2012.08952,c521a7eac186066b2d0676fa5dac2ca67eb62cab,Scenario-aware and Mutual-based approach for Multi-scenario Recommendation in E-Commerce,http://arxiv.org/abs/2012.08952,2020-11-01,ref
+20,384,,f118a713952c49f96382d9b8fdc153d9f54bcd3c,Multimodal Hate Speech Detection via Cross-Domain Knowledge Transfer,https://www.semanticscholar.org/paper/f118a713952c49f96382d9b8fdc153d9f54bcd3c,2022-10-10,citer
+21,38,2108.04441,8475125bc52fd612d955eca64f93cf3de2056b8e,Domain-Aware Universal Style Transfer,http://arxiv.org/abs/2108.04441,2021-08-10,seed
+22,201,1812.02391,d8d680aea59295c020b9d53d78dd8d954a876845,Meta-Transfer Learning for Few-Shot Learning,http://arxiv.org/abs/1812.02391,2018-12-06,ref
+23,172,1903.04064,865100f1b248723f48fc5d2c68be0421fd24ff48,Sliced Wasserstein Discrepancy for Unsupervised Domain Adaptation,http://arxiv.org/abs/1903.04064,2019-03-10,ref
+24,37,2401.00797,8d9f41896ee36f9c1f78593dc1e5817a246ddd0f,Curriculum-scheduled knowledge distillation from multiple pre-trained teachers for multi-domain sequential recommendation,http://arxiv.org/abs/2401.00797,2024-01-01,seed
+25,76,2108.05930,24fe0e6b37dfaee1c88f59f020a5088caa280c48,A Systematic Benchmarking Analysis of Transfer Learning for Medical Image Analysis,http://arxiv.org/abs/2108.05930,2021-08-12,seed
+26,66,2201.05867,da18398274bec87d3568acfd6aba6977be7ba6b8,Transferability in Deep Learning: A Survey,http://arxiv.org/abs/2201.05867,2022-01-15,seed
+27,431,,64973953b55ab762026a0ec7a92729f75e279d4f,"MultiDAN: Unsupervised, Multistage, Multisource and Multitarget Domain Adaptation for Semantic Segmentation of Remote Sensing Images",https://www.semanticscholar.org/paper/64973953b55ab762026a0ec7a92729f75e279d4f,2024-10-28,citer
+28,332,1706.06978,b8c6ccd5c1eb4f9837fc4877d27e55b7349781be,Deep Interest Network for Click-Through Rate Prediction,http://arxiv.org/abs/1706.06978,2017-06-21,ref
+29,77,1210.7056,856b6cc96b627a1bcf65132e517b0e27ceda8099,Selective Transfer Learning for Cross Domain Recommendation,http://arxiv.org/abs/1210.7056,2012-10-26,seed
+30,215,,24a473700894dbfab0bfd9dc3d542acfeef66bca,Cross-Domain Recommendation via Preference Propagation GraphNet,https://www.semanticscholar.org/paper/24a473700894dbfab0bfd9dc3d542acfeef66bca,2019-11-03,ref

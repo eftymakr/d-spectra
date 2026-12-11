@@ -1,0 +1,25 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,19,1903.11027,9e475a514f54665478aac6038c262e5a6bac5e64,nuScenes: A Multimodal Dataset for Autonomous Driving,http://arxiv.org/abs/1903.11027,2019-03-26,seed
+2,54,2309.03734,e0cd60096a94b74e3b4273bbadb7c5e17dc2e6cb,ClusterFusion: Leveraging Radar Spatial Features for Radar-Camera 3D Object Detection in Autonomous Vehicles,http://arxiv.org/abs/2309.03734,2023-09-07,seed
+3,23,2211.01871,d0d55c93f802fbd32f9c659807c4ae98b9c17a62,Spatiotemporal Calibration of 3-D Millimetre-Wavelength Radar-Camera Pairs,http://arxiv.org/abs/2211.01871,2022-11-03,seed
+4,4,1904.08743,e7ae8175bb9909d63ad28976f8bbeab570be3ea5,Targetless Rotational Auto-Calibration of Radar and Camera for Intelligent Transportation Systems,http://arxiv.org/abs/1904.08743,2019-04-18,seed
+5,31,2404.16548,28e27b0085b0184f12422e5c97ec43eceeedc6f1,Cross-Domain Spatial Matching for Camera and Radar Sensor Data Fusion in Autonomous Vehicle Perception System,http://arxiv.org/abs/2404.16548,2024-04-25,seed
+6,13,2307.15264,409847f0017d96e85d323142d71895dd797c468b,3D Radar and Camera Co-Calibration: A flexible and Accurate Method for Target-based Extrinsic Calibration,http://arxiv.org/abs/2307.15264,2023-05-01,seed
+7,45,2410.19872,c5bc8bf367532092e35cf1573c68d01bc76b7518,Radar and Camera Fusion for Object Detection and Tracking: A Comprehensive Survey,http://arxiv.org/abs/2410.19872,2024-10-24,seed
+8,50,2305.15883,90d61404fcfc6d7585adbc061a824c1c8cc22309,RC-BEVFusion: A Plug-In Module for Radar-Camera Bird's Eye View Feature Fusion,http://arxiv.org/abs/2305.15883,2023-05-25,seed
+9,52,2412.12799,e7124f61cf8a3961c2b41d334d8a49363e33036d,RCTrans: Radar-Camera Transformer via Radar Densifier and Sequential Decoder for 3D Object Detection,http://arxiv.org/abs/2412.12799,2024-12-17,seed
+10,10,2309.00787,dd83bef80ecc1769583571d350d028594f2ab09f,Online Targetless Radar-Camera Extrinsic Calibration Based on the Common Features of Radar and Camera,http://arxiv.org/abs/2309.00787,2023-08-28,seed
+11,40,2411.10293,79f8867c5dc08bef559410eedfa8a52adecf2bc8,RETR: Multi-View Radar Detection Transformer for Indoor Perception,http://arxiv.org/abs/2411.10293,2024-11-15,seed
+12,55,2502.13071,2f852cc3e8da98e7c918ed122fd05ca22c8524e7,RobuRCDet: Enhancing Robustness of Radar-Camera Fusion in Bird's Eye View for 3D Object Detection,http://arxiv.org/abs/2502.13071,2025-02-18,seed
+13,41,2103.07825,3be3b64b307f859e93479913fcb7ef0dc568843b,Radar Camera Fusion via Representation Learning in Autonomous Driving,http://arxiv.org/abs/2103.07825,2021-03-14,seed
+14,2,2303.10559,4bc868bbbb1340d24ad0e005e7cbf3e55c5d57b1,Deep Learning for Camera Calibration and Beyond: A Survey,http://arxiv.org/abs/2303.10559,2023-03-19,seed
+15,27,2108.10637,125acdb500e3e0ce1db47bbfa95642e261c891d0,Full-Velocity Radar Returns by Radar-Camera Fusion,http://arxiv.org/abs/2108.10637,2021-08-24,seed
+16,17,1910.08859,7f68dbc737d8d04b41013a2dd1301d390e245f70,Microwave Photonic Exciter Unit for Radar System,http://arxiv.org/abs/1910.08859,2019-10-19,seed
+17,6,2309.00268,3508c094c2528ab3404b6713ffa8535e99d9ae38,Concept for an Automatic Annotation of Automotive Radar Data Using AI-segmented Aerial Camera Images,http://arxiv.org/abs/2309.00268,2023-09-01,seed
+18,68,2504.02477,b601ae26f7c7c0bcd81a64a781475bb16e6c5502,Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision,http://arxiv.org/abs/2504.02477,2025-04-03,seed
+19,37,1603.02493,7080ebadd85a6534dd51a1f8cc6c9831700c39c3,Clifford Theory for Glider Representations,http://arxiv.org/abs/1603.02493,2016-03-08,seed
+20,39,2312.09790,1d8fe4875a590581a763970f0540238dc41f30bd,End-to-End Training of Neural Networks for Automotive Radar Interference Mitigation,http://arxiv.org/abs/2312.09790,2023-11-06,seed
+21,46,2004.08463,511f90bb9114382f492847f5743d339072edc4c2,A unified calibration framework for 21 cm cosmology,http://arxiv.org/abs/2004.08463,2020-04-17,seed
+22,70,2408.02075,6e49eca098d553a797a9545a90b4b4f0fe324c83,FDiff-Fusion: Denoising diffusion fusion network based on fuzzy learning for 3D medical image segmentation,http://arxiv.org/abs/2408.02075,2024-07-01,seed
+23,61,1003.1598,037a7c2e74397924d07e02509bfc1bd4491ac36e,Information fusion in the immune system,http://arxiv.org/abs/1003.1598,2010-03-08,seed
+24,7,2405.01023,dd9bc3d2ca783c831a0cc67baf532ed4e61ed06d,Experimental Evaluation of Moving Target Compensation in High Time-Bandwidth Noise Radar,http://arxiv.org/abs/2405.01023,2023-09-20,seed

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,57,2502.00992,b47d4209193a16cd29a0aa6ace5b694914e97be0,FCBoost-Net: A Generative Network for Synthesizing Multiple Collocated Outfits via Fashion Compatibility Boosting,http://arxiv.org/abs/2502.00992,2023-10-26,seed
+2,83,2203.16161,ccfd31923594df432138fb5d478ce0fbf5fc8a88,Recommendation of Compatible Outfits Conditioned on Style,http://arxiv.org/abs/2203.16161,2022-03-30,seed
+3,67,2502.08674,29f8899d52b0faac93723cebd7b60ae0f5721b50,COutfitGAN: Learning to Synthesize Compatible Outfits Supervised by Silhouette Masks and Fashion Styles,http://arxiv.org/abs/2502.08674,2025-02-12,seed
+4,61,2502.06827,69139c7fc6f55b7b14efcf233d8fbcbbb9701427,Learning to Synthesize Compatible Fashion Items Using Semantic Alignment and Collocation Classification: An Outfit Generation Framework,http://arxiv.org/abs/2502.06827,2022-09-15,seed
+5,80,2211.16353,1ded5f8601f1c0dc2f644cb707390a7dbe92cfac,Outfit Generation and Recommendation - An Experimental Study,http://arxiv.org/abs/2211.16353,2022-11-29,seed
+6,91,1608.03016,73c8527f51066ce51655b98498eb31c7f111660b,Mining Fashion Outfit Composition Using an End-to-End Deep Learning Approach on Set Data,http://arxiv.org/abs/1608.03016,2016-08-10,seed
+7,40,2404.13846,315a5cb5dbbbe2be8468b2bb7c62ea72af8930da,Filtered Direct Preference Optimization,http://arxiv.org/abs/2404.13846,2024-04-22,seed
+8,65,2206.05982,0b237f00006486c726a0a6803f6b3808772960ff,Learning Fashion Compatibility from In-the-wild Images,http://arxiv.org/abs/2206.05982,2022-06-13,seed
+9,82,2404.18040,f9008d79cf9b05857fad3371cb123234d39b5cae,Fashion Recommendation: Outfit Compatibility using GNN,http://arxiv.org/abs/2404.18040,2024-04-28,seed
+10,85,1902.08009,80287ee3fa949dbdb40f1cf2b9fa34af2bf11623,Dressing as a Whole: Outfit Compatibility Learning Based on Node-wise Graph Neural Networks,http://arxiv.org/abs/1902.08009,2019-02-21,seed
+11,90,2407.00289,aec5922c6f689cea2ed911aea992c605accd90f5,Personalised Outfit Recommendation via History-aware Transformers,http://arxiv.org/abs/2407.00289,2024-06-29,seed
+12,37,2502.04370,f6ceaa899b85a978020f534c587adabaf9a694d1,DreamDPO: Aligning Text-to-3D Generation with Human Preferences via Direct Preference Optimization,http://arxiv.org/abs/2502.04370,2025-02-05,seed
+13,38,2303.00957,c6478decdfff11ccbd085967c2f83aea11927a46,Preference Transformer: Modeling Human Preferences using Transformers for RL,http://arxiv.org/abs/2303.00957,2023-03-02,seed
+14,29,1905.01866,4330aab5e043be0bc4d4c386a6ff72b99b7b4409,POG: Personalized Outfit Generation for Fashion Recommendation at Alibaba iFashion,http://arxiv.org/abs/1905.01866,2019-05-06,seed
+15,106,1804.09979,bf46edab27ebfff20e74a3175f9daa6f0b448bc5,Recommending Outfits from Personal Closet,http://arxiv.org/abs/1804.09979,2018-03-12,seed
+16,78,2206.12622,ab721c8c1ec6e4ae15e58c357bf505de2cbe0947,Sat: Self-Adaptive Training for Fashion Compatibility Prediction,http://arxiv.org/abs/2206.12622,2022-06-25,seed
+17,41,2402.05941,fd284763e78c94d43a826063550b3977ec215e92,Character-based Outfit Generation with Vision-augmented Style Extraction via LLMs,http://arxiv.org/abs/2402.05941,2023-12-15,seed
+18,95,2311.16630,82485e9b780c2d83aa0d72490ab85a77e8b2e677,Outfit Completion via Conditional Set Transformation,http://arxiv.org/abs/2311.16630,2023-11-28,seed
+19,30,1906.07273,0c8c67b7866dd14741bca7eb476cf8910625dd8a,Coherent and controllable outfit generation,http://arxiv.org/abs/1906.07273,2019-06-17,seed
+20,89,1912.08967,78614c2c401447aeb59b0534dc76e2d307bbab6d,Fashion Outfit Complementary Item Retrieval,http://arxiv.org/abs/1912.08967,2019-12-19,seed
+21,62,1707.05691,1686a73010fadf9c78b2d617a74d8e981fd7a290,Learning Fashion Compatibility with Bidirectional LSTMs,http://arxiv.org/abs/1707.05691,2017-07-18,seed
+22,48,1902.01096,890520ca24c3bb91c817deec386c3bee6bf506f8,FiNet: Compatible and Diverse Fashion Image Inpainting,http://arxiv.org/abs/1902.01096,2019-02-04,seed
+23,102,2504.09915,b81dcae05e0c3b723f72ec3a2fb0b5188082ffad,StePO-Rec: Towards Personalized Outfit Styling Assistant via Knowledge-Guided Multi-Step Reasoning,http://arxiv.org/abs/2504.09915,2025-04-14,seed
+24,36,2005.12566,6089f063ebd5995c69a92b66f15779563a622809,Hierarchical Fashion Graph Network for Personalized Outfit Recommendation,http://arxiv.org/abs/2005.12566,2020-05-26,seed
+25,87,1904.00741,1c9d77be1936e489d213010bd0772b52f3be46a9,Fashion Outfit Generation for E-commerce,http://arxiv.org/abs/1904.00741,2019-03-01,seed
+26,34,2304.08098,0b4f126c58938c5833247c6113336224adb36632,Transformer-Based Graph Neural Networks for Outfit Generation,http://arxiv.org/abs/2304.08098,2023-04-17,seed
+27,76,2502.13081,7aef1c9ad2c4f23b57a73f739f5222b5c07355fd,Personalized Image Generation with Deep Generative Models: A Decade Survey,http://arxiv.org/abs/2502.13081,2025-02-18,seed
+28,27,1806.08977,9c9e27fffae6103b09ea0e6dd4ddad0e6d63064d,Explainable Outfit Recommendation with Joint Outfit Matching and Comment Generation,http://arxiv.org/abs/1806.08977,2018-06-23,seed
+29,0,2407.14477,9875390100a25da7855e9c7cb25fcd9a6c35e9e0,Data-Centric Human Preference with Rationales for Direct Preference Alignment,http://arxiv.org/abs/2407.14477,2024-07-19,seed
+30,74,2005.06584,b91e22f851ee8070331749500b581a08a27eba9b,Fashion Recommendation and Compatibility Prediction Using Relational Network,http://arxiv.org/abs/2005.06584,2020-05-13,seed

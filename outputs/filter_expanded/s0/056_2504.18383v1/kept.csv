@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,334,2501.15118,93603d857bae2ab4caab03492f78542684f855ea,ABXI: Invariant Interest Adaptation for Task-Guided Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2501.15118,2025-01-25,citer
+2,342,,e33f51c13728bedeeb54a76b398949a381d6152f,LLMCDSR: Enhancing Cross-Domain Sequential Recommendation with Large Language Models,https://www.semanticscholar.org/paper/e33f51c13728bedeeb54a76b398949a381d6152f,2025-01-28,citer
+3,455,2112.06460,7e8ed8d7ed0bfa725ae14a1fa534fc67bc757b74,Improving Sequential Recommendations via Bidirectional Temporal Data Augmentation With Pre-Training,http://arxiv.org/abs/2112.06460,2021-12-13,citer
+4,447,,c7a7868173b881a7dc883308c4aa730040704297,Inter- and Intra-Domain Potential User Preferences for Cross-Domain Recommendation,https://www.semanticscholar.org/paper/c7a7868173b881a7dc883308c4aa730040704297,,citer
+5,443,,e0597f7acc26af232f017dcffef57689bdef770c,Neighbor interaction-based personalised transfer for cross-domain recommendation,https://www.semanticscholar.org/paper/e0597f7acc26af232f017dcffef57689bdef770c,2023-09-29,citer
+6,450,,d6970cbd390f29fb1f5bf35ab14d83d4639a5079,Sequential and Graphical Cross-Domain Recommendations with a Multi-View Hierarchical Transfer Gate,https://www.semanticscholar.org/paper/d6970cbd390f29fb1f5bf35ab14d83d4639a5079,2023-06-19,ref
+7,408,,6e23763065220957c4e59490dc85bff0e103c57a,Exploiting high-order behaviour patterns for cross-domain sequential recommendation,https://www.semanticscholar.org/paper/6e23763065220957c4e59490dc85bff0e103c57a,2022-10-27,ref
+8,382,,6a70d16750c6334a4df6a74b91f4261c504e502b,Contrastive cross-domain sequential recommendation via emphasized intention features,https://www.semanticscholar.org/paper/6a70d16750c6334a4df6a74b91f4261c504e502b,2024-07-01,citer
+9,354,2409.19574,1fb513418b381a60f2256023c94ad017d56656fc,The Devil is in the Sources! Knowledge Enhanced Cross-Domain Recommendation in an Information Bottleneck Perspective,http://arxiv.org/abs/2409.19574,2024-09-29,citer
+10,10,1803.01542,15a8327550516a29ae957e8cf18653c99ee377b5,Cross-domain novelty seeking trait mining for sequential recommendation,http://arxiv.org/abs/1803.01542,2018-03-05,seed
+11,117,,24a473700894dbfab0bfd9dc3d542acfeef66bca,Cross-Domain Recommendation via Preference Propagation GraphNet,https://www.semanticscholar.org/paper/24a473700894dbfab0bfd9dc3d542acfeef66bca,2019-11-03,ref
+12,25,2408.08209,bed6c75735cb1899a1e5d027cc0d27f6ea70bbff,Modeling Domain and Feedback Transitions for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2408.08209,2024-08-15,seed
+13,293,1903.10794,7b93fea8716b3069d48962c715f3ddfcb0d1971f,RecSys-DAN: Discriminative Adversarial Networks for Cross-Domain Recommender Systems,http://arxiv.org/abs/1903.10794,2019-03-26,ref
+14,262,2312.02443,cf659af952ee98182f9dc7cd6173bad55aa57daa,E4SRec: An Elegant Effective Efficient Extensible Solution of Large Language Models for Sequential Recommendation,http://arxiv.org/abs/2312.02443,2023-12-05,ref
+15,213,,4cfa14ea8ac5ce537a131cf7125fad3db5c2a611,Towards Universal Cross-Domain Recommendation,https://www.semanticscholar.org/paper/4cfa14ea8ac5ce537a131cf7125fad3db5c2a611,2023-02-27,ref
+16,423,2407.17802,67bdda3173127e7e8f1c051553a8effc05e67535,Sample enrichment via temporary operations on subsequences for sequential recommendation,http://arxiv.org/abs/2407.17802,2024-07-25,citer
+17,136,2008.07873,39dbb388062b63e82e984d46e2c20b5ca9885b42,S3-Rec: Self-Supervised Learning for Sequential Recommendation with Mutual Information Maximization,http://arxiv.org/abs/2008.07873,2020-08-18,ref
+18,457,2310.13303,1c58561c408b77c4ab9b017614cd1fab1f79646e,Motif-based Prompt Learning for Universal Cross-domain Recommendation,http://arxiv.org/abs/2310.13303,2023-10-20,citer
+19,355,2405.12473,34b6038c761cb754c8e3f4637281427ef69e67b0,Learning Partially Aligned Item Representation for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2405.12473,2024-05-21,ref
+20,358,2310.14304,71aa4204cc7ce745cbe0073ea78a1d197132596a,One Model for All: Large Language Models Are Domain-Agnostic Recommendation Systems,http://arxiv.org/abs/2310.14304,2023-10-22,ref
+21,48,2406.03085,ee44c5421131ce49987ed6208113ae4cc8efb963,Exploring User Retrieval Integration towards Large Language Models for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2406.03085,2024-06-05,seed
+22,22,2311.04760,051362c83e2dd35fd08928748b8ebb38f2fd50c0,Towards Open-world Cross-Domain Sequential Recommendation: A Model-Agnostic Contrastive Denoising Approach,http://arxiv.org/abs/2311.04760,2023-11-08,seed
+23,7,2304.03891,4ef2669f17aa5126561fa57f1e8be8739d925969,Contrastive Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2304.03891,2022-10-17,seed
+24,360,2501.19232,b339e74f5e88ed4fc34f0ce81eefc63757e30733,LLM-RecG: A Semantic Bias-Aware Framework for Zero-Shot Sequential Recommendation,http://arxiv.org/abs/2501.19232,2025-01-31,citer
+25,335,,fb369a92e2107b88000eb3511081e5a5c981281e,Heterogeneous Graph Transfer Learning for Category-aware Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/fb369a92e2107b88000eb3511081e5a5c981281e,2025-04-22,citer
+26,344,,27670ed18e96550c674e022e284fc5356a7458c2,Proxy-Aware Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/27670ed18e96550c674e022e284fc5356a7458c2,2023-06-18,ref
+27,21,2401.04971,97f8dd529cb2d4a71e818c126b189c6d8308f245,A Survey on Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2401.04971,2024-01-10,seed
+28,381,,1946ca2522c0bf7129a63a0e9a8b53190ca5eee1,Explicitly modeling relationships between domain-specific and domain-invariant interests for cross-domain recommendation,https://www.semanticscholar.org/paper/1946ca2522c0bf7129a63a0e9a8b53190ca5eee1,2024-10-28,citer
+29,8,2502.15694,dddd245b6b421b2a98c4ba0dec7275006f625c7f,Image Fusion for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2502.15694,2024-12-31,seed
+30,58,2309.09261,41c3745b834cb3147cc956d9d39e86028649b1e9,Leveraging Large Language Models for Sequential Recommendation,http://arxiv.org/abs/2309.09261,2023-09-14,seed

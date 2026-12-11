@@ -1,0 +1,26 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,4,1906.01829,8112e6c7a5284e012485dc534dedc4047e434f3a,Binarized Collaborative Filtering with Distilling Graph Convolutional Networks,http://arxiv.org/abs/1906.01829,2019-06-05,seed
+2,22,2505.11552,f17941283738b30e390a033c9abd65bc141c7693,GSPRec: On Improving Item Representations in Graph Signal Processing for Collaborative Filtering,http://arxiv.org/abs/2505.11552,2025-05-15,seed
+3,32,1803.03502,a37b5e6ac8268ca33fb4d513335ee10c2364a393,Collaborative Filtering with Graph-Based Implicit Feedback,http://arxiv.org/abs/1803.03502,2017-12-01,seed
+4,38,2401.12590,4a29c5afccf4b31cf54d2942e3f23fcb2c65cecd,PolyCF: Towards the Optimal Spectral Graph Filters for Collaborative Filtering,http://arxiv.org/abs/2401.12590,2024-01-23,seed
+5,43,2202.06200,3fe92dae73a1d98a52a73c1c46a5be3dafd0c14d,Improving Graph Collaborative Filtering with Neighborhood-enriched Contrastive Learning,http://arxiv.org/abs/2202.06200,2022-02-13,seed
+6,71,1803.09065,e5e6059b26728b1f9a888a8fd5a017b2ec00915d,Near-lossless Binarization of Word Embeddings,http://arxiv.org/abs/1803.09065,2018-03-24,seed
+7,33,2311.06777,9d06b8ea5de7d662560091af0dd1614f580a3c9b,Alleviating Behavior Data Imbalance for Multi-Behavior Graph Collaborative Filtering,http://arxiv.org/abs/2311.06777,2023-11-12,seed
+8,40,2007.01764,9d4901609a00d42cba00ffcb3c337bd3830140f6,Disentangled Graph Collaborative Filtering,http://arxiv.org/abs/2007.01764,2020-07-03,seed
+9,30,2302.02113,6fa773650bbe682a8759d5a2f5083da02e97a244,Personalized Graph Signal Processing for Collaborative Filtering,http://arxiv.org/abs/2302.02113,2023-02-04,seed
+10,15,1805.03352,7b1858b7dde70f15c4daad7162ff051ffb3a43c1,Learning over Knowledge-Base Embeddings for Recommendation,http://arxiv.org/abs/1805.03352,2018-03-17,seed
+11,31,2203.15789,c76d23247523243be232f0db25546c77d23fe244,Revisiting Neighborhood-based Link Prediction for Collaborative Filtering,http://arxiv.org/abs/2203.15789,2022-03-29,seed
+12,93,1912.04229,e4633d0a5d390fe81cecc817486175af1fd78fe6,DCIL: Deep Contextual Internal Learning for Image Restoration and Image Retargeting,http://arxiv.org/abs/1912.04229,2019-12-09,seed
+13,14,1804.08891,78998dbcc6f05d511ff91080fb5823cb7d722862,A multi-level collaborative filtering method that improves recommendations,http://arxiv.org/abs/1804.08891,2016-04-15,seed
+14,20,1809.06120,c3007fa342ac22b9c5bc4c8d6525293b7ff394cf,cf2vec: Collaborative Filtering algorithm selection using graph distributed representations,http://arxiv.org/abs/1809.06120,2018-09-17,seed
+15,5,1708.03058,ddf8ca3fccd3e301ed96600391b889004d0b4690,Online Interactive Collaborative Filtering Using Multi-Armed Bandit with Dependent Arms,http://arxiv.org/abs/1708.03058,2017-08-10,seed
+16,3,2310.00034,ce15b4255bcf79781906c7830973a9df39e7fe24,PB-LLM: Partially Binarized Large Language Models,http://arxiv.org/abs/2310.00034,2023-09-29,seed
+17,13,1910.08249,d253acd52a1eff4cbde4aa04f41f38968c14feca,Relational Graph Representation Learning for Open-Domain Question Answering,http://arxiv.org/abs/1910.08249,2019-10-18,seed
+18,0,1309.6786,49b70ff3811980e7822d25a557b245ec249e66f0,One-class Collaborative Filtering with Random Graphs: Annotated Version,http://arxiv.org/abs/1309.6786,2013-09-26,seed
+19,501,1408.5939,,Planar Induced Subgraphs of Sparse Graphs,http://arxiv.org/abs/1408.5939,2014-08-25,seed
+20,68,2009.10290,3b4ba86e2d4a47b55a4efd3b821ab05cd00d3d9c,Event co-reference resolution via a multi-loss neural network without using argument information,http://arxiv.org/abs/2009.10290,2019-10-09,seed
+21,78,2406.09882,4a41716dff8c56051c232e816cfbeaaf2fd3d1c4,Harm Mitigation in Recommender Systems under User Preference Dynamics,http://arxiv.org/abs/2406.09882,2024-06-14,seed
+22,52,1902.02292,24a90dde4745817ac551437da516d048a5b84b7a,Information Flow in Computational Systems,http://arxiv.org/abs/1902.02292,2019-02-06,seed
+23,81,2105.04026,79464be4efb538055ebb3d20c4720c8f77218644,The Modern Mathematics of Deep Learning,http://arxiv.org/abs/2105.04026,2021-05-09,seed
+24,39,2210.17101,41bb985bed6aa291db1c2857b60f0fa5a28f0000,Unrolled Graph Learning for Multi-Agent Collaboration,http://arxiv.org/abs/2210.17101,2022-10-31,seed
+25,101,1706.09552,d4fd82b9ac483e2d91e45d850e0adeff93531f33,Chord Label Personalization through Deep Learning of Integrated Harmonic Interval-based Representations,http://arxiv.org/abs/1706.09552,2017-06-29,seed

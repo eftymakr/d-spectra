@@ -1,0 +1,18 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,1,2408.02152,15ac4551a6fc199e247c2ff6bd63ff2014c61f07,Generative Retrieval with Few-shot Indexing,http://arxiv.org/abs/2408.02152,2024-08-04,seed
+2,6,2504.09935,910df4e868f846750c0927008ea1638995a13d1d,Constrained Auto-Regressive Decoding Constrains Generative Retrieval,http://arxiv.org/abs/2504.09935,2025-04-14,seed
+3,25,2304.04171,d66fe1ade1f2548bdcebd58005cf5fe7153ad9ca,Learning to Tokenize for Generative Retrieval,http://arxiv.org/abs/2304.04171,2023-04-09,seed
+4,15,2305.13859,66356ab8b2ee57667c7bd73cea862e0ccc098866,Generative Retrieval via Term Set Generation,http://arxiv.org/abs/2305.13859,2023-05-23,seed
+5,0,2504.05181,ea9f2b40e15cf26943e16dcc3982b6168a31ec0b,Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval,http://arxiv.org/abs/2504.05181,2025-04-07,seed
+6,19,2404.08137,ffdf6474e60aab29c7e08489ed6ee19ae5c6d86b,Generative Information Retrieval Evaluation,http://arxiv.org/abs/2404.08137,2024-04-11,seed
+7,80,1708.08291,60a102ca8091f41b9bc9cb40da598503b24b354a,On Type-Aware Entity Retrieval,http://arxiv.org/abs/1708.08291,2017-08-28,seed
+8,11,2404.07220,8f06a8cff762b5ce6337d3b617442c72a46374a4,Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retrievers,http://arxiv.org/abs/2404.07220,2024-03-22,seed
+9,14,2102.11903,e9aa703d07e945d3e59b86786bd01f721e54caa8,Neural ranking models for document retrieval,http://arxiv.org/abs/2102.11903,2021-02-23,seed
+10,23,2503.01763,d383c8afc3ba9e40b500cd8926dc36bd21bce0ae,Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models,http://arxiv.org/abs/2503.01763,2025-03-03,seed
+11,44,1807.00938,411e0192be6aabce9431d44a872931aadee5d848,Topic Discovery in Massive Text Corpora Based on Min-Hashing,http://arxiv.org/abs/1807.00938,2018-07-03,seed
+12,77,2409.00851,04b497c0bb3a3677190fc2a9a0e3964472f3e543,Dissecting Temporal Understanding in Text-to-Audio Retrieval,http://arxiv.org/abs/2409.00851,2024-09-01,seed
+13,79,1904.05737,1f9f767e263146d136c594a441072a6664af8b43,Investigating Retrieval Method Selection with Axiomatic Features,http://arxiv.org/abs/1904.05737,2019-04-11,seed
+14,42,1805.07274,42d46d46eb75173fdb3c9891d10b3143cb43b380,Language Expansion In Text-Based Games,http://arxiv.org/abs/1805.07274,2018-05-17,seed
+15,460,,,On the Evaluation and Comparison of Taggers: The Effect of Noise in Testing Corpora,,1998-09-28,seed
+16,37,2009.07935,d14c520360c9b1186379cb54bbd292128fff0a4d,Towards an Objective Metric for the Performance of Exact Triangle Count,http://arxiv.org/abs/2009.07935,2020-09-16,seed
+17,21,2310.09243,e7e5d8669eb98e6b41dc4ef2fc1872f8c83eebf9,Augmented Computational Design: Methodical Application of Artificial Intelligence in Generative Design,http://arxiv.org/abs/2310.09243,2023-10-13,seed

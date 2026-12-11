@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,81,2008.03388,69a5264df33c45bf826cd00c6671f54a40da4c67,Controllable Neural Prosody Synthesis,http://arxiv.org/abs/2008.03388,2020-08-07,seed
+2,472,2412.06602,41a091d554709dc597a52e488389395191e7a61e,Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey,http://arxiv.org/abs/2412.06602,2024-12-09,citer
+3,233,,968379e8dd6638b15519be82652a2273531ebf2f,A Vector Quantized Variational Autoencoder (VQ-VAE) Autoregressive Neural $F_0$ Model for Statistical Parametric Speech Synthesis,https://www.semanticscholar.org/paper/968379e8dd6638b15519be82652a2273531ebf2f,,ref
+4,242,1909.10155,b8333963567e9ef65c059466c03b0fbee3eaec6a,Verified Uncertainty Calibration,http://arxiv.org/abs/1909.10155,2019-09-23,ref
+5,255,1912.06813,bf03f2ebdace496593bc4a530c6ff6bf6c71149e,Voice Transformer Network: Sequence-to-Sequence Voice Conversion Using Transformer with Text-to-Speech Pretraining,http://arxiv.org/abs/1912.06813,2019-12-14,ref
+6,192,1911.02508,653864b10564ab4712c07a3d4043a1d794b13c46,Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods,http://arxiv.org/abs/1911.02508,2019-11-06,ref
+7,106,2204.11634,ff746bf65fdbb8cd6dadeb8d7978f2673a397e11,Integrating Prior Knowledge in Post-hoc Explanations,http://arxiv.org/abs/2204.11634,2022-04-25,seed
+8,96,1906.04774,27e88f8a9cb78be72ea885bcb0b0dc07b8877d24,Issues with post-hoc counterfactual explanations: a discussion,http://arxiv.org/abs/1906.04774,2019-06-11,seed
+9,8,2402.14523,5428341c98bfaf4dfeac1a25ef22b56ab3480e64,Daisy-TTS: Simulating Wider Spectrum of Emotions via Prosody Embedding Decomposition,http://arxiv.org/abs/2402.14523,2024-02-22,seed
+10,271,,9bb28869d9808b12273c42229c2d1aa564e5bac8,A circumplex model of affect.,https://www.semanticscholar.org/paper/9bb28869d9808b12273c42229c2d1aa564e5bac8,1980-12-01,ref
+11,102,2006.12807,fc711e5e3ef10ca525ca74dddf85e3b5d3de3abe,Post-hoc Calibration of Neural Networks by g-Layers,http://arxiv.org/abs/2006.12807,2020-06-23,seed
+12,235,1806.07538,0cf102da6dd4276115c63cbb6797f24ed450fea1,Towards Robust Interpretability with Self-Explaining Neural Networks,http://arxiv.org/abs/1806.07538,2018-06-20,ref
+13,355,,3982a48c833e376ff0991faf31e1cd0b00bba0aa,"Deep learning-based expressive speech synthesis: a systematic review of approaches, challenges, and resources",https://www.semanticscholar.org/paper/3982a48c833e376ff0991faf31e1cd0b00bba0aa,2024-02-12,citer
+14,478,2307.00020,a35daeb47e7632adc5bb742c436163221225dc64,CASEIN: Cascading Explicit and Implicit Control for Fine-grained Emotion Intensity Regulation,http://arxiv.org/abs/2307.00020,2023-06-27,citer
+15,42,2306.11327,3590cf6ae100683c0fc9f56b8d0869017f0adab7,eCat: An End-to-End Model for Multi-Speaker TTS & Many-to-Many Fine-Grained Prosody Transfer,http://arxiv.org/abs/2306.11327,2023-06-20,seed
+16,426,,33767bbd14c9d84e3f18306bfd84fcc7bf3784d8,PE-Wav2vec: A Prosody-Enhanced Speech Model for Self-Supervised Prosody Learning in TTS,https://www.semanticscholar.org/paper/33767bbd14c9d84e3f18306bfd84fcc7bf3784d8,,citer
+17,301,2011.02252,446d4d883f790e0433e14ca40fd7b1cf672ace5c,Prosodic Representation Learning and Contextual Sampling for Neural Text-to-Speech,http://arxiv.org/abs/2011.02252,2020-11-04,ref
+18,156,2009.06775,546bb68164f2672f92db66dbf5bb3a02aee3f5a4,Controllable neural text-to-speech synthesis using intuitive prosodic features,http://arxiv.org/abs/2009.06775,2020-09-14,ref
+19,9,2110.02854,038ede76e6c9122f56178c956fb58015e9f18155,Prosody-TTS: An End-to-End Speech Synthesis System with Prosody Control,http://arxiv.org/abs/2110.02854,2021-10-06,seed
+20,155,2106.08352,55e666881f2b51ba94ab504a0131707da4a21ed2,Ctrl-P: Temporal Control of Prosodic Variation for Speech Synthesis,http://arxiv.org/abs/2106.08352,2021-06-15,ref
+21,469,2204.00768,a1915709887f8a7b070bb0131c573c2371152870,VQTTS: High-Fidelity Text-to-Speech Synthesis with Self-Supervised VQ Acoustic Feature,http://arxiv.org/abs/2204.00768,2022-04-02,citer
+22,66,2003.06686,6d3be7f3f4116a2da2c6300e8aaa6a65e836a764,Perception of prosodic variation for speech synthesis using an unsupervised discrete representation of F0,http://arxiv.org/abs/2003.06686,2020-03-14,seed
+23,464,2309.04156,570664bfc81537b4d48c937b9d1ac9c5009024aa,Cross-Utterance Conditioned VAE for Speech Generation,http://arxiv.org/abs/2309.04156,2023-09-08,citer
+24,128,1905.07195,73e3858de2024116d21999bbb71f879d4f8f751e,CHiVE: Varying Prosody in Speech Synthesis with a Linguistically Driven Dynamic Hierarchical Conditional Variational Network,http://arxiv.org/abs/1905.07195,2019-05-17,ref
+25,110,1803.09047,3ab94d79b76d5a9488ce84e3f7490c3c48f2cc33,Towards End-to-End Prosody Transfer for Expressive Speech Synthesis with Tacotron,http://arxiv.org/abs/1803.09047,2018-03-24,ref
+26,135,2105.06337,2e32cde6e080f990873638f2e113767a6a19c824,Grad-TTS: A Diffusion Probabilistic Model for Text-to-Speech,http://arxiv.org/abs/2105.06337,2021-05-13,ref
+27,461,2403.03100,575bf1f23a19620a8f696a965528e15d4833179a,NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models,http://arxiv.org/abs/2403.03100,2024-03-05,citer
+28,465,2305.16749,78440bedd96e87e459b68ff986a4c2168c2bd922,Diverse and Expressive Speech Prosody Prediction with Denoising Diffusion Probabilistic Model,http://arxiv.org/abs/2305.16749,2023-05-26,ref
+29,5,2110.07840,a4e937f0b6e0688f7f3c4fcaebbabefa4a36da85,ESPnet2-TTS: Extending the Edge of TTS Research,http://arxiv.org/abs/2110.07840,2021-10-15,seed
+30,132,2106.06103,92bf1c069747374fbc3efb55e7a916a3e2d736da,Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech,http://arxiv.org/abs/2106.06103,2021-06-11,ref

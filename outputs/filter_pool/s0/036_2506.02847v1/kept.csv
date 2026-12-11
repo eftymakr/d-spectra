@@ -1,0 +1,25 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,71,2502.15816,0df8bf74ed241442fe39efc2bb8e4ec8d74116ad,GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices,http://arxiv.org/abs/2502.15816,2025-02-19,seed
+2,72,2205.15437,0a35ba54ed0998d7f4a56a12b1146cea1955b3d7,AMED: Automatic Mixed-Precision Quantization for Edge Devices,http://arxiv.org/abs/2205.15437,2022-05-30,seed
+3,73,2505.03745,41038c42f7f01643bc4b5952b5347564e1957521,AccLLM: Accelerating Long-Context LLM Inference via Algorithm-Hardware Co-Design,http://arxiv.org/abs/2505.03745,2025-04-07,seed
+4,60,2402.12065,f608011b0f50a14bb2949c186a7c632a099aa75b,WKVQuant: Quantizing Weight and Key/Value Cache for Large Language Models Gains More,http://arxiv.org/abs/2402.12065,2024-02-19,seed
+5,32,2412.12178,f384f1ff1c04004e4704bb6a519638fcd0134fed,Activation Sparsity Opportunities for Compressing General Large Language Models,http://arxiv.org/abs/2412.12178,2024-11-22,seed
+6,5,2401.09890,cf278f48c09c2747f415c0b190c09773673ea959,A Survey on Hardware Accelerators for Large Language Models,http://arxiv.org/abs/2401.09890,2024-01-18,seed
+7,44,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+8,26,2007.04193,14642413d1f5c18689c3f2d81586b7e74dab2666,Mobility driven Cloud-Fog-Edge Framework for Location-aware Services: A Comprehensive Review,http://arxiv.org/abs/2007.04193,2020-07-05,seed
+9,48,2306.13549,ebedc4d7a2356090904baba4104ef0832bc236df,A survey on multimodal large language models,http://arxiv.org/abs/2306.13549,2023-06-23,seed
+10,8,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+11,36,2402.05964,a74a20be53e5767648b5970e30b2d81a9ba8293f,A Survey on Transformer Compression,http://arxiv.org/abs/2402.05964,2024-02-05,seed
+12,85,2501.15240,952db28eedecf56391468667f6a9f2377a846fba,Hardware-Aware DNN Compression for Homogeneous Edge Devices,http://arxiv.org/abs/2501.15240,2025-01-25,seed
+13,47,2502.11349,bb772caa0339f06b27792697aa0b0018d7b553cf,"Biases in Edge Language Models: Detection, Analysis, and Mitigation",http://arxiv.org/abs/2502.11349,2025-02-17,seed
+14,1,2412.19925,301c738ba83b02a0e0995d9c80b054766fe09fc8,HADES: Hardware Accelerated Decoding for Efficient Speculation in Large Language Models,http://arxiv.org/abs/2412.19925,2024-12-27,seed
+15,83,2103.00194,08c977c75acdeb7509c6aed1d55cfcc0b29729a5,HIR: An MLIR-based Intermediate Representation for Hardware Accelerator Description,http://arxiv.org/abs/2103.00194,2021-02-27,seed
+16,9,2501.05032,92e1cc36262be8e4c99cd41436311532728e81ad,Enhancing Human-Like Responses in Large Language Models,http://arxiv.org/abs/2501.05032,2025-01-09,seed
+17,33,1810.06046,672c80f0a61372418a28b60e3b96493315546cfb,Accelerator Virtualization in Fog Computing: Moving from the Cloud to the Edge,http://arxiv.org/abs/1810.06046,2018-10-14,seed
+18,6,2305.14019,bd0488e0c1bb3ab375f28b3157058101350d3766,ChipGPT: How far are we from natural language hardware design,http://arxiv.org/abs/2305.14019,2023-05-23,seed
+19,67,2309.01446,f846c0c59608f0a8ff18f4c52adba87bf49dc229,Open Sesame! Universal Black Box Jailbreaking of Large Language Models,http://arxiv.org/abs/2309.01446,2023-09-04,seed
+20,52,2404.16891,8a56a2e4ca57a35ed10b60a7be3594da0acc9132,Attacks on Third-Party APIs of Large Language Models,http://arxiv.org/abs/2404.16891,2024-04-24,seed
+21,39,2306.14152,3a8b7ac255554d52762a8b92cbad1c97b00239e9,Low-Rank Prune-And-Factorize for Language Model Compression,http://arxiv.org/abs/2306.14152,2023-06-25,seed
+22,15,1810.12640,5cd3467cb6377b8e08a56f800e59c4e3ca33b240,Neuromorphic hardware as a self-organizing computing system,http://arxiv.org/abs/1810.12640,2018-07-08,seed
+23,13,2412.16117,24ef9c055b8d86cb2ea61d8404929f08ddf4c610,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,http://arxiv.org/abs/2412.16117,2024-12-20,seed
+24,56,2305.03715,95fb44d8ddf3e62a7a0023a9ed6be7b3d840cda2,Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management,http://arxiv.org/abs/2305.03715,2023-05-05,seed

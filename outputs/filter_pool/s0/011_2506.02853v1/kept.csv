@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,91,2407.10099,a31538ccb28d53a9adfd223e88efd7ae6242dc69,STGFormer: Spatio-Temporal GraphFormer for 3D Human Pose Estimation in Video,http://arxiv.org/abs/2407.10099,2024-07-14,seed
+2,16,2304.14045,cb3602daab26ed660fca8e6192a45b251dc4ecf2,Interweaved Graph and Attention Network for 3D Human Pose Estimation,http://arxiv.org/abs/2304.14045,2023-04-27,seed
+3,0,2401.16700,78e65f23a6133df48b8fb8e561ea4f55de923629,Towards Precise 3D Human Pose Estimation with Multi-Perspective Spatial-Temporal Relational Transformers,http://arxiv.org/abs/2401.16700,2024-01-30,seed
+4,27,2405.03055,755333af03a379c2215c88175c8d67a81f8f7dad,Multi-hop graph transformer network for 3D human pose estimation,http://arxiv.org/abs/2405.03055,2024-05-01,seed
+5,14,2003.14179,8abdd9a3aa509a323584292406964d825e104f13,GAST-Net: Graph Attention Spatio-temporal Convolutional Networks for 3D Human Pose Estimation in Video,http://arxiv.org/abs/2003.14179,2020-03-11,seed
+6,1,1711.07399,119ae73801f8bbecd8541f7794d2ee05ebcac108,V2V-PoseNet: Voxel-to-Voxel Prediction Network for Accurate 3D Hand and Human Pose Estimation from a Single Depth Map,http://arxiv.org/abs/1711.07399,2017-11-20,seed
+7,34,2107.07797,eaa2d6f8b7976698e86a114eb4ebea6878cd6cd0,Conditional Directed Graph Convolution for 3D Human Pose Estimation,http://arxiv.org/abs/2107.07797,2021-07-16,seed
+8,24,2505.01003,779f18e4f7a9e0d3eb67b238752d1e123a3ac0da,3D Human Pose Estimation via Spatial Graph Order Attention and Temporal Body Aware Transformer,http://arxiv.org/abs/2505.01003,2025-05-02,seed
+9,88,2408.15810,43367973f67a5a6e69b60d8b9c42da4b969ea70a,Multi-view Pose Fusion for Occlusion-Aware 3D Human Pose Estimation,http://arxiv.org/abs/2408.15810,2024-08-28,seed
+10,41,2305.05785,c7edafe7847d3c2ffdcd63f5aa516f5c6e84f83a,Regular Splitting Graph Network for 3D Human Pose Estimation,http://arxiv.org/abs/2305.05785,2023-05-09,seed
+11,33,2306.12525,519b39f3be2e58e6d8c99e586a924d232d4f2d56,LPFormer: LiDAR Pose Estimation Transformer with Multi-Task Network,http://arxiv.org/abs/2306.12525,2023-06-21,seed
+12,95,2111.00950,404c531cd2a4c58194405b6aff4f0f7a8cd1823d,Higher-Order Implicit Fairing Networks for 3D Human Pose Estimation,http://arxiv.org/abs/2111.00950,2021-11-01,seed
+13,98,2107.11214,a906808bca7af5cb2c6926ce977dd5101e8ab95e,A3GC-IP: Attention-oriented adjacency adaptive recurrent graph convolutions for human pose estimation from sparse inertial measurements,http://arxiv.org/abs/2107.11214,2021-07-23,seed
+14,38,1810.01616,d9209eb6deb9731a5a817f463c6ff769c17686a2,Cascaded Pyramid Network for 3D Human Pose Estimation Challenge,http://arxiv.org/abs/1810.01616,2018-10-03,seed
+15,9,2104.01797,5b47307a071a3f7da2441edb50fec25c9dfba1bb,Monocular 3D Multi-Person Pose Estimation by Integrating Top-Down and Bottom-Up Networks,http://arxiv.org/abs/2104.01797,2021-04-05,seed
+16,106,2301.13403,f95c76f8a1ddde50c16e35047192f5672a1c3334,A Modular Multi-stage Lightweight Graph Transformer Network for Human Pose and Shape Estimation from 2D Human Pose,http://arxiv.org/abs/2301.13403,2023-01-31,seed
+17,93,1609.05522,b556a9a92340ceddb4abbf541b116334abdc0727,Learning Camera Viewpoint Using CNN to Improve 3D Body Pose Estimation,http://arxiv.org/abs/1609.05522,2016-09-18,seed
+18,17,1808.09316,141ee531d03fb6626043e33dd8f269a6f1f63a4b,How Robust is 3D Human Pose Estimation to Occlusion?,http://arxiv.org/abs/1808.09316,2018-08-28,seed
+19,44,2412.18883,020530f6c0b566756380d25263155afec574aa85,MotionMap: Representing Multimodality in Human Pose Forecasting,http://arxiv.org/abs/2412.18883,2024-12-25,seed
+20,32,1708.01101,45e8ef229fae18b0a2ab328037d8e520866c3c81,Learning Feature Pyramids for Human Pose Estimation,http://arxiv.org/abs/1708.01101,2017-08-03,seed
+21,29,2103.16385,6b0c138127dae2bfc9f9542298f5e81032c033f0,Graph Stacked Hourglass Networks for 3D Human Pose Estimation,http://arxiv.org/abs/2103.16385,2021-03-30,seed
+22,7,1901.03798,b2904c7b2c0ceab4e78ec93b20aafb9d67242f8a,3D Human Pose Machines with Self-Supervised Learning,http://arxiv.org/abs/1901.03798,2019-01-12,seed
+23,39,2111.11927,e0bef4fed44858ce7bf5089ce819a4a13bb75106,Hierarchical Graph Networks for 3D Human Pose Estimation,http://arxiv.org/abs/2111.11927,2021-11-23,seed
+24,28,2307.16074,0f2bedf614a98747fabe78153345b7c49f12ef66,Iterative Graph Filtering Network for 3D Human Pose Estimation,http://arxiv.org/abs/2307.16074,2023-07-01,seed
+25,35,2203.08534,45de580d0150bb081091c80bb3397b89fe26f840,Capturing Humans in Motion: Temporal-Attentive 3D Human Pose and Shape Estimation from Monocular Video,http://arxiv.org/abs/2203.08534,2022-03-16,seed
+26,87,2204.07878,df3dc10b7b29be914a34ffcc0ff62b26989fd10b,3D Human Pose Estimation Using WiFi Signals,http://arxiv.org/abs/2204.07878,2021-11-15,seed
+27,85,1612.06524,6c3acd2e46169fc524ef690a5921af929c432e79,3D Human Pose Estimation = 2D Pose Estimation + Matching,http://arxiv.org/abs/1612.06524,2016-12-20,seed
+28,21,2204.09232,172f1fbcf18df985a630dbfc69a66ca06b5c9bfd,Visual-Based Positioning and Pose Estimation,http://arxiv.org/abs/2204.09232,2022-04-20,seed
+29,40,2501.15648,e9f6294fc5ec03bbbd1c344855897fbb0c85b1ca,Can Pose Transfer Models Generate Realistic Human Motion?,http://arxiv.org/abs/2501.15648,2025-01-26,seed
+30,100,2103.15534,9a25f4f963b0cc8c9b00237c1b8e36917f7f6a25,An Adversarial Human Pose Estimation Network Injected with Graph Structure,http://arxiv.org/abs/2103.15534,2021-03-29,seed

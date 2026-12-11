@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,1,2104.08581,3bf6a060c33edcd042b5b3c9f028c9e3fe4a4b4d,Color Variants Identification in Fashion e-commerce via Contrastive Self-Supervised Representation Learning,http://arxiv.org/abs/2104.08581,2021-04-17,seed
+2,3,2211.11801,c786d7a3607edc14a9ebae4d3bc81c5daf7135c2,Self-Supervised Pre-training of 3D Point Cloud Networks with Image Data,http://arxiv.org/abs/2211.11801,2022-11-21,seed
+3,56,2501.16352,a7401a78effe175c7d9dbb999c130b36d9ef92a7,Mixture of Experts (MoE): A Big Data Perspective,http://arxiv.org/abs/2501.16352,2025-01-18,seed
+4,47,2503.03213,a7cb011e1b000cdd01cdd5fe4f978cbb6b4197a2,Convergence Rates for Softmax Gating Mixture of Experts,http://arxiv.org/abs/2503.03213,2025-03-05,seed
+5,54,2309.05444,5aae7d84f8eaa55f3386cee41d94769e7ab01e9d,Pushing Mixture of Experts to the Limit: Extremely Parameter Efficient MoE for Instruction Tuning,http://arxiv.org/abs/2309.05444,2023-09-11,seed
+6,11,1401.4725,29bde29b811c336e98dc835d475bfa344d0d8fb7,Information Profiles for DNA Pattern Discovery,http://arxiv.org/abs/1401.4725,2014-01-19,seed
+7,5,1904.02206,685af16ecd0a9087c8b0871ff46bbc266383d79d,"Jointly Pre-training with Supervised, Autoencoder, and Value Losses for Deep Reinforcement Learning",http://arxiv.org/abs/1904.02206,2019-04-03,seed
+8,102,2408.10681,d6b21c9944264de98e1a42a23294e5380ca39b97,HMoE: Heterogeneous Mixture of Experts for Language Modeling,http://arxiv.org/abs/2408.10681,2024-08-20,seed
+9,40,2006.16189,231bd4a1ebd3f10ae0cb4c7612bc2ee39536be5e,Recommendations for machine learning validation in biology,http://arxiv.org/abs/2006.16189,2020-06-25,seed
+10,30,1207.2600,146da966ec78b9c8c9ed7883e671262a69013d89,Efficient Prediction of DNA-Binding Proteins Using Machine Learning,http://arxiv.org/abs/1207.2600,2012-06-30,seed
+11,18,2210.10599,6462f367550af0dab4eda55530c854743469c1d6,Self-supervised Graph Masking Pre-training for Graph-to-Text Generation,http://arxiv.org/abs/2210.10599,2022-10-19,seed
+12,8,2105.12247,eb709cba009a27a61ff6d677177e36d710cd9937,GraphVICRegHSIC: Towards improved self-supervised representation learning for graphs with a hyrbid loss function,http://arxiv.org/abs/2105.12247,2021-05-25,seed
+13,88,1501.07133,7c7400a7e0a526d97787d92a3cb12837a5feb196,On Optimal Family of Codes for DNA Storage,http://arxiv.org/abs/1501.07133,2015-01-28,seed
+14,29,2112.05340,84f792bc446e47acf47ab00de0713a7c4e2ec686,Tradeoffs Between Contrastive and Supervised Learning: An Empirical Study,http://arxiv.org/abs/2112.05340,2021-12-10,seed
+15,46,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+16,51,2304.11414,ebb93e2b3d4fdbd5689cca8ddc01da016738b57e,Pipeline MoE: A Flexible MoE Implementation with Pipeline Parallelism,http://arxiv.org/abs/2304.11414,2023-04-22,seed
+17,104,1612.06879,feb2ccdf1608163c0518a8d35ea3eb463ef4cd2a,Robust mixture of experts modeling using the skew $t$ distribution,http://arxiv.org/abs/1612.06879,2016-12-09,seed
+18,25,1905.12588,475d35a691580d0082ecae212a81d9a4b6be787d,Meta-Learning Representations for Continual Learning,http://arxiv.org/abs/1905.12588,2019-05-29,seed
+19,90,1605.01133,d8bf1c237770a40de2a3f3bb3faf8498ce8fbfcf,Deep Motif: Visualizing Genomic Sequence Classifications,http://arxiv.org/abs/1605.01133,2016-02-18,seed
+20,48,2312.04693,5e3ff6a96ea3dd715c80aa7d65bc8a6d5abab791,GraphMETRO: Mitigating Complex Graph Distribution Shifts via Mixture of Aligned Experts,http://arxiv.org/abs/2312.04693,2023-12-07,seed
+21,63,2410.10896,4776003216f3e2cb73193fe8afb8d139aecc4acf,AT-MoE: Adaptive Task-planning Mixture of Experts via LoRA Approach,http://arxiv.org/abs/2410.10896,2024-10-12,seed
+22,49,2505.20225,2efbc3ecebecb8007fad8ed5b275205b98472669,FLAME-MoE: A Transparent End-to-End Research Platform for Mixture-of-Experts Language Models,http://arxiv.org/abs/2505.20225,2025-05-26,seed
+23,58,2405.09298,b18bef8059793af215f09e0512deab4e245b51e5,Deep Blur Multi-Model (DeepBlurMM) - a strategy to mitigate the impact of image blur on deep learning model performance in histopathology image analysis,http://arxiv.org/abs/2405.09298,2024-05-15,seed
+24,73,2005.11841,3e4930e1ad73642d4ae38c00aa4feee666bf4c8a,"scadnano: A browser-based, easily scriptable tool for designing DNA nanostructures",http://arxiv.org/abs/2005.11841,2020-05-24,seed
+25,85,1306.5110,ba7a79e9daa8da0f51d5014c68d24f0962dd36ec,Genome-Wide Inference of Ancestral Recombination Graphs,http://arxiv.org/abs/1306.5110,2013-06-21,seed
+26,14,2104.14847,17498e9bfa0dfd7c74600559e7e5440302b3f672,Active WeaSuL: Improving Weak Supervision with Active Learning,http://arxiv.org/abs/2104.14847,2021-04-30,seed
+27,9,1908.09038,f2827e75d7b24ec0bc0b2e2b1f095ec764ae9f09,Identification of Pediatric Sepsis Subphenotypes for Enhanced Machine Learning Predictive Performance: A Latent Profile Analysis,http://arxiv.org/abs/1908.09038,2019-08-23,seed
+28,68,2201.08443,108acf9a358512a40191d857e2456aeaaac3303b,Diversifying the genomic data science research community,http://arxiv.org/abs/2201.08443,2022-01-20,seed
+29,78,1202.5211,8cf73be89843db44e1e987abd243f9cfe7d6d274,In Silico Genome-Genome Hybridization Values Accurately and Precisely Predict Empirical DNA-DNA Hybridization Values for Classifying Prokaryotes,http://arxiv.org/abs/1202.5211,2012-02-23,seed
+30,80,2504.11340,35ff625dec261e7f2e3744cf46ad928d6659bf49,Organisation and dynamics of individual DNA segments in topologically complex genomes,http://arxiv.org/abs/2504.11340,2025-04-15,seed

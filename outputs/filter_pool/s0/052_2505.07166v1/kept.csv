@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,28,2212.07841,afdf2daa43ff4415d54a4c4501a339d619a2d13b,MASTER: Multi-task Pre-trained Bottlenecked Masked Autoencoders are Better Dense Retrievers,http://arxiv.org/abs/2212.07841,2022-12-15,seed
+2,20,2104.08253,9bbdcc03d872987eef9165f4a63c3878a5b05189,Condenser: a Pre-training Architecture for Dense Retrieval,http://arxiv.org/abs/2104.08253,2021-04-16,seed
+3,102,2106.11251,44772b24ae2f68b77476c814b0607370f7195ddb,Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval,http://arxiv.org/abs/2106.11251,2021-06-21,seed
+4,14,2010.02616,1c6f94fb3d888167355afb580f04d55cd517ebc6,On the Interplay Between Fine-tuning and Sentence-Level Probing for Linguistic Knowledge in Pre-Trained Transformers,http://arxiv.org/abs/2010.02616,2020-10-06,seed
+5,25,2312.05934,b512451d431df9e411bea4c99f7135d010275445,Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs,http://arxiv.org/abs/2312.05934,2023-12-10,seed
+6,113,2108.08787,1b09222cfe10f11c4cb0b18a9727d2baf6b991ac,Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval,http://arxiv.org/abs/2108.08787,2021-08-19,seed
+7,104,2409.14683,8da9968768838be85e0393ffa4cdfecf1fa5ac8d,Reducing the Footprint of Multi-Vector Retrieval with Minimal Performance Impact via Token Pooling,http://arxiv.org/abs/2409.14683,2024-09-23,seed
+8,66,2112.09118,4f4a409f701f7552d45c46a5b0fea69dca6f8e84,Unsupervised Dense Information Retrieval with Contrastive Learning,http://arxiv.org/abs/2112.09118,2021-12-16,seed
+9,106,2212.10380,7c23ce3547ae837ff633b14e457a93de6d270b37,What Are You Token About? Dense Retrieval as Distributions Over the Vocabulary,http://arxiv.org/abs/2212.10380,2022-12-20,seed
+10,109,2405.13008,480ff4b2e06d24efd3259d5bda5b388dd6d03c3b,Control Token with Dense Passage Retrieval,http://arxiv.org/abs/2405.13008,2024-05-13,seed
+11,71,2011.09157,6f92dcefc5f6b4346f619ae7546a8bd2d6decade,Dense Contrastive Learning for Self-Supervised Visual Pre-Training,http://arxiv.org/abs/2011.09157,2020-11-18,seed
+12,22,2308.08285,e0c77f7ccc2b8bb2c2f4debb8b7691ff3817ad96,Pre-training with Large Language Model-based Document Expansion for Dense Passage Retrieval,http://arxiv.org/abs/2308.08285,2023-08-16,seed
+13,78,2403.10939,df616b6416f6ac2b1277959800dc0d32aa0a4b2a,Improving the Robustness of Dense Retrievers Against Typos via Multi-Positive Contrastive Learning,http://arxiv.org/abs/2403.10939,2024-03-16,seed
+14,112,2211.10841,ce750b62c1b090770aedd949fb289b96b03eedad,SeDR: Segment Representation Learning for Long Documents Dense Retrieval,http://arxiv.org/abs/2211.10841,2022-11-20,seed
+15,75,2208.00635,1833ad08d52a454a50490fed91181fc7e2cc397a,DictBERT: Dictionary Description Knowledge Enhanced Language Model Pre-training via Contrastive Learning,http://arxiv.org/abs/2208.00635,2022-07-01,seed
+16,61,2204.10641,6e393824f82f9d1be3b728f87759d4eaa1b0affd,Pre-train a Discriminative Text Encoder for Dense Retrieval via Contrastive Span Prediction,http://arxiv.org/abs/2204.10641,2022-04-22,seed
+17,73,2107.07773,03589298eb81d3da89d4f3cc8e22b227ab6a791e,More Robust Dense Retrieval with Contrastive Dual Learning,http://arxiv.org/abs/2107.07773,2021-07-11,seed
+18,105,2108.06279,26f23cdd302b20cdbc127b9b679b9b94b2badfc8,On Single and Multiple Representations in Dense Passage Retrieval,http://arxiv.org/abs/2108.06279,2021-08-13,seed
+19,0,2310.03059,65be1daf946237606c6583483780cea13d4cb852,Point-PEFT: Parameter-Efficient Fine-Tuning for 3D Pre-trained Models,http://arxiv.org/abs/2310.03059,2023-10-04,seed
+20,31,1901.09960,aa5741c74b7fac10680c1cfbdd49d9ffb5751a68,Using Pre-Training Can Improve Model Robustness and Uncertainty,http://arxiv.org/abs/1901.09960,2019-01-28,seed
+21,50,2208.09846,5c321d144c121f5df7fd8f15fd41648768b2792f,A Contrastive Pre-training Approach to Discriminative Autoencoder for Dense Retrieval,http://arxiv.org/abs/2208.09846,2022-08-21,seed
+22,47,2204.12833,01dc7802385f5a3326b247651d5421dcb5f895c0,Transfer learning with pre-trained conditional generative models,http://arxiv.org/abs/2204.12833,2022-04-27,seed
+23,32,2111.12292,67664146bc9fbc0465413266ec1ec9af323e9756,Improved Fine-Tuning by Better Leveraging Pre-Training Data,http://arxiv.org/abs/2111.12292,2021-11-24,seed
+24,118,2409.15163,1e3aa619ffec13f676327259cb5a45ff1c734bfb,Lessons Learned on Information Retrieval in Electronic Health Records: A Comparison of Embedding Models and Pooling Strategies,http://arxiv.org/abs/2409.15163,2024-09-23,seed
+25,90,2403.16915,66c99a60826402ddf6d35e7472ef52d0c353fd8a,Coarse-Tuning for Ad-hoc Document Retrieval Using Pre-trained Language Models,http://arxiv.org/abs/2403.16915,2024-03-25,seed
+26,23,2408.06663,baa618a2aee0969ff81b32fda4837d22942810d0,Amuro & Char: Analyzing the Relationship between Pre-Training and Fine-Tuning of Large Language Models,http://arxiv.org/abs/2408.06663,2024-08-13,seed
+27,35,2108.05652,efb10842822a80eb864ad6021b3c729179d77571,Modeling Relevance Ranking under the Pre-training and Fine-tuning Paradigm,http://arxiv.org/abs/2108.05652,2021-08-12,seed
+28,88,2403.01432,9111d6632e3ad648e65c57c52fd945641ccbdac2,Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge,http://arxiv.org/abs/2403.01432,2024-03-03,seed
+29,89,2404.16422,40d8bab00bc4c996a252cb8822497935c119ab63,Robust Fine-tuning for Pre-trained 3D Point Cloud Models,http://arxiv.org/abs/2404.16422,2024-04-25,seed
+30,11,2108.05540,29a3c6968888d8078d21ff5b7d9e6d78c470fdb0,Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval,http://arxiv.org/abs/2108.05540,2021-08-12,seed

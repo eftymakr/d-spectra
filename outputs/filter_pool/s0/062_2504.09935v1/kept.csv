@@ -1,0 +1,20 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,4,2210.02068,4595e197e6b84ca6e06d7129406358f8473fe408,Nonparametric Decoding for Generative Retrieval,http://arxiv.org/abs/2210.02068,2022-10-05,seed
+2,1,2504.05181,ea9f2b40e15cf26943e16dcc3982b6168a31ec0b,Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval,http://arxiv.org/abs/2504.05181,2025-04-07,seed
+3,11,2404.08137,ffdf6474e60aab29c7e08489ed6ee19ae5c6d86b,Generative Information Retrieval Evaluation,http://arxiv.org/abs/2404.08137,2024-04-11,seed
+4,24,2408.05738,de793243121f987f506d30f35ab009314acaafaa,Language-Informed Beam Search Decoding for Multilingual Machine Translation,http://arxiv.org/abs/2408.05738,2024-08-11,seed
+5,17,2503.08038,ad427ba204ec00fd72a29486bf3423695ec23253,Generalized Kullback–Leibler Divergence Loss,http://arxiv.org/abs/2503.08038,2025-03-11,seed
+6,6,2408.02152,15ac4551a6fc199e247c2ff6bd63ff2014c61f07,Generative Retrieval with Few-shot Indexing,http://arxiv.org/abs/2408.02152,2024-08-04,seed
+7,8,2404.07220,8f06a8cff762b5ce6337d3b617442c72a46374a4,Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retrievers,http://arxiv.org/abs/2404.07220,2024-03-22,seed
+8,28,2104.05336,e8cc5b6204970a88cd1b2df491aa10c4333e083e,Machine Translation Decoding beyond Beam Search,http://arxiv.org/abs/2104.05336,2021-04-12,seed
+9,73,1708.08291,60a102ca8091f41b9bc9cb40da598503b24b354a,On Type-Aware Entity Retrieval,http://arxiv.org/abs/1708.08291,2017-08-28,seed
+10,47,1610.02424,e4dd95c4341ec7d14317a3d97022773a0822906c,Diverse Beam Search: Decoding Diverse Solutions from Neural Sequence Models,http://arxiv.org/abs/1610.02424,2016-10-07,seed
+11,5,2503.18050,fb612071885e975e977a6630d10f877778aec83c,(G)I-DLE: Generative Inference via Distribution-preserving Logit Exclusion with KL Divergence Minimization for Constrained Decoding,http://arxiv.org/abs/2503.18050,2025-03-23,seed
+12,74,2010.10789,f92775b649782020e381fdc3669cacfaf570480f,ProphetNet-Ads: A Looking Ahead Strategy for Generative Retrieval Models in Sponsored Search Engine,http://arxiv.org/abs/2010.10789,2020-10-14,seed
+13,10,2404.14600,82c4d35fda6360bf35e13bf89975f98d581acf26,Planning Ahead in Generative Retrieval: Guiding Autoregressive Generation through Simultaneous Decoding,http://arxiv.org/abs/2404.14600,2024-04-22,seed
+14,33,2112.03057,cd68125d2c5a35981b56d1cea8cecb3fa148bf8b,Thinking Beyond Distributions in Testing Machine Learned Models,http://arxiv.org/abs/2112.03057,2021-12-06,seed
+15,2,2411.00744,0f3c469c1c0f70a41fd2084db3ff91d4668d2be3,CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG,http://arxiv.org/abs/2411.00744,2024-11-01,seed
+16,9,2301.05508,7a4339bc2b07864fa4057c47712c2f0688ca7639,Do the Findings of Document and Passage Retrieval Generalize to the Retrieval of Responses for Dialogues?,http://arxiv.org/abs/2301.05508,2023-01-13,seed
+17,457,,,Electron-photon interactions in high energy beam production and cooling,,1998-05-02,seed
+18,36,1909.09485,79a89463818ee120a603c69a06e9599006409335,BSDAR: Beam Search Decoding with Attention Reward in Neural Keyphrase Generation,http://arxiv.org/abs/1909.09485,2019-09-17,seed
+19,65,2410.14609,8da58f8893f82ab86b7bcf86514861c3c7eba5d2,DiSCo: LLM Knowledge Distillation for Efficient Sparse Retrieval in Conversational Search,http://arxiv.org/abs/2410.14609,2024-10-18,seed

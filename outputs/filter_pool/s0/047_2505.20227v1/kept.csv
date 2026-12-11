@@ -1,0 +1,21 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,25,2302.05990,5b5767b3b21cd24985b7f5c7c815cd4567566714,Exploiting Graph Structured Cross-Domain Representation for Multi-Domain Recommendation,http://arxiv.org/abs/2302.05990,2023-02-12,seed
+2,17,2309.06217,e0d1066f8a3dfdd1ab22749c4f9b0eca0f440101,HAMUR: Hyper Adapter for Multi-Domain Recommendation,http://arxiv.org/abs/2309.06217,2023-09-12,seed
+3,59,2311.13188,ff0cd1956b4325b0ec53ba7a117bd7d17f5bb38a,Cracking the Code of Negative Transfer: A Cooperative Game Theoretic Approach for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2311.13188,2023-10-21,seed
+4,15,2202.12524,28e2a50fb05c5fc7a3c19a17d8548e48d9153991,MAMDR: A Model Agnostic Learning Framework for Multi-Domain Recommendation,http://arxiv.org/abs/2202.12524,2022-02-25,seed
+5,66,2201.05867,da18398274bec87d3568acfd6aba6977be7ba6b8,Transferability in Deep Learning: A Survey,http://arxiv.org/abs/2201.05867,2022-01-15,seed
+6,45,2306.17555,61c9b05ad62cd2ecd2ae3e220dd5b4e5c02dd50e,Why does my medical AI look at pictures of birds? Exploring the efficacy of transfer learning across domain boundaries,http://arxiv.org/abs/2306.17555,2023-06-30,seed
+7,6,2201.01003,161b1a760aaa66ea12ba3689335c02521d472573,Aligning Domain-Specific Distribution and Classifier for Cross-Domain Classification from Multiple Sources,http://arxiv.org/abs/2201.01003,2019-07-17,seed
+8,13,2311.01831,bb9b75b2cbab7fb345c7e0eb187620b748079d92,Universal Multi-modal Multi-domain Pre-trained Recommendation,http://arxiv.org/abs/2311.01831,2023-11-03,seed
+9,77,1210.7056,856b6cc96b627a1bcf65132e517b0e27ceda8099,Selective Transfer Learning for Cross Domain Recommendation,http://arxiv.org/abs/1210.7056,2012-10-26,seed
+10,29,2410.13585,d4dd652e672c33db3f9ef68e72eef9834b6845d2,Pseudo Dataset Generation for Out-of-domain Multi-Camera View Recommendation,http://arxiv.org/abs/2410.13585,2024-10-17,seed
+11,61,2303.01003,1efc31dc00504ffca9656d08aefd1e3264650c50,Target Domain Data induces Negative Transfer in Mixed Domain Training with Disjoint Classes,http://arxiv.org/abs/2303.01003,2023-03-02,seed
+12,24,2206.09672,e6c0af6d250d8387111539418a1c93a727f4fdd7,Adaptive Domain Interest Network for Multi-domain Recommendation,http://arxiv.org/abs/2206.09672,2022-06-20,seed
+13,21,2201.05973,91f96a8023a582c20b99f07d06f5bb8f7dadbab1,Multi-Sparse-Domain Collaborative Recommendation via Enhanced Comprehensive Aspect Preference Learning,http://arxiv.org/abs/2201.05973,2022-01-16,seed
+14,36,1707.09258,0d343c21053eea4309be19275fd9ce3d36b7643d,Patterns of Multistakeholder Recommendation,http://arxiv.org/abs/1707.09258,2017-07-28,seed
+15,14,2306.06302,000a9c696d77e13ac649130b0fbf73176fd27925,Knowledge Enhanced Multi-Domain Recommendations in an AI Assistant Application,http://arxiv.org/abs/2306.06302,2023-06-09,seed
+16,23,2204.02744,d188680186cd915453674dfe5cea6adac6b518df,Universal Representations: A Unified Look at Multiple Task and Domain Learning,http://arxiv.org/abs/2204.02744,2022-04-06,seed
+17,82,2309.09670,f31ea64b5343b0721dd4022ea14c5160040a6aea,DGM-DR: Domain Generalization with Mutual Information Regularized Diabetic Retinopathy Classification,http://arxiv.org/abs/2309.09670,2023-09-18,seed
+18,76,2108.05930,24fe0e6b37dfaee1c88f59f020a5088caa280c48,A Systematic Benchmarking Analysis of Transfer Learning for Medical Image Analysis,http://arxiv.org/abs/2108.05930,2021-08-12,seed
+19,38,2108.04441,8475125bc52fd612d955eca64f93cf3de2056b8e,Domain-Aware Universal Style Transfer,http://arxiv.org/abs/2108.04441,2021-08-10,seed
+20,30,2310.13540,05b97a88e33241bc88e69960703b97c7eb686f22,Thoroughly Modeling Multi-domain Pre-trained Recommendation as Language,http://arxiv.org/abs/2310.13540,2023-10-20,seed

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,32,1904.00830,6c8a56ae495e5c8871061d1cd0f863d174f5e2ce,Depth-Aware Video Frame Interpolation,http://arxiv.org/abs/1904.00830,2019-04-01,seed
+2,417,,298286710941a42b399ab95f6a4367067e8cf18f,Multi-scale feature and correlation volumes for Video Interpolation,https://www.semanticscholar.org/paper/298286710941a42b399ab95f6a4367067e8cf18f,2023-12-14,citer
+3,346,2406.17256,55ca8709da1527e1383549f714fc97debed183b5,Disentangled Motion Modeling for Video Frame Interpolation,http://arxiv.org/abs/2406.17256,2024-06-25,citer
+4,7,2202.04901,549987a4d2ec3eccc6c4a1c2ffbc361de071e08f,FILM: Frame Interpolation for Large Motion,http://arxiv.org/abs/2202.04901,2022-02-10,seed
+5,30,2303.09508,3bc8bbf3f3909d83b96759af4831cf175a1a0e6e,LDMVFI: Video Frame Interpolation with Latent Diffusion Models,http://arxiv.org/abs/2303.09508,2023-03-16,seed
+6,434,2404.13534,7547d6dd0f9a49c3629c4da626ff9e5921de6f66,Motion-aware Latent Diffusion Models for Video Frame Interpolation,http://arxiv.org/abs/2404.13534,2024-04-21,citer
+7,143,,8ba46cbc55151f2949c5e37606da9a30fd1b7936,Video Frame Interpolation via Generalized Deformable Convolution,https://www.semanticscholar.org/paper/8ba46cbc55151f2949c5e37606da9a30fd1b7936,,ref
+8,21,2112.01161,7efae948a33d93eb293a2f38ef1bf542a4e29fd9,Video Frame Interpolation without Temporal Priors,http://arxiv.org/abs/2112.01161,2021-12-02,seed
+9,359,2205.07230,fdf429ca3f500d29b652e11c030e091f706a6d62,Video Frame Interpolation with Transformer,http://arxiv.org/abs/2205.07230,2022-05-15,citer
+10,83,2003.05534,82da38e2ddd8aebbc13d9e4505bc86ad83c0d6da,Softmax Splatting for Video Frame Interpolation,http://arxiv.org/abs/2003.05534,2020-03-11,ref
+11,416,2404.11108,a74c5bdb447e1c94884de10cbb2cbc6610c42b63,LADDER: An Efficient Framework for Video Frame Interpolation,http://arxiv.org/abs/2404.11108,2024-04-17,citer
+12,382,2206.04231,322bbfee86dd083845d5ae2624304130b2ff0f84,JNMR: Joint Non-Linear Motion Regression for Video Frame Interpolation,http://arxiv.org/abs/2206.04231,2022-06-09,ref
+13,103,,380f46cd24a15271036ff49e9e0d91f39f89d8b4,Deep Video Frame Interpolation Using Cyclic Frame Generation,https://www.semanticscholar.org/paper/380f46cd24a15271036ff49e9e0d91f39f89d8b4,2019-07-17,ref
+14,69,2210.11170,e1a15eb917114636f41f533d1b82b1a9ea6a0623,Coordinates Are NOT Lonely - Codebook Prior Helps Implicit Neural 3D Representations,http://arxiv.org/abs/2210.11170,2022-10-20,seed
+15,113,2205.14620,0c6320832d9fe1637d60d2964702ecccf52459de,IFRNet: Intermediate Feature Refine Network for Efficient Frame Interpolation,http://arxiv.org/abs/2205.14620,2022-05-29,ref
+16,361,2203.09771,88aac2a9aacc75bd9bc4d12d881c391ed18ae5c2,Beyond a Video Frame Interpolator: A Space Decoupled Learning Approach to Continuous Image Transition,http://arxiv.org/abs/2203.09771,2022-03-18,citer
+17,369,,3ce9d75cd6e16bcca9c649a869070ece0ca4a7d7,Deep Video Frame Rate Up-conversion Network using Feature-based Progressive Residue Refinement,https://www.semanticscholar.org/paper/3ce9d75cd6e16bcca9c649a869070ece0ca4a7d7,,citer
+18,452,2201.11407,9bfa8c0ae0b769354bd1a1533c728a892849ad3e,Non-linear Motion Estimation for Video Frame Interpolation using Space-time Convolutions,http://arxiv.org/abs/2201.11407,2022-01-27,citer
+19,240,2204.03513,b60226df423509607c74fb5fe971e321f3d1bfb6,Many-to-many Splatting for Efficient Video Frame Interpolation,http://arxiv.org/abs/2204.03513,2022-04-07,ref
+20,407,2505.08235,c2554d9433854d1758a520c3d01c3dd2e88871bf,EventDiff: A Unified and Efficient Diffusion Model Framework for Event-Based Video Frame Interpolation,http://arxiv.org/abs/2505.08235,2025-05-13,citer
+21,5,1906.05928,d0cacb90967827cb7bf1876dc49e6bd8881e4d81,Unsupervised Video Interpolation Using Cycle Consistency,http://arxiv.org/abs/1906.05928,2019-06-13,seed
+22,351,2503.20268,477ca6cfb8c41f28dbcc7d7b67b3f22905a0f107,EGVD: Event-Guided Video Diffusion Model for Physically Realistic Large-Motion Frame Interpolation,http://arxiv.org/abs/2503.20268,2025-03-26,citer
+23,408,,4c7a7da778c73b513907490ffd3120ae1ccd4766,Exploiting Attention-to-Motion via Transformer for Versatile Video Frame Interpolation,https://www.semanticscholar.org/paper/4c7a7da778c73b513907490ffd3120ae1ccd4766,2025-04-06,citer
+24,17,2206.10886,bac30c9af1c2d1b972d3c51e24acd643619a33bb,Optical Flow Regularization of Implicit Neural Representations for Video Frame Interpolation,http://arxiv.org/abs/2206.10886,2022-06-22,seed
+25,9,2207.12305,e4872822687a60cbaddcfc506130bfabab12008a,Error-Aware Spatial Ensembles for Video Frame Interpolation,http://arxiv.org/abs/2207.12305,2022-07-25,seed
+26,377,2402.02892,a3db9107db759e416e730236824481cc470956cf,Motion-Aware Video Frame Interpolation,http://arxiv.org/abs/2402.02892,2024-02-05,citer
+27,423,2501.03699,28cd9281398581ed07a300e55371daebd48b6bf8,Motion-Aware Generative Frame Interpolation,http://arxiv.org/abs/2501.03699,2025-01-07,citer
+28,119,2006.08070,db79a9a20acb3c15256655d52bb40e8831bb2345,Multiple Video Frame Interpolation via Enhanced Deformable Separable Convolution,http://arxiv.org/abs/2006.08070,2020-06-15,ref
+29,181,2111.15483,e503e08d63ee02fd83f549bdd9ddc8b58d5998df,ST-MFNet: A Spatio-Temporal Multi-Flow Network for Frame Interpolation,http://arxiv.org/abs/2111.15483,2021-11-30,ref
+30,453,,d909acffb3f83eb140ac77b3b9f76c03cd995ee9,Neural frame interpolation for rendered content,https://www.semanticscholar.org/paper/d909acffb3f83eb140ac77b3b9f76c03cd995ee9,2021-12-01,citer

@@ -1,0 +1,29 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,31,2212.04120,beec9c8657d370efdb1b259cc27fcbf5697282c9,Denoising Self-Attentive Sequential Recommendation,http://arxiv.org/abs/2212.04120,2022-09-18,seed
+2,19,2408.08209,bed6c75735cb1899a1e5d027cc0d27f6ea70bbff,Modeling Domain and Feedback Transitions for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2408.08209,2024-08-15,seed
+3,42,2410.13588,c5f27c46582e77f090b2856478f7aba306131e52,Cross-Domain Sequential Recommendation via Neural Process,http://arxiv.org/abs/2410.13588,2024-10-17,seed
+4,17,2302.03221,9af261825fa149a917a6e3b01d3065529acf7052,Towards Lightweight Cross-domain Sequential Recommendation via External Attention-enhanced Graph Convolution Network,http://arxiv.org/abs/2302.03221,2023-02-07,seed
+5,20,2410.21048,2f834ef84885ea64c9eb43a5ad5a0b482074557b,Pay Attention to Attention for Sequential Recommendation,http://arxiv.org/abs/2410.21048,2024-10-08,seed
+6,4,2012.00485,a6b9eed2d721705977a8cc137aa665a31249ec3e,Mixed Information Flow for Cross-domain Sequential Recommendations,http://arxiv.org/abs/2012.00485,2020-12-01,seed
+7,9,2304.03891,4ef2669f17aa5126561fa57f1e8be8739d925969,Contrastive Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2304.03891,2022-10-17,seed
+8,25,1906.04972,98d8f540f5b31f507db75535162b9eadda4a5b0c,Toward Interpretable Music Tagging with Self-Attention,http://arxiv.org/abs/1906.04972,2019-06-12,seed
+9,97,1810.04650,2b0d7e51efd004fe3847f54863540c79312f3546,Multi-Task Learning as Multi-Objective Optimization,http://arxiv.org/abs/1810.04650,2018-10-10,seed
+10,28,2504.18383,8d3fff1bf6eb995d96659b8a0367717e27570de0,Bridge the Domains: Large Language Models Enhanced Cross-domain Sequential Recommendation,http://arxiv.org/abs/2504.18383,2025-04-25,seed
+11,13,1910.02448,411bae78bc9f4f26604f58e2fddd0f5aad38d95c,Parallel Split-Join Networks for Shared Account Cross-Domain Sequential Recommendations,http://arxiv.org/abs/1910.02448,2019-10-06,seed
+12,1,2203.16942,2d7dca71ebe1f438ee2fb2d0fa1907c1612da355,Sequential Recommendation with User Evolving Preference Decomposition,http://arxiv.org/abs/2203.16942,2022-03-31,seed
+13,16,2504.20859,493359f71fb87ec8d716f0286f786eaebb7ff7bf,X-Cross: Dynamic Integration of Language Models for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2504.20859,2025-04-29,seed
+14,14,2502.15694,dddd245b6b421b2a98c4ba0dec7275006f625c7f,Image Fusion for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2502.15694,2024-12-31,seed
+15,12,2211.01297,d9bec05ee0116c7d1b5ee835f356377be86a97d8,Self-Attentive Sequential Recommendation with Cheap Causal Convolutions,http://arxiv.org/abs/2211.01297,2022-11-02,seed
+16,37,2401.04971,97f8dd529cb2d4a71e818c126b189c6d8308f245,A Survey on Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2401.04971,2024-01-10,seed
+17,71,2210.10309,50805898a240834a7950b2caafee363822f38f94,Multi-Objective Recommendation: Overview and Challenges,http://arxiv.org/abs/2210.10309,2022-10-19,seed
+18,30,2206.08050,167481f48534486a21995dc966a49a355da65f2b,Time Interval-Enhanced Graph Neural Network for Shared-Account Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2206.08050,2022-06-16,seed
+19,56,2009.04695,67918da307cbb51764857716bc1c5656eb4dcf57,Momentum-based Gradient Methods in Multi-Objective Recommendation,http://arxiv.org/abs/2009.04695,2020-09-10,seed
+20,11,2311.08272,7fcc1c7bc9d1f763022b7a46eb916d2d6c36af36,Mixed Attention Network for Cross-domain Sequential Recommendation,http://arxiv.org/abs/2311.08272,2023-11-14,seed
+21,3,2108.11333,25172ecae08643feff35548342609b01160f6dc5,Lightweight Self-Attentive Sequential Recommendation,http://arxiv.org/abs/2108.11333,2021-08-25,seed
+22,27,2206.08088,69a66c63c5bcce91bd4623f6c6e8b12859614e1e,Reinforcement Learning-Enhanced Shared-Account Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2206.08088,2022-06-16,seed
+23,10,1803.01542,15a8327550516a29ae957e8cf18653c99ee377b5,Cross-domain novelty seeking trait mining for sequential recommendation,http://arxiv.org/abs/1803.01542,2018-03-05,seed
+24,96,2210.00973,3989253a7858f0bbf5f68cf30605fdaee4fa9bb7,NCVX: A General-Purpose Optimization Solver for Constrained Machine and Deep Learning,http://arxiv.org/abs/2210.00973,2022-10-03,seed
+25,91,2204.02744,d188680186cd915453674dfe5cea6adac6b518df,Universal Representations: A Unified Look at Multiple Task and Domain Learning,http://arxiv.org/abs/2204.02744,2022-04-06,seed
+26,48,2406.06184,dccfd0b04b8553ea9e372f8d4b0dcdd2a3ddf543,Deep multi-objective reinforcement learning for utility-based infrastructural maintenance optimization,http://arxiv.org/abs/2406.06184,2024-06-10,seed
+27,73,2005.11788,deb0e4cba0185c3a733251f2e53238913c876f7d,Convergence Results for Optimal Control Problems Governed by Elliptic Quasivariational Inequalities,http://arxiv.org/abs/2005.11788,2020-05-24,seed
+28,81,1301.0091,09c4909b1f4371c7e878595082dc22171ce23f6b,On the Robust Optimal Stopping Problem,http://arxiv.org/abs/1301.0091,2013-01-01,seed

@@ -1,0 +1,31 @@
+{
+ "query": "035_2505.24203v1",
+ "arm": "pool",
+ "n_candidates": 106,
+ "n_kept": 28,
+ "seconds": 90.99101161956787,
+ "usage": {
+  "physical_usage": {
+   "prompt_tokens": 212334,
+   "completion_tokens": 24714,
+   "total_tokens": 237048
+  },
+  "virtual_usage": {
+   "prompt_tokens": 212334,
+   "completion_tokens": 24714,
+   "total_tokens": 237048
+  }
+ },
+ "usage_str": "LMStats(virtual_usage=LMStats.TotalUsage(prompt_tokens=212334, completion_tokens=24714, total_tokens=237048, total_cost=0.0, cached_prompt_tokens=0, cache_creation_tokens=0), physical_usage=LMStats.TotalUsage(prompt_tokens=212334, completion_tokens=24714, total_tokens=237048, total_cost=0.0, cached_prompt_tokens=0, cache_creation_tokens=0), cache_hits=0, operator_cache_hits=0)",
+ "columns": [
+  "node",
+  "arxiv_id",
+  "s2_id",
+  "title",
+  "url",
+  "snippet",
+  "date",
+  "source",
+  "explanation_filter"
+ ]
+}

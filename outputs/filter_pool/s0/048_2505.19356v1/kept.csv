@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,38,2408.11942,d241497fa7f3d3d4fba8834006970e33d6af7cfd,What are the limits of cross-lingual dense passage retrieval for low-resource languages?,http://arxiv.org/abs/2408.11942,2024-08-21,seed
+2,54,2212.09651,fa21fd30134b3a35449cc65795598846c4339060,Cross-Lingual Retrieval Augmented Prompt for Low-Resource Languages,http://arxiv.org/abs/2212.09651,2022-12-19,seed
+3,63,2201.08471,d1ccffb8eb1b7a99cd586723074b82fa5399bdd2,Transfer Learning Approaches for Building Cross-Language Dense Retrieval Models,http://arxiv.org/abs/2201.08471,2022-01-20,seed
+4,44,2301.12566,fe6fa381e6b826c8411d5c4e6d717f0e4ef23755,Improving Cross-lingual Information Retrieval on Low-Resource Languages via Optimal Transport Distillation,http://arxiv.org/abs/2301.12566,2023-01-29,seed
+5,43,2108.06279,26f23cdd302b20cdbc127b9b679b9b94b2badfc8,On Single and Multiple Representations in Dense Passage Retrieval,http://arxiv.org/abs/2108.06279,2021-08-13,seed
+6,64,2304.00114,0f35b77f69f16849d0b3e4eec8fec4ac6a53e49f,Dense Sparse Retrieval: Using Sparse Language Models for Inference Efficient Dense Retrieval,http://arxiv.org/abs/2304.00114,2023-03-31,seed
+7,65,2412.12806,c05407b1e3d3e6772055b14ee5e76707d7981783,Cross-Dialect Information Retrieval: Information Access in Low-Resource and High-Variance Languages,http://arxiv.org/abs/2412.12806,2024-12-17,seed
+8,85,2207.03030,75e59a0b5173c9e7bd6fb89e457884984dbc9ab1,Multi-Task Retrieval-Augmented Text Generation with Relevance Sampling,http://arxiv.org/abs/2207.03030,2022-07-07,seed
+9,80,2307.16779,d9189725f50faf047e83d73059a14a5887ba13c2,Lexically-Accelerated Dense Retrieval,http://arxiv.org/abs/2307.16779,2023-07-18,seed
+10,26,2107.03844,906e8bae5249b8581ed5ae558494bf6b87911ff8,A Review of Bangla Natural Language Processing Tasks and the Utility of Transformer Models,http://arxiv.org/abs/2107.03844,2021-07-08,seed
+11,66,2401.16582,4ba72ae2a1c6bed6d1816b48f856eb0fd63c2bed,Massively Multilingual Text Translation For Low-Resource Languages,http://arxiv.org/abs/2401.16582,2024-01-29,seed
+12,58,2411.12235,5e36ff96e9d930569d6a6af9227541ad3527760d,BoolQuestions: Does Dense Retrieval Understand Boolean Logic in Language?,http://arxiv.org/abs/2411.12235,2024-11-19,seed
+13,61,2106.06797,a3d22d18905e09eea53bcc2cd619037f4db736ea,Machine Translation into Low-resource Language Varieties,http://arxiv.org/abs/2106.06797,2021-06-12,seed
+14,13,2411.04677,0b68754b43c5f64e5e60b074eff20b1ef65b7b4a,Lightning IR: Straightforward Fine-tuning and Inference of Transformer-based Language Models for Information Retrieval,http://arxiv.org/abs/2411.04677,2024-11-07,seed
+15,23,1606.04648,1bcc9a0d31075aa52b181f300cccb0ec18bae8fb,A Study of MatchPyramid Models on Ad-hoc Retrieval,http://arxiv.org/abs/1606.04648,2016-06-15,seed
+16,74,2306.11397,ef3c155cd3af29805142b1c35d7331c21bb15030,Generative Retrieval as Dense Retrieval,http://arxiv.org/abs/2306.11397,2023-06-20,seed
+17,53,2208.00463,79fe8cdfefff8e704ef24de146562d8d06b591b0,Mismatching-aware unsupervised translation quality estimation for low-resource languages,http://arxiv.org/abs/2208.00463,2022-07-31,seed
+18,93,2204.05814,3b3edb8edb749a88c2e4306b0640fc6e8e7eb18c,MuCoT: Multilingual Contrastive Training for Question-Answering in Low-resource Languages,http://arxiv.org/abs/2204.05814,2022-04-12,seed
+19,78,2411.15766,3be8efd48e056e63a933d5a42b844d5713a6d3ff,ScalingNote: Scaling up Retrievers with Large Language Models for Real-World Dense Retrieval,http://arxiv.org/abs/2411.15766,2024-11-24,seed
+20,67,2401.13165,f2e402fee06678d3eda6f1aee10562d1295e3ec7,Misgendering and Assuming Gender in Machine Translation when Working with Low-Resource Languages,http://arxiv.org/abs/2401.13165,2024-01-24,seed
+21,94,2103.08052,5e8da0a332906a2cc5262483ddc27eb9b792dbaf,Crowdsourced Phrase-Based Tokenization for Low-Resourced Neural Machine Translation: The Case of Fon Language,http://arxiv.org/abs/2103.08052,2021-03-14,seed
+22,57,2010.02396,4629b7e9c5662115ec3457f80dade5366b318432,Plan Optimization to Bilingual Dictionary Induction for Low-resource Language Families,http://arxiv.org/abs/2010.02396,2020-10-05,seed
+23,12,2503.22913,c56168ae208c8dea1ee65ae022b707df6bf46e38,Resona: Improving Context Copying in Linear Recurrence Models with Retrieval,http://arxiv.org/abs/2503.22913,2025-03-28,seed
+24,98,2310.09765,ed00edf4d49bb4485550ab88836e38a54d2c52f1,MILPaC: A Novel Benchmark for Evaluating Translation of Legal Text to Indian Languages,http://arxiv.org/abs/2310.09765,2023-10-15,seed
+25,21,2102.11903,e9aa703d07e945d3e59b86786bd01f721e54caa8,Neural ranking models for document retrieval,http://arxiv.org/abs/2102.11903,2021-02-23,seed
+26,70,2403.13468,e90f59c9b2c0b162fc08902fe38f9e9554fb676d,DESIRE-ME: Domain-Enhanced Supervised Information Retrieval Using Mixture-of-Experts,http://arxiv.org/abs/2403.13468,2024-03-20,seed
+27,0,2503.21676,ba65f111c1182b571e63180403ce1bb54fd1ab74,"How do language models learn facts? Dynamics, curricula and hallucinations",http://arxiv.org/abs/2503.21676,2025-03-27,seed
+28,31,2402.07841,f16c669c126c800dac38d445ddd178ffb9af5b7a,Do Membership Inference Attacks Work on Large Language Models?,http://arxiv.org/abs/2402.07841,2024-02-12,seed
+29,60,2212.10448,1cbda360984107cdaaf04ffbdc0617998fff94cf,Parameter-efficient Zero-shot Transfer for Cross-Language Dense Retrieval with Adapters,http://arxiv.org/abs/2212.10448,2022-12-20,seed
+30,95,2010.06447,c589bccedee1ddcf5ce73c060900422b70a2a144,Pagsusuri ng RNN-based Transfer Learning Technique sa Low-Resource Language,http://arxiv.org/abs/2010.06447,2020-10-13,seed

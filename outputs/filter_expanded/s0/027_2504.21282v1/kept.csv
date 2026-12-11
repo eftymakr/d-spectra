@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,424,,8171546395f725ec0fec6c7d16795e29e756da80,PersonalTM: Transformer Memory for Personalized Retrieval,https://www.semanticscholar.org/paper/8171546395f725ec0fec6c7d16795e29e756da80,2023-07-18,citer
+2,410,2404.00684,496c896507e509a63450df6772fb9a202a7e5d94,Generative Retrieval as Multi-Vector Dense Retrieval,http://arxiv.org/abs/2404.00684,2024-03-31,citer
+3,372,2305.11841,20a7b1e274aff828466bba3760992aa54e14951a,How Does Generative Retrieval Scale to Millions of Passages?,http://arxiv.org/abs/2305.11841,2023-05-19,citer
+4,25,2206.10128,23af448f60ddbad785402055e96366b65464fa8f,Bridging the Gap Between Indexing and Retrieval for Differentiable Search Index with Query Generation,http://arxiv.org/abs/2206.10128,2022-06-21,seed
+5,417,2311.09134,8a2c9d1d1fa54d33a638743b6fcc3c4383fc4f43,Scalable and Effective Generative Information Retrieval,http://arxiv.org/abs/2311.09134,2023-11-15,citer
+6,366,2409.18409,a0df462ee5d0973a33ba6259a172e0017ae87dd5,Generative Retrieval Meets Multi-Graded Relevance,http://arxiv.org/abs/2409.18409,2024-09-27,citer
+7,162,2206.02743,e960e608c47c4e8906850888fee96b345fc936ba,A Neural Corpus Indexer for Document Retrieval,http://arxiv.org/abs/2206.02743,2022-06-06,ref
+8,254,2007.00808,c9b8593db099869fe7254aa1fa53f3c9073b0176,Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval,http://arxiv.org/abs/2007.00808,2020-07-01,ref
+9,158,1802.06159,ff9c819e4425a20627570146f4cc666fbccd5790,Ad Hoc Table Retrieval using Semantic Similarity,http://arxiv.org/abs/1802.06159,2018-02-16,ref
+10,445,2503.19715,c361530f27b11268ae338d04ab00e6114522aee0,Reverse-Engineering the Retrieval Process in GenIR Models,http://arxiv.org/abs/2503.19715,2025-03-25,citer
+11,401,2406.17507,1921e6ac9f071cc33d65f6047f6812cfcbad4210,CART: A Generative Cross-Modal Retrieval Framework With Coarse-To-Fine Semantic Modeling,http://arxiv.org/abs/2406.17507,2024-06-25,citer
+12,449,2312.03463,391e118ffc0417a33632dc35bdfc402012920835,DBCopilot: Natural Language Querying over Massive Databases via Schema Routing,http://arxiv.org/abs/2312.03463,2023-12-06,citer
+13,368,2405.06886,4a0eb9fb6e3cbe88e4790efe7b5d2b21d42b8614,Event GDR: Event-Centric Generative Document Retrieval,http://arxiv.org/abs/2405.06886,2024-05-11,citer
+14,371,,5beaeee1e27007bd12967480bb9c379cebd15e6e,Recent Advances in Generative Information Retrieval,https://www.semanticscholar.org/paper/5beaeee1e27007bd12967480bb9c379cebd15e6e,2023-11-26,citer
+15,361,2212.09744,eebe62c685bffd1c8880fb3ce70e3b6d42b4b9e9,DSI++: Updating Transformer Memory with New Documents,http://arxiv.org/abs/2212.09744,2022-12-19,ref
+16,389,,c0877659a3af5c0da6b1e69589787fdbbbaaf39a,Translational Generative Retrieval via Potential Query Generation,https://www.semanticscholar.org/paper/c0877659a3af5c0da6b1e69589787fdbbbaaf39a,2025-04-06,citer
+17,427,2305.15115,efaedc173a0e8cafa6c24c3d799e2e4e9a21d340,Semantic-Enhanced Differentiable Search Index Inspired by Learning Strategies,http://arxiv.org/abs/2305.15115,2023-05-24,citer
+18,230,2005.09207,bb393b71ee708d98f99f1666333a7cbdca2fe46b,Table Search Using a Deep Contextualized Language Model,http://arxiv.org/abs/2005.09207,2020-05-19,ref
+19,429,2305.11161,b944a8f2cddbc4cae1224eab84673f034284881c,TOME: A Two-stage Approach for Model-based Retrieval,http://arxiv.org/abs/2305.11161,2023-05-18,citer
+20,367,,fb80512348a0372a16c826b2af93f56b0cb6bdd3,Bridge the Query and Document: Contrastive Learning for Generative Document Retrieval,https://www.semanticscholar.org/paper/fb80512348a0372a16c826b2af93f56b0cb6bdd3,2024-06-30,citer
+21,428,2305.13859,66356ab8b2ee57667c7bd73cea862e0ccc098866,Generative Retrieval via Term Set Generation,http://arxiv.org/abs/2305.13859,2023-05-23,citer
+22,13,2504.15849,384eef737a90e1a197d4b871abae80e5414e7636,nlcTables: A Dataset for Marrying Natural Language Conditions with Table Discovery,http://arxiv.org/abs/2504.15849,2025-04-22,seed
+23,51,1903.10000,81dc3aab6bb808efea75ca4244ccf6e3667fcee2,Approximate Query Processing for Data Exploration using Deep Generative Models,http://arxiv.org/abs/1903.10000,2019-03-24,seed
+24,418,2311.08593,4b4d16c72ebc5c69b16f3c92c1ef8ad1735efef6,Summarization-Based Document IDs for Generative Retrieval with Language Models,http://arxiv.org/abs/2311.08593,2023-11-14,citer
+25,398,2407.19829,2ae422c1dfc170626143ca629a84633bf9dffe0b,Generative Retrieval with Preference Optimization for E-commerce Search,http://arxiv.org/abs/2407.19829,2024-07-29,citer
+26,423,2307.10323,4c1015f70dfcdefead2905ebbd21993d68def3be,IncDSI: Incrementally Updatable Document Retrieval,http://arxiv.org/abs/2307.10323,2023-07-19,citer
+27,181,1811.11264,d0c63d02bd63ecc0fb9debfe2b93b2e6be983ed8,Synthesizing Tabular Data using Generative Adversarial Networks,http://arxiv.org/abs/1811.11264,2018-11-27,ref
+28,391,2502.21067,9868d6c37bbf2dd50f27d03176451ae079f9de7a,Fast 3D point clouds retrieval for Large-scale 3D Place Recognition,http://arxiv.org/abs/2502.21067,2025-02-28,citer
+29,44,2411.03356,5bb1be4119bf6db7433d2419133fde28328879df,Enhancing Table Representations with LLM-powered Synthetic Data Generation,http://arxiv.org/abs/2411.03356,2024-11-04,seed
+30,229,,373588873bef360e3ecad2e091ac17895eb863af,Web Table Retrieval using Multimodal Deep Learning,https://www.semanticscholar.org/paper/373588873bef360e3ecad2e091ac17895eb863af,2020-07-25,ref

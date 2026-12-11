@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,69,2304.05216,4c4d97cd03267c77235e6a1487339ec26a6382f9,Towards Efficient Fine-Tuning of Pre-trained Code Models: An Experimental Study and Beyond,http://arxiv.org/abs/2304.05216,2023-04-11,seed
+2,99,2110.06500,56874f9aef515902c5a49d84d10f629f8dcd5f40,Differentially Private Fine-tuning of Language Models,http://arxiv.org/abs/2110.06500,2021-10-13,seed
+3,82,2411.09539,f252fb48b1573a28ab1bf86696680cc2c7669a40,Fine-tuning Large Language Models with Limited Data: A Survey and Practical Guide,http://arxiv.org/abs/2411.09539,2024-11-14,seed
+4,77,2210.05643,9a1d94a930168918a1a1e1939b089d16d58d7865,A Kernel-Based View of Language Model Fine-Tuning,http://arxiv.org/abs/2210.05643,2022-10-11,seed
+5,86,2401.11824,4a33b7b3425805822d487d283c4f82b9f55c4473,Rethinking Centered Kernel Alignment in Knowledge Distillation,http://arxiv.org/abs/2401.11824,2024-01-22,seed
+6,29,2312.12006,d6efbf247f5d59dfdcca1e699e09883e584f2555,Can ChatGPT be Your Personal Medical Assistant?,http://arxiv.org/abs/2312.12006,2023-11-21,seed
+7,85,2310.15105,ade01e631dde2a1c9fecc14e66044a41535161b7,FD-Align: Feature Discrimination Alignment for Fine-tuning Pre-Trained Models in Few-Shot Learning,http://arxiv.org/abs/2310.15105,2023-10-23,seed
+8,96,2102.03983,7bb3a96078c854f03d6e9c2032ad6efe6873d974,Partial Is Better Than All: Revisiting Fine-tuning Strategy for Few-shot Learning,http://arxiv.org/abs/2102.03983,2021-02-08,seed
+9,0,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+10,127,2408.08670,caba1621a7d6c48cc214c42069046dd306a92c8d,Adaptive Layer Selection for Efficient Vision Transformer Fine-Tuning,http://arxiv.org/abs/2408.08670,2024-08-16,seed
+11,6,2502.05945,b2b42d2e5109aa4d1830f9e9f6f227721b4e5240,Head-Specific Intervention Can Induce Misaligned AI Coordination in Large Language Models,http://arxiv.org/abs/2502.05945,2025-02-09,seed
+12,103,2408.07888,6b9ad53907214a7e5e199d4d64f925cff6289145,Evaluating Fine-Tuning Efficiency of Human-Inspired Learning Strategies in Medical Question Answering,http://arxiv.org/abs/2408.07888,2024-08-15,seed
+13,83,2112.09305,d3a97e45f2eeff48fbb28674ff742b7154e6208b,Gaussian RBF Centered Kernel Alignment (CKA) in the Large-Bandwidth Limit,http://arxiv.org/abs/2112.09305,2021-12-17,seed
+14,74,2402.10208,8e624e215908934a38044500f8434a0f88c69059,Recovering the Pre-Fine-Tuning Weights of Generative Models,http://arxiv.org/abs/2402.10208,2024-02-15,seed
+15,91,2402.08005,2cb1933e7159a7cd2cd759c322e1973e28868cc7,Refined Direct Preference Optimization with Synthetic Data for Behavioral Alignment of LLMs,http://arxiv.org/abs/2402.08005,2024-02-12,seed
+16,20,2308.12898,c399a78321c2b0900d903eead65c683e0e451ad5,Can Linguistic Knowledge Improve Multimodal Alignment in Vision-Language Pretraining?,http://arxiv.org/abs/2308.12898,2023-08-24,seed
+17,60,2301.09820,be261b8e681a1b147ada26242ff9a414030ec7c3,A Stability Analysis of Fine-Tuning a Pre-Trained Model,http://arxiv.org/abs/2301.09820,2023-01-24,seed
+18,94,2505.02831,511affa847d9c76c4a12a8428edca34dbb5582cd,No Other Representation Component Is Needed: Diffusion Transformers Can Provide Representation Guidance by Themselves,http://arxiv.org/abs/2505.02831,2025-05-05,seed
+19,26,2503.21676,ba65f111c1182b571e63180403ce1bb54fd1ab74,"How do language models learn facts? Dynamics, curricula and hallucinations",http://arxiv.org/abs/2503.21676,2025-03-27,seed
+20,44,2207.09225,9e016346d04d9392c2153e138a3f60de0885dd26,Similarity of Pre-trained and Fine-tuned Representations,http://arxiv.org/abs/2207.09225,2022-07-19,seed
+21,89,2409.08622,069066d40b1545a5c4ea0bbe2b069cf354a26dca,Policy Prototyping for LLMs: Pluralistic Alignment via Interactive and Collaborative Policymaking,http://arxiv.org/abs/2409.08622,2024-09-13,seed
+22,114,1312.5150,5608490556c1ee2eaf9ca4ff04a97fcd71b9428e,Semantic Jira - Semantic Expert Finder in the Bug Tracking Tool Jira,http://arxiv.org/abs/1312.5150,2013-12-18,seed
+23,49,2408.03099,a370077174ccae0636fb93df242e859369d1f141,Topic Modeling with Fine-Tuning LLMs and Bag of Sentences,http://arxiv.org/abs/2408.03099,2024-08-06,seed
+24,5,2310.00905,72e05fac8cf01593f70c63e16385a7bf6fd0fe09,All Languages Matter: On the Multilingual Safety of Large Language Models,http://arxiv.org/abs/2310.00905,2023-10-02,seed
+25,93,2106.05057,7eee929b107b354de6819ed6bcf84f20a1233f7e,Multiple Kernel Representation Learning on Networks,http://arxiv.org/abs/2106.05057,2021-06-09,seed
+26,12,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+27,3,2402.14679,a33064a26f736fbc568fa4d9b8c88e95fd97a731,Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality,http://arxiv.org/abs/2402.14679,2024-02-22,seed
+28,24,2504.07965,c5eb05b5a6873b8e10a087f60c238a99c3170ec8,"Cat, Rat, Meow: On the Alignment of Language Model and Human Term-Similarity Judgments",http://arxiv.org/abs/2504.07965,2025-04-10,seed
+29,515,,,The Existence of Cartan Connections and Geometrizable Principal Bundles,,2002-06-13,seed
+30,18,2312.12141,9af3c1be7a4cfd38f10b9373e4623f4b64d467cd,Neuron-Level Knowledge Attribution in Large Language Models,http://arxiv.org/abs/2312.12141,2023-12-19,seed

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,92,2004.01130,220cf44bb17c362f9c5ab86c9a8809a8d4a7ec76,BUDA: Boundless Unsupervised Domain Adaptation in Semantic Segmentation,http://arxiv.org/abs/2004.01130,2020-04-02,seed
+2,5,2103.15467,a94fc1186a17801fe1a91747e6aac58e5efe7400,Category-Adaptive Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2103.15467,2021-03-29,seed
+3,90,2010.12239,fad899b272f6a532f1e17203b220d879d480aa5c,Domain Adaptation in LiDAR Semantic Segmentation,http://arxiv.org/abs/2010.12239,2020-10-23,seed
+4,66,2207.10856,7d9d4ff9c24a9ecc66ed60e7d9e95260b05103b4,Prototype-Guided Continual Adaptation for Class-Incremental Unsupervised Domain Adaptation,http://arxiv.org/abs/2207.10856,2022-07-22,seed
+5,50,2003.13274,a05da8fe44433208836d0d746fd4516e7c85476a,Adversarial Domain Adaptation With Prototype-Based Normalized Output Conditioner,http://arxiv.org/abs/2003.13274,2020-03-30,seed
+6,28,1910.13049,7ff4f7701fa4afc9ac20415350efc2087e6776a2,Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/1910.13049,2019-10-29,seed
+7,78,2505.15545,26c3bad0419dcd60454b85f93ae1867ff41f8cee,Multi-view Projection for Unsupervised Domain Adaptation in 3D Semantic Segmentation,http://arxiv.org/abs/2505.15545,2025-05-21,seed
+8,76,2110.11062,a66890f0fca45d6353a41baa262626136ed84e9f,Transfer Beyond the Field of View: Dense Panoramic Semantic Segmentation via Unsupervised Domain Adaptation,http://arxiv.org/abs/2110.11062,2021-10-21,seed
+9,81,2108.06383,5760f4882763af84ab29334ed3e10bd7e1d2289f,DensePASS: Dense Panoramic Semantic Segmentation via Unsupervised Domain Adaptation with Attention-Augmented Context Exchange,http://arxiv.org/abs/2108.06383,2021-08-13,seed
+10,30,2302.06378,097368d420604dc33de6361c9353f62d607a967e,Semantic Image Segmentation: Two Decades of Research,http://arxiv.org/abs/2302.06378,2023-02-13,seed
+11,20,2405.06502,f0dce48c94bb6f91931e950b6af8eec7812ea1a6,Multi-Target Unsupervised Domain Adaptation for Semantic Segmentation without External Data,http://arxiv.org/abs/2405.06502,2024-05-10,seed
+12,17,2109.09736,6f76d3fdc0699aa9b8354a2b4ab7d111c554d84d,Unsupervised Domain Adaptation with Semantic Consistency across Heterogeneous Modalities for MRI Prostate Lesion Segmentation,http://arxiv.org/abs/2109.09736,2021-09-19,seed
+13,71,2405.19899,ff1e14330b66816f89b11b9aaeaec1928944e9fb,Open-Set Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2405.19899,2024-05-30,seed
+14,38,2110.10639,ed8ad793e6856e2eccd4e4e7b1461ac0aa166a1e,Semi-supervised Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2110.10639,2021-10-20,seed
+15,24,2106.01656,cfab717022d3a55dca1c5745f6271b31cbf2992c,Generalized Domain Adaptation,http://arxiv.org/abs/2106.01656,2021-06-01,seed
+16,61,2407.21311,ec60d968355439870bf8261a963ca33cfaef082d,Efficient unsupervised domain adaptation via self-supervised vision transformer and synergistic cross-domain alignment,http://arxiv.org/abs/2407.21311,2024-07-31,seed
+17,88,2110.10916,88e0fe67e1015a42401767b805775651d2ebc32a,Exploiting Inter-pixel Correlations in Unsupervised Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2110.10916,2021-10-21,seed
+18,13,2011.08502,ca1ac259035270a8ba24f54fa21c9330cf7d5514,Unsupervised BatchNorm Adaptation (UBNA): A Domain Adaptation Method for Semantic Segmentation Without Using Source Domain Representations,http://arxiv.org/abs/2011.08502,2020-11-17,seed
+19,73,2112.03241,abb79bf15896e0922427ca9d35b0e36ec6718e6e,Unsupervised Domain Adaptation for Semantic Image Segmentation: a Comprehensive Survey,http://arxiv.org/abs/2112.03241,2021-12-06,seed
+20,91,1911.11981,134d3aadb8f54a3da7fe3d2df6a270f51656a0cd,Class-Conditional Domain Adaptation on Semantic Segmentation,http://arxiv.org/abs/1911.11981,2019-11-27,seed
+21,33,2103.16372,a633ea2dea6a9bd24942e1f7c0cea4f7a94670df,Source-Free Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2103.16372,2021-03-30,seed
+22,64,2111.12358,ff354b3438a38d5da4ecbbb2e45957e5ba4315c9,SPCL: A New Framework for Domain Adaptive Semantic Segmentation via Semantic Prototype-based Contrastive Learning,http://arxiv.org/abs/2111.12358,2021-11-24,seed
+23,83,2412.16859,d4afdf2013ed2fdf9dc38619495048739f903e7a,Adversarially Domain-Adaptive Latent Diffusion for Unsupervised Semantic Segmentation,http://arxiv.org/abs/2412.16859,2024-12-22,seed
+24,77,2208.10716,16635757791dc58e97e014b5b1a9d232fe5669ba,Threshold-Adaptive Unsupervised Focal Loss for Domain Adaptation of Semantic Segmentation,http://arxiv.org/abs/2208.10716,2022-08-23,seed
+25,79,2208.14227,966005b49bfb5e1e8e9725b686e9db16ffc212b6,CLUDA : Contrastive Learning in Unsupervised Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2208.14227,2022-08-27,seed
+26,60,2208.07360,bdb22c36ffb604f5aafec1be3b738b4761644bcf,Three New Validators and a Large-Scale Benchmark Ranking for Unsupervised Domain Adaptation,http://arxiv.org/abs/2208.07360,2022-08-15,seed
+27,37,2109.15242,232d4c81cf5e99dfb660fb4f3144ae12b8d4d3f0,Transferability Estimation for Semantic Segmentation Task,http://arxiv.org/abs/2109.15242,2021-09-30,seed
+28,62,1612.09134,844568d9e49ec34536502bb8c66d5578c962abd6,From Virtual to Real World Visual Perception Using Domain Adaptation - The DPM as Example,http://arxiv.org/abs/1612.09134,2016-12-29,seed
+29,8,2308.13515,7d8337bcd9278b39a81499846eae086aa249d0df,Robust Core-Periphery Constrained Transformer for Domain Adaptation,http://arxiv.org/abs/2308.13515,2023-08-25,seed
+30,16,1909.02620,f39efee440c8f0e3b86f010f44570a1492d9b36d,Multi-layer Domain Adaptation for Deep Convolutional Networks,http://arxiv.org/abs/1909.02620,2019-09-05,seed

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,0,2404.17826,11ab48ecec28cb4d27abf5d9d04825a998975e58,A Taxation Perspective for Fair Re-ranking,http://arxiv.org/abs/2404.17826,2024-04-27,seed
+2,262,1712.09752,1697d9044c662fe9a44d415962974661f5669ab8,Designing Fair Ranking Schemes,http://arxiv.org/abs/1712.09752,2017-12-28,ref
+3,5,1809.03577,82ffd9024dd6890e5469b587e3516cd07786d6d4,Using Image Fairness Representations in Diversity-Based Re-ranking for Recommendations,http://arxiv.org/abs/1809.03577,2018-07-02,seed
+4,339,2202.01711,d1f0abde10dc0ad63c099dbab70f9fb4e5d9d716,Algorithmic fairness datasets: the story so far,http://arxiv.org/abs/2202.01711,2022-02-03,ref
+5,257,1808.08166,2e2e9b6b88fcef57b8093becb28aa1af8f094c5e,An Empirical Study of Rich Subgroup Fairness for Machine Learning,http://arxiv.org/abs/1808.08166,2018-08-24,ref
+6,321,2204.03046,a4403616e5446580735ade36dda336b74e0b400f,Vertical Allocation-based Fair Exposure Amortizing in Ranking,http://arxiv.org/abs/2204.03046,2022-04-06,ref
+7,422,,6442e0d7949d29905354188ae91971076df2282c,Promoting Two-sided Fairness with Adaptive Weights for Providers and Customers in Recommendation,https://www.semanticscholar.org/paper/6442e0d7949d29905354188ae91971076df2282c,2024-10-08,citer
+8,15,2204.08085,d8a862bdb941550e9479bc84343446854ab8fe50,CPFair: Personalized Consumer and Producer Fairness Re-ranking for Recommender Systems,http://arxiv.org/abs/2204.08085,2022-04-17,seed
+9,394,,9e9ae9bfc1d4e651ee6f57a02284c67c4efd6bf6,Measuring Fairness in Ranked Results: An Analytical and Empirical Comparison,https://www.semanticscholar.org/paper/9e9ae9bfc1d4e651ee6f57a02284c67c4efd6bf6,2022-07-06,citer
+10,244,2101.03584,60ab9b82d65f333701090e4b3e22aa28188ddd5d,Towards Long-term Fairness in Recommendation,http://arxiv.org/abs/2101.03584,2021-01-10,ref
+11,427,2308.05902,92a5f8919d4b08cfbb0c342d26de7a79bf7eefff,LTP-MMF: Toward Long-Term Provider Max-Min Fairness under Recommendation Feedback Loops,http://arxiv.org/abs/2308.05902,2023-08-11,ref
+12,421,2412.00424,623ede5fb5a2bf29838e0c1f2a72bf123e649fb9,FairSort: Learning to Fair Rank for Personalized Recommendations in Two-Sided Platforms,http://arxiv.org/abs/2412.00424,2024-11-30,citer
+13,178,1905.01989,ef2c54044ab93189884829fa5ef47515e8da93a7,Fairness-Aware Ranking in Search & Recommendation Systems with Application to LinkedIn Talent Search,http://arxiv.org/abs/1905.01989,2019-04-30,ref
+14,405,2206.02891,b82d584c69baadc00c404e17267c8e2285532412,A Justice-Based Framework for the Analysis of Algorithmic Fairness-Utility Trade-Offs,http://arxiv.org/abs/2206.02891,2022-06-06,citer
+15,177,2005.14713,1be329a8b514e9be985f6df42d2091ade2c42d85,Controlling Fairness and Bias in Dynamic Learning-to-Rank,http://arxiv.org/abs/2005.14713,2020-05-29,ref
+16,372,2209.04043,6852aa260121eca7ffa9090d70573c5ff504b460,"Who Pays? Personalization, Bossiness and the Cost of Fairness",http://arxiv.org/abs/2209.04043,2022-09-08,citer
+17,351,2009.02590,c096ec97ecc4f8325f6db7f32398445d6a39f959,"""And the Winner Is..."": Dynamic Lotteries for Multi-group Fairness-Aware Recommendation",http://arxiv.org/abs/2009.02590,2020-09-05,citer
+18,343,2205.13619,397542cddbac98639a8d9938ac63feff7a6eacd1,"Fairness in Recommendation: Foundations, Methods, and Applications",http://arxiv.org/abs/2205.13619,2022-05-26,ref
+19,455,2501.14710,fb37163e92ca5fbc0fb81328c79c928184b3fd69,Overcoming Fairness Trade-offs via Pre-processing: A Causal Perspective,http://arxiv.org/abs/2501.14710,2025-01-24,citer
+20,114,1801.07593,c7330852a07170cd0e6990f5fbde5fca12b6ccd6,Mitigating Unwanted Biases with Adversarial Learning,http://arxiv.org/abs/1801.07593,2018-01-22,ref
+21,109,2104.10671,4b722f4ca16c475b5ceadb0980df9cb2d462e088,User-oriented Fairness in Recommendation,http://arxiv.org/abs/2104.10671,2021-04-19,ref
+22,123,1805.01788,630a718bead9ca7cee03bf9f1c7bd1db655d0ff7,Equity of Attention: Amortizing Individual Fairness in Rankings,http://arxiv.org/abs/1805.01788,2018-05-04,ref
+23,245,2010.01470,d5387df24b04ddbc363ece028ba04a7189dd9193,"User Fairness, Item Fairness, and Diversity for Rankings in Two-Sided Markets",http://arxiv.org/abs/2010.01470,2020-10-04,ref
+24,79,1507.05259,113424928b19a1d7645ef04a2b53532dd426c283,Learning Fair Classifiers,http://arxiv.org/abs/1507.05259,2015-07-19,seed
+25,4,2005.12974,41fd42add6b22d8ccb19b45a7d4dc24302682816,Opportunistic Multi-aspect Fairness through Personalized Re-ranking,http://arxiv.org/abs/2005.12974,2020-05-21,seed
+26,430,,62f2666ee99a9a8f6a98430eae012d3ef3068700,MultiFDF: Multi-Community Clustering for Fairness-Aware Recommendation,https://www.semanticscholar.org/paper/62f2666ee99a9a8f6a98430eae012d3ef3068700,2023-12-01,citer
+27,395,2205.11127,bb5c2e2cb4abd175dc43e5606ded5c5dbdb840eb,Fairness in recommender systems: research landscape and future directions,http://arxiv.org/abs/2205.11127,2022-05-23,ref
+28,448,2405.01557,5c8f80d5940e6cb1a88a3ba4f8a40982e182c025,An Experimental Study on the Rashomon Effect of Balancing Methods in Imbalanced Classification,http://arxiv.org/abs/2405.01557,2024-03-22,citer
+29,364,2104.00959,9a2e59598a2a69636e56abe1eabd9fa72cd14a2b,Fairness in Network-Friendly Recommendations,http://arxiv.org/abs/2104.00959,2021-04-02,citer
+30,190,1902.04783,784c51d2a4f51d67219bef617cce40102bb513e7,Mathematical Notions vs. Human Perception of Fairness: A Descriptive Approach to Fairness for Machine Learning,http://arxiv.org/abs/1902.04783,2019-02-13,ref

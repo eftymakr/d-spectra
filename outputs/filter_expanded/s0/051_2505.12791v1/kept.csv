@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,363,2405.07406,a8807ef7756d44fd9effa785b4cba142dc1eb593,Machine Unlearning: A Comprehensive Survey,http://arxiv.org/abs/2405.07406,2024-05-13,ref
+2,369,,0e6385c0002fe3a8c43e4bed4018b202d905ffd8,FedUNRAN: On-device Federated Unlearning via Random Labels,https://www.semanticscholar.org/paper/0e6385c0002fe3a8c43e4bed4018b202d905ffd8,2024-12-15,ref
+3,368,,cfe9f520284e30cffc97fb49286aa87df8373b56,Is Client Unlearning Really Necessary in Federating Learning?,https://www.semanticscholar.org/paper/cfe9f520284e30cffc97fb49286aa87df8373b56,2025-02-18,citer
+4,11,2412.19069,bca4107af5bb41315802397912ff6b34177703a3,Effective and secure federated online learning to rank,http://arxiv.org/abs/2412.19069,2024-12-26,seed
+5,373,2412.00126,3563e5ba33c39e128fd9fa6f69767c063a867dc9,Streamlined Federated Unlearning: Unite as One to Be Highly Efficient,http://arxiv.org/abs/2412.00126,2024-11-28,ref
+6,343,2504.05822,4e20fbcfa2e0954a014130a538ed2670416f1134,Federated Unlearning Made Practical: Seamless Integration via Negated Pseudo-Gradients,http://arxiv.org/abs/2504.05822,2025-04-08,citer
+7,338,2305.06360,7bdfb49883c0a0b8b754e3356887d7b3faff348e,Exploring the Landscape of Machine Unlearning: A Comprehensive Survey and Taxonomy,http://arxiv.org/abs/2305.06360,2023-05-10,ref
+8,5,2410.09947,26678fef389511d83f22a74cd43b8c4d0c6b4acc,Efficient federated unlearning under plausible deniability,http://arxiv.org/abs/2410.09947,2024-10-13,seed
+9,64,2401.11018,d2c5029d0fb17b45365574b4e74c4c3e516c6d80,Communication Efficient and Provable Federated Unlearning,http://arxiv.org/abs/2401.11018,2024-01-01,seed
+10,58,2310.19218,7d4cfaf07fef7c8b877a2dd15bba60c0566425fd,"Exploring Federated Unlearning: Review, Comparison, and Insights",http://arxiv.org/abs/2310.19218,2023-10-30,seed
+11,60,2403.02437,4d8af3cb184c10cab2bbd631db8a719f729e7f73,A Survey on Federated Unlearning: Challenges and Opportunities,http://arxiv.org/abs/2403.02437,2024-03-04,seed
+12,7,2405.17462,9d3bc4ec1056e28c8f9afe8e6b359b0feff92aa1,Ferrari: Federated Feature Unlearning via Optimizing Feature Sensitivity,http://arxiv.org/abs/2405.17462,2024-05-23,seed
+13,106,2201.09441,3f86977ac330d35957398ad635df3fe15f8a32cb,Federated Unlearning with Knowledge Distillation,http://arxiv.org/abs/2201.09441,2022-01-24,ref
+14,57,2401.05146,dfd1bd15955542e9bfdf0a1f7a3217969e652036,"Federated Unlearning: A Survey on Methods, Design Guidelines, and Evaluation Metrics",http://arxiv.org/abs/2401.05146,2024-01-10,seed
+15,77,2310.20448,2346defec98067fe7102abdf985066c2f123b7c0,"A Survey on Federated Unlearning: Challenges, Methods, and Future Directions",http://arxiv.org/abs/2310.20448,2023-10-31,seed
+16,130,,39da2d48f2132b919405e3bb6df6ece44ac6e15a,Federated Unlearning: Guarantee the Right of Clients to Forget,https://www.semanticscholar.org/paper/39da2d48f2132b919405e3bb6df6ece44ac6e15a,2022-09-01,ref
+17,94,2203.07320,1ff32b615497085a999f17192a09914628ebf77c,The Right to be Forgotten in Federated Learning: An Efficient Realization with Rapid Retraining,http://arxiv.org/abs/2203.07320,2022-03-14,ref
+18,337,2502.16708,d3c5089f35155fe2dd44c193ab4d19dafa6582fa,"Exploring Incremental Unlearning: Techniques, Challenges, and Future Directions",http://arxiv.org/abs/2502.16708,2025-02-23,citer
+19,144,2210.10958,df49485b692986e67a74da78f62d1f87c8b5824f,Federated Unlearning for On-Device Recommendation,http://arxiv.org/abs/2210.10958,2022-10-20,ref
+20,181,,a5f39bcd6198b26997b77233ff81a14e6bc8a32d,Exact-Fun: An Exact and Efficient Federated Unlearning Approach,https://www.semanticscholar.org/paper/a5f39bcd6198b26997b77233ff81a14e6bc8a32d,2023-12-01,ref
+21,3,2306.02216,c9e0e0afaf053f0b1a2ed6cc7e32c4dd15ed43ad,Forgettable Federated Linear Learning With Certified Data Unlearning,http://arxiv.org/abs/2306.02216,2023-06-03,seed
+22,371,2406.06186,674db8125ee2caf8d265b84981cf03e386a79d18,A Survey on Machine Unlearning: Techniques and New Emerged Privacy Risks,http://arxiv.org/abs/2406.06186,2024-06-10,citer
+23,67,2307.14754,c3aa2ccd6b260a90e8d8b95d1dd794bb2b48e474,Fair Machine Unlearning: Data Removal while Mitigating Disparities,http://arxiv.org/abs/2307.14754,2023-07-27,seed
+24,63,2012.13891,6082f10f282abc2ec8c20ba6d5c6799309481b56,Federated Unlearning,http://arxiv.org/abs/2012.13891,2020-12-27,seed
+25,95,2110.11794,5ca2f64e6446a2c86d8a88193f47a0fd1faaacd9,Federated Unlearning via Class-Discriminative Pruning,http://arxiv.org/abs/2110.11794,2021-10-22,ref
+26,339,2408.07587,a7aaf69d847bea2e60df5fb8fa00a44f2cd3182c,FedQUIT: On-Device Federated Unlearning via a Quasi-Competent Virtual Teacher,http://arxiv.org/abs/2408.07587,2024-08-14,ref
+27,78,2405.15474,fb91c79acb928fd8238f0c42be11d1e7c83f08e2,Unlearning during Learning: An Efficient Federated Machine Unlearning Method,http://arxiv.org/abs/2405.15474,2024-05-24,seed
+28,68,2405.17878,86ad15549410aa221a2694f5f3cb8f03e14cd594,An Information Theoretic Evaluation Metric for Strong Unlearning,http://arxiv.org/abs/2405.17878,2024-05-28,seed
+29,349,2505.03388,3ae83d04a1391dde3f94495788f4e0a314e3ea33,Memory-Efficient Distributed Unlearning,http://arxiv.org/abs/2505.03388,2025-05-06,citer
+30,365,2505.07026,de2f7a4d653333cd77d35c5f908dc76fc9ff7305,Efficient Machine Unlearning by Model Splitting and Core Sample Selection,http://arxiv.org/abs/2505.07026,2025-05-11,citer

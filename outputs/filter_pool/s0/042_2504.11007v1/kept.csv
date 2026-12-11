@@ -1,0 +1,20 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,47,2501.14753,4a021ea07653cf16a6232d7b4b0ff363a36db177,ABACUS: A FinOps Service for Cloud Cost Optimization,http://arxiv.org/abs/2501.14753,2024-12-22,seed
+2,15,2405.12311,8a11d977305ef819ce6e51889c30b72a1cbfba39,SpotKube: Cost-Optimal Microservices Deployment with Cluster Autoscaling and Spot Pricing,http://arxiv.org/abs/2405.12311,2024-05-20,seed
+3,0,2207.01222,64c07170aa613cd16a1ae0a8dd17cf9aa277f3ff,KubeAdaptor: A Docking Framework for Workflow Containerization on Kubernetes,http://arxiv.org/abs/2207.01222,2022-07-04,seed
+4,106,1203.3255,5f0130f01f92f39407ccea659027586914f67065,Optimal control strategies for tuberculosis treatment: A case study in Angola,http://arxiv.org/abs/1203.3255,2012-03-15,seed
+5,94,1004.4165,5f2a65197bdfa69336f5e4fe0086d447ad9945ff,Eagle Strategy Using Lévy Walk and Firefly Algorithms for Stochastic Optimization,http://arxiv.org/abs/1004.4165,2010-04-23,seed
+6,84,2501.05323,565c3a1b4c2b2f5635a171ec2d481870d311c6f2,Distributed Learning and Inference Systems: A Networking Perspective,http://arxiv.org/abs/2501.05323,2025-01-09,seed
+7,105,2408.02269,8ef1ad734154b03ad922a6deb028475d9a7671ce,Nonlinear Perturbation-Based Non-Convex Optimization Over Time-Varying Networks,http://arxiv.org/abs/2408.02269,2024-08-05,seed
+8,487,2307.14810,,A Differential Datalog Interpreter,http://arxiv.org/abs/2307.14810,2023-07-27,seed
+9,103,1501.02082,7deb06e2e4eb519c23b2d087686d335d8be7df69,Optimality conditions for fractional variational problems with dependence on a combined Caputo derivative of variable order,http://arxiv.org/abs/1501.02082,2015-01-09,seed
+10,54,2410.21006,3707097edbb38ac7c2a54c4d621505d1d11fb9dc,A Review of Graph-Powered Data Quality Applications for IoT Monitoring Sensor Networks,http://arxiv.org/abs/2410.21006,2024-10-28,seed
+11,86,2105.01939,19ab49e1d221e0b9d764134c6a3760b5d98d88f3,Comparative analysis of box-covering algorithms for fractal networks,http://arxiv.org/abs/2105.01939,2021-05-05,seed
+12,82,1207.2090,c11977177ef9c2562cc9bfc217aa7560d48a7b26,Convergence Analysis of Strang Splitting for Vlasov-Type Equations,http://arxiv.org/abs/1207.2090,2012-07-09,seed
+13,99,2410.21886,96e7e31187f3952bed4b47d4d7ddff5722c8547e,Bayesian Optimization for Hyperparameters Tuning in Neural Networks,http://arxiv.org/abs/2410.21886,2024-10-29,seed
+14,27,2106.03998,3122c9c8c1b09cdff7efe01473ffedfc26a81a75,Asynchronous Distributed Optimization with Redundancy in Cost Functions,http://arxiv.org/abs/2106.03998,2021-06-07,seed
+15,36,1301.0091,09c4909b1f4371c7e878595082dc22171ce23f6b,On the Robust Optimal Stopping Problem,http://arxiv.org/abs/1301.0091,2013-01-01,seed
+16,52,2002.10992,cb8689191653d6a5986aa21b270a44fb74921ae2,Migration Networks: Applications of Network Analysis to Large-Scale Human Mobility,http://arxiv.org/abs/2002.10992,2020-02-25,seed
+17,9,2501.00258,208bdbd322ac32996c44e88a1ed3bf47baeb2a5c,Optimal design of frame structures with mixed categorical and continuous design variables using the Gumbel–Softmax method,http://arxiv.org/abs/2501.00258,2024-02-24,seed
+18,30,1509.00949,e1ff92ef9aa4200a966f75c9dab19d372abb0245,Optimization of the Matching Network for using Genetic Algorithm,http://arxiv.org/abs/1509.00949,2015-09-03,seed
+19,91,1408.0919,afcbf5f1e17228bd52a4ba3c9d34d3cd018aaa84,On non-improvability of full-memory strategies in problems of optimization of the guaranteed result,http://arxiv.org/abs/1408.0919,2014-08-05,seed

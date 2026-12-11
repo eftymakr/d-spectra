@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,4,2306.08302,9e8b7b0d4c628c12b6a65ab56ac5f33a35eff2e6,Unifying Large Language Models and Knowledge Graphs: A Roadmap,http://arxiv.org/abs/2306.08302,2023-06-14,seed
+2,78,2405.17249,70ed836bac30f80b039508f482cd2f5f90061bc5,Assessing LLMs Suitability for Knowledge Graph Completion,http://arxiv.org/abs/2405.17249,2024-05-27,seed
+3,19,2410.11588,9d1e2ff8f18dc7fcdef1722fc840a90feb33970e,Causal Reasoning in Large Language Models: A Knowledge Graph Approach,http://arxiv.org/abs/2410.11588,2024-10-15,seed
+4,26,2011.01103,e89b870f2ac6a8807bb9ec98901f195983ff459f,Generating Knowledge Graphs by Employing Natural Language Processing and Machine Learning Techniques within the Scholarly Domain,http://arxiv.org/abs/2011.01103,2020-10-28,seed
+5,88,2112.10006,8f345a158bdac58f01f489aa40a25fccb81ca800,Zero-Shot and Few-Shot Learning With Knowledge Graphs: A Comprehensive Survey,http://arxiv.org/abs/2112.10006,2021-12-18,seed
+6,51,2402.02844,c977b9f5bb5c72a8c655db3d75dfae1d0b765cb1,Comparing Knowledge Sources for Open-Domain Scientific Claim Verification,http://arxiv.org/abs/2402.02844,2024-02-05,seed
+7,11,2310.05253,d75387fcf6a839f2aa8af5778aa6931eea5ec969,Explainable Claim Verification via Knowledge-Grounded Reasoning with Large Language Models,http://arxiv.org/abs/2310.05253,2023-10-08,seed
+8,48,2412.15443,7c062628c7d4bd660961b0fb9f418caef76c678e,SKETCH: Structured Knowledge Enhanced Text Comprehension for Holistic Retrieval,http://arxiv.org/abs/2412.15443,2024-12-19,seed
+9,25,2109.04223,57baa478fd06ed18f3d271fefe9de5e833f47961,KELM: Knowledge Enhanced Pre-Trained Language Representations with Message Passing on Hierarchical Relational Graphs,http://arxiv.org/abs/2109.04223,2021-09-09,seed
+10,0,2404.17000,480e3e5a5098073ff90ceeaa96b18d8173ebd9b7,Evaluating Class Membership Relations in Knowledge Graphs using Large Language Models,http://arxiv.org/abs/2404.17000,2024-04-25,seed
+11,62,2404.07677,a42818ecc9a187862301fdad1e9c24adb6d985cb,ODA: Observation-Driven Agent for integrating LLMs and Knowledge Graphs,http://arxiv.org/abs/2404.07677,2024-04-11,seed
+12,41,2505.12348,e2e670d4efa2f42a814921edf9c5a3f8b966aefe,Reasoning-CV: Fine-tuning Powerful Reasoning LLMs for Knowledge-Assisted Claim Verification,http://arxiv.org/abs/2505.12348,2025-05-18,seed
+13,13,2408.14317,7c689e168a1b07f8c2cc320f88e0fc89ef1ac73d,Claim Verification in the Age of Large Language Models: A Survey,http://arxiv.org/abs/2408.14317,2024-08-26,seed
+14,85,2503.15113,eaf33edbc9f0a8569ae6e068aedf8132194c5648,Reasoning Effort and Problem Complexity: A Scaling Analysis in LLMs,http://arxiv.org/abs/2503.15113,2025-03-19,seed
+15,21,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+16,9,2312.05434,63b1b40781faf00a0d948bba653e0be02895e587,Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models,http://arxiv.org/abs/2312.05434,2023-12-09,seed
+17,7,2502.20988,7db912461f41a38e141dd74b97d8e60e6a5afc74,Reviewing clinical knowledge in medical large language models: Training and beyond,http://arxiv.org/abs/2502.20988,2025-02-28,seed
+18,95,2305.11461,b7ba6ec7668e7e8ec81776a8f787fb268e51ac13,Hint of Pseudo Code (HoPC): Zero-Shot Step by Step Pseudo Code Reasoning Prompting,http://arxiv.org/abs/2305.11461,2023-05-19,seed
+19,20,2310.00905,72e05fac8cf01593f70c63e16385a7bf6fd0fe09,All Languages Matter: On the Multilingual Safety of Large Language Models,http://arxiv.org/abs/2310.00905,2023-10-02,seed
+20,56,2307.06985,db354b82d3129bdf6bd54e6f8aa983a20a898794,Retrieval Augmented Generation using Engineering Design Knowledge,http://arxiv.org/abs/2307.06985,2023-07-13,seed
+21,32,2505.19971,abcf66ce128f24dac4807b977f6f3de5193d6522,Conversational Lexicography: Querying Lexicographic Data on Knowledge Graphs with SPARQL through Natural Language,http://arxiv.org/abs/2505.19971,2025-05-26,seed
+22,10,2312.12141,9af3c1be7a4cfd38f10b9373e4623f4b64d467cd,Neuron-Level Knowledge Attribution in Large Language Models,http://arxiv.org/abs/2312.12141,2023-12-19,seed
+23,27,2012.06185,9a9d374d1dad72a0349c3a64be93660151274f41,Exploring wav2vec 2.0 on speaker verification and language identification,http://arxiv.org/abs/2012.06185,2020-12-11,seed
+24,71,2206.07296,aa55f4bafba03b7d2f7314fed61b924438d1a62c,Enhancing Knowledge Selection for Grounded Dialogues via Document Semantic Graphs,http://arxiv.org/abs/2206.07296,2022-06-15,seed
+25,37,2305.03715,95fb44d8ddf3e62a7a0023a9ed6be7b3d840cda2,Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management,http://arxiv.org/abs/2305.03715,2023-05-05,seed
+26,38,2412.16117,24ef9c055b8d86cb2ea61d8404929f08ddf4c610,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,http://arxiv.org/abs/2412.16117,2024-12-20,seed
+27,22,2407.01505,5580ad685438d871923ded77e49b415316e6f101,Self-Cognition in Large Language Models: An Exploratory Study,http://arxiv.org/abs/2407.01505,2024-07-01,seed
+28,80,1007.4803,1fb5f0c207ba0eff3ea2f020f70a5b14b8ce0a9c,The Number of Independent Sets in a Graph with Small Maximum Degree,http://arxiv.org/abs/1007.4803,2010-07-27,seed
+29,77,2007.08304,13d6f23e4a97b86472de792394cb4db32ff02c86,Dual Graph Embedding for Object-Tag Link Prediction on the Knowledge Graph,http://arxiv.org/abs/2007.08304,2020-07-16,seed
+30,93,2205.00049,07c70ca55793984ffdf31582a05170ef3d62381a,Prompt Consistency for Zero-Shot Task Generalization,http://arxiv.org/abs/2205.00049,2022-04-29,seed

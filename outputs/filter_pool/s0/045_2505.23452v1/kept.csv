@@ -1,0 +1,29 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,88,2411.06160,7caac812ea75b36eddd828c30e48464557c2364e,Expansion quantization network: A micro-emotion detection and annotation framework,http://arxiv.org/abs/2411.06160,2024-11-09,seed
+2,28,2107.12135,29c8f6c27102e5426d5848aadb6dbe86d66ad1c8,Fine-Grained Emotion Prediction by Modeling Emotion Definitions,http://arxiv.org/abs/2107.12135,2021-07-26,seed
+3,0,2406.02642,d6e60335103dc5413578dc86d1cc967de6d403d8,E-ICL: Enhancing Fine-Grained Emotion Recognition through the Lens of Prototype Theory,http://arxiv.org/abs/2406.02642,2024-06-04,seed
+4,45,2412.07906,28f3a1a978c38962085b6dd29739cb673e6d480a,Rethinking Emotion Annotations in the Era of Large Language Models,http://arxiv.org/abs/2412.07906,2024-12-10,seed
+5,35,2108.07638,f92adf29e68ebf9c93eeb9634d0c0e90ee2074bd,A Weakly Supervised Dataset of Fine-Grained Emotions in Portuguese,http://arxiv.org/abs/2108.07638,2021-08-17,seed
+6,30,2012.13624,10aa35d8bfbf96aef893fe296a67722eb8f62fa2,Fine-grained Emotion and Intent Learning in Movie Dialogues,http://arxiv.org/abs/2012.13624,2020-12-25,seed
+7,31,2005.00547,4450493ecb806cb889b341ae8e430886f2549a61,GoEmotions: A Dataset of Fine-Grained Emotions,http://arxiv.org/abs/2005.00547,2020-05-01,seed
+8,100,2010.06301,e573b60b87b79c2702da32b2fcc697071b5b352a,Automating App Review Response Generation Based on Contextual Knowledge,http://arxiv.org/abs/2010.06301,2020-10-13,seed
+9,106,2312.01981,131d7991264f1cf8611cc89c7efa5e66cdf448bf,Unveiling Competition Dynamics in Mobile App Markets through User Reviews,http://arxiv.org/abs/2312.01981,2023-12-04,seed
+10,24,2403.15574,991aa00c31e785ab9b0b8850d81d9468380400db,SensoryT5: Infusing Sensorimotor Norms into T5 for Enhanced Fine-grained Emotion Classification,http://arxiv.org/abs/2403.15574,2024-03-22,seed
+11,5,2005.11882,1b4451592ac0aeda5276e45293e5fd21ff1484ef,"Sentiment Analysis: Detecting Valence, Emotions, and Other Affectual States from Text",http://arxiv.org/abs/2005.11882,,seed
+12,1,1703.02256,c2efc73479b0d25552d4eee72a7f4fda9f131398,On the Emotion of Users in App Reviews,http://arxiv.org/abs/1703.02256,2017-03-07,seed
+13,42,1501.03191,0c24c9daa4770ddd164fc62b9241c3188fd21207,Annotating Cognates and Etymological Origin in Turkic Languages,http://arxiv.org/abs/1501.03191,2012-05-01,seed
+14,7,2011.09040,5c2a2704b3f87e87507a3405a8fdc4d55ba57d07,"Your ""Labrador"" is My ""Dog"": Fine-Grained, or Not",http://arxiv.org/abs/2011.09040,2020-11-18,seed
+15,103,1702.03112,2026788eb605200818054d1c3c4b68db37817d18,A Study on the Vulnerabilities of Mobiles Apps associated with Software Modules,http://arxiv.org/abs/1702.03112,2017-02-10,seed
+16,65,1908.10816,f536d5e3fb8822bc5ffd0285dca27da7989cd92b,On building an automated responding system for app reviews: What are the characteristics of reviews and their responses?,http://arxiv.org/abs/1908.10816,2019-08-28,seed
+17,17,2106.09178,cbfa933fb1de2a87d1e4b6cfab4d953a46cf938f,The Fishnet Open Images Database: A Dataset for Fish Detection and Fine-Grained Categorization in Fisheries,http://arxiv.org/abs/2106.09178,2021-06-16,seed
+18,488,1309.2853,,General Purpose Textual Sentiment Analysis and Emotion Detection Tools,http://arxiv.org/abs/1309.2853,2013-09-11,seed
+19,92,2212.09289,cc4fcda9b7b31079ddb81ba59ca98108f6e66bf8,Mining user privacy concern topics from app reviews,http://arxiv.org/abs/2212.09289,2022-12-19,seed
+20,27,1904.07061,2599222a514e5962047b8f3b5e30fe4f82d2874f,"Sound, fine-grained traversal fusion for heterogeneous trees",http://arxiv.org/abs/1904.07061,2019-04-11,seed
+21,36,2501.05032,92e1cc36262be8e4c99cd41436311532728e81ad,Enhancing Human-Like Responses in Large Language Models,http://arxiv.org/abs/2501.05032,2025-01-09,seed
+22,9,2401.06855,028d75496e51943f52c7b2177344a3c089c18058,Fine-grained Hallucination Detection and Editing for Language Models,http://arxiv.org/abs/2401.06855,2024-01-12,seed
+23,102,2209.08055,003e973359598d7d04ac3693e673b059352bb563,A transformer‐based approach for improving app review response generation,http://arxiv.org/abs/2209.08055,2022-09-15,seed
+24,53,2306.13549,ebedc4d7a2356090904baba4104ef0832bc236df,A survey on multimodal large language models,http://arxiv.org/abs/2306.13549,2023-06-23,seed
+25,10,1807.00505,92cfee267b8c8f6018a98b480123f60174310627,Knowledge-Embedded Representation Learning for Fine-Grained Image Recognition,http://arxiv.org/abs/1807.00505,2018-07-01,seed
+26,82,2406.08451,c443fddfce5b587a11e8074f548633304b4cd9a5,GUIOdyssey: A Comprehensive Dataset for Cross-App GUI Navigation on Mobile Devices,http://arxiv.org/abs/2406.08451,2024-06-12,seed
+27,3,1907.06167,fc01959b365de833fad2230464274ce4a34c0288,FoodX-251: A Dataset for Fine-grained Food Classification,http://arxiv.org/abs/1907.06167,2019-07-14,seed
+28,37,2407.08029,0803ac7e525445c541bc0a14b77fc7cfe9cc700e,A Critical Review of Causal Reasoning Benchmarks for Large Language Models,http://arxiv.org/abs/2407.08029,2024-07-10,seed

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,71,2502.15816,0df8bf74ed241442fe39efc2bb8e4ec8d74116ad,GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices,http://arxiv.org/abs/2502.15816,2025-02-19,seed
+2,73,2505.03745,41038c42f7f01643bc4b5952b5347564e1957521,AccLLM: Accelerating Long-Context LLM Inference via Algorithm-Hardware Co-Design,http://arxiv.org/abs/2505.03745,2025-04-07,seed
+3,70,2408.00462,88ca3c288b057c8922a1eca02dfad545841ba6dc,Designing Efficient LLM Accelerators for Edge Devices,http://arxiv.org/abs/2408.00462,2024-08-01,seed
+4,173,2306.00978,db9507cdd3e2d7d9c90ed185bd831e55c62dcec9,AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration,http://arxiv.org/abs/2306.00978,2023-06-01,ref
+5,210,2110.09310,c67b1a62b868a758791c88d5465c7b6d53510fc3,Energon: Toward Efficient Acceleration of Transformers Using Dynamic Sparse Attention,http://arxiv.org/abs/2110.09310,2021-10-18,ref
+6,372,2405.17849,f03bd1b959216fa22b3f72ef7f245e57ea7e45d7,I-LLM: Efficient Integer-Only Inference for Fully-Quantized Low-Bit Large Language Models,http://arxiv.org/abs/2405.17849,2024-05-28,citer
+7,363,2404.14294,5be7e6b04c5a240cff340034aae2b57c677e211f,A Survey on Efficient Inference for Large Language Models,http://arxiv.org/abs/2404.14294,2024-04-22,citer
+8,218,,1107363fc2acf13f5bf5168af5f9042a07bd0a8e,Hardware-friendly compression and hardware acceleration for transformer: A survey,https://www.semanticscholar.org/paper/1107363fc2acf13f5bf5168af5f9042a07bd0a8e,,ref
+9,258,,ec93fc7ec82c65a7bf7213488327d391014539ed,An Empirical Analysis and Resource Footprint Study of Deploying Large Language Models on Edge Devices,https://www.semanticscholar.org/paper/ec93fc7ec82c65a7bf7213488327d391014539ed,2024-04-18,ref
+10,145,2209.10797,86891d00499eebe86d3f1e39143d412addf2652b,DFX: A Low-latency Multi-FPGA Appliance for Accelerating Transformer-based Text Generation,http://arxiv.org/abs/2209.10797,2022-08-21,ref
+11,60,2402.12065,f608011b0f50a14bb2949c186a7c632a099aa75b,WKVQuant: Quantizing Weight and Key/Value Cache for Large Language Models Gains More,http://arxiv.org/abs/2402.12065,2024-02-19,seed
+12,266,2306.07629,3b7ef6f9f27e33e6a4e3bfac90dcb01ab09718bc,SqueezeLLM: Dense-and-Sparse Quantization,http://arxiv.org/abs/2306.07629,2023-06-13,ref
+13,184,2004.02984,2573af4e13d9a5dddb257d22cd38a600528d9a8b,MobileBERT: a Compact Task-Agnostic BERT for Resource-Limited Devices,http://arxiv.org/abs/2004.02984,2020-04-06,ref
+14,150,2007.08563,7c6c31412c5dad22543bb71e31620e8868d644a3,FTRANS: energy-efficient acceleration of transformers using FPGA,http://arxiv.org/abs/2007.08563,2020-07-16,ref
+15,72,2205.15437,0a35ba54ed0998d7f4a56a12b1146cea1955b3d7,AMED: Automatic Mixed-Precision Quantization for Edge Devices,http://arxiv.org/abs/2205.15437,2022-05-30,seed
+16,83,2103.00194,08c977c75acdeb7509c6aed1d55cfcc0b29729a5,HIR: An MLIR-based Intermediate Representation for Hardware Accelerator Description,http://arxiv.org/abs/2103.00194,2021-02-27,seed
+17,362,2410.06270,a2781a5583ca624d569783850d035de8a58ecf13,MC-MoE: Mixture Compressor for Mixture-of-Experts LLMs Gains More,http://arxiv.org/abs/2410.06270,2024-10-08,citer
+18,443,2410.08666,4411966278b0ed2f50fce16f131d73cee067d74f,DeltaDQ: Ultra-High Delta Compression for Fine-Tuned LLMs via Group-wise Dropout and Separate Quantization,http://arxiv.org/abs/2410.08666,2024-10-11,citer
+19,149,2009.08605,b6451cfb71be72f8f9e0f5d2f529fea231adb382,Hardware Accelerator for Multi-Head Attention and Position-Wise Feed-Forward in the Transformer,http://arxiv.org/abs/2009.08605,2020-09-08,ref
+20,8,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+21,32,2412.12178,f384f1ff1c04004e4704bb6a519638fcd0134fed,Activation Sparsity Opportunities for Compressing General Large Language Models,http://arxiv.org/abs/2412.12178,2024-11-22,seed
+22,148,2104.06535,9f840be023309cc957dc741dce85dfc6b1a3b486,NPE: An FPGA-based Overlay Processor for Natural Language Processing,http://arxiv.org/abs/2104.06535,2021-02-17,ref
+23,117,2301.00774,909ad57ce8caa6b390a65ae09db352d27d8f3996,SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot,http://arxiv.org/abs/2301.00774,2023-01-02,ref
+24,276,2309.05516,633e3fe49fe9c314f7245f77401c2e4a95e925a9,Optimize Weight Rounding via Signed Gradient Descent for the Quantization of LLMs,http://arxiv.org/abs/2309.05516,2023-09-11,ref
+25,370,2409.11650,bdb5e0e26ecbfd5693191b9b94f4f759cce14e59,Art and Science of Quantizing Large-Scale Models: A Comprehensive Overview,http://arxiv.org/abs/2409.11650,2024-09-18,citer
+26,186,1710.01878,3b4d671a8c7018c0b42673ba581e5ff3ae762d6c,"To prune, or not to prune: exploring the efficacy of pruning for model compression",http://arxiv.org/abs/1710.01878,2017-10-05,ref
+27,263,1510.00149,642d0f49b7826adcf986616f4af77e736229990f,"Deep Compression: Compressing Deep Neural Network with Pruning, Trained Quantization and Huffman Coding",http://arxiv.org/abs/1510.00149,2015-10-01,ref
+28,217,2002.10941,d3c6c635b9cfd8890c7244d3db4be53d45944963,A^3: Accelerating Attention Mechanisms in Neural Networks with Approximation,http://arxiv.org/abs/2002.10941,2020-02-01,ref
+29,277,2308.06767,67ee27880d8c9b1c220792513e5d33b40434b07c,"A Survey on Deep Neural Network Pruning: Taxonomy, Comparison, Analysis, and Recommendations",http://arxiv.org/abs/2308.06767,2023-08-13,ref
+30,176,2206.01861,e03609f2587f690867e7ea0bedaf0db25282c548,ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers,http://arxiv.org/abs/2206.01861,2022-06-04,ref

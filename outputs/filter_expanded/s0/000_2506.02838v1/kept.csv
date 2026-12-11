@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,399,2312.11970,592ac35991e583fc37c26ee6659d2deb85142ad9,Large language models empowered agent-based modeling and simulation: a survey and perspectives,http://arxiv.org/abs/2312.11970,2023-12-19,citer
+2,58,2311.17252,722755c6470265d222d01ce19188b6c377c9ee4f,Analyzing the Impact of Tax Credits on Households in Simulated Economic Systems with Learning Agents,http://arxiv.org/abs/2311.17252,2023-11-28,seed
+3,35,1901.03951,d8904238fe49b34a35efada68866c130c7a38bbd,"Inequality, mobility and the financial accumulation process: a computational economic analysis",http://arxiv.org/abs/1901.03951,2019-01-11,seed
+4,3,2006.05048,874c927fbdf12437969b3808e5bb8f6a42c7dd07,Policy-focused Agent-based Modeling using RL Behavioral Models,http://arxiv.org/abs/2006.05048,2020-06-09,seed
+5,52,2408.12038,a88ed172797708e6e00cbe8b8cd4515f29729246,Empirical Equilibria in Agent-based Economic systems with Learning agents,http://arxiv.org/abs/2408.12038,2024-08-21,seed
+6,339,2103.16977,1f063f9e71fbc574e89e6ca214f56de4a8bc6917,Solving Heterogeneous General Equilibrium Economic Models with Deep Reinforcement Learning,http://arxiv.org/abs/2103.16977,2021-03-31,ref
+7,462,2404.17140,822f7a276a4ff7dae59b849f57b95d2603a40d99,Small Language Models Need Strong Verifiers to Self-Correct Reasoning,http://arxiv.org/abs/2404.17140,2024-04-26,citer
+8,215,2211.10435,6c1e1cc1e0e1f8fd026fe517607b2d4535565fa7,PAL: Program-aided Language Models,http://arxiv.org/abs/2211.10435,2022-11-18,ref
+9,2,2504.18693,789e80522bc3ddd935ad56410b9d827068ce84d7,Technical Challenges in Maintaining Tax Prep Software with Large Language Models,http://arxiv.org/abs/2504.18693,2025-04-25,seed
+10,464,2404.14395,93ca6a9e273ebd0b01ae85c3db2c37eede749dc0,PARAMANU-GANITA: Can Small Math Language Models Rival with Large Language Models on Mathematical Reasoning?,http://arxiv.org/abs/2404.14395,2024-04-22,citer
+11,446,2410.20749,af2938916b7491a10db8329371349fb047e35c96,Matryoshka Pilot: Learning to Drive Black-Box LLMs with LLMs,http://arxiv.org/abs/2410.20749,2024-10-28,citer
+12,56,1804.09284,eb8f4b889649098c2ecc998b6337aee004c4772a,Economic inequality and Islamic Charity: An exploratory agent-based modeling approach,http://arxiv.org/abs/1804.09284,2018-04-24,seed
+13,470,2402.11176,08436b3ddafd2edc798753ebc87f6ceffed6e8df,KnowTuning: Knowledge-aware Fine-tuning for Large Language Models,http://arxiv.org/abs/2402.11176,2024-02-17,citer
+14,338,2104.09368,100fc550aa5e3dc1c6d15f623a54c6f12b0fd4c1,Deep Reinforcement Learning in a Monetary Model,http://arxiv.org/abs/2104.09368,2021-04-19,ref
+15,91,2501.08573,74a28abf760f1a635a82a135b92eac3e46dd1a3a,"Effects of taxes, redistribution actions and fiscal evasion on wealth inequality: An agent-based model approach",http://arxiv.org/abs/2501.08573,2025-01-15,seed
+16,104,2402.11651,b156cdef9e685be5e8aa4a5ab45eb8a5b25ee167,Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents,http://arxiv.org/abs/2402.11651,2024-02-18,seed
+17,171,2309.01219,d00735241af700d21762d2f3ca00d920241a15a4,Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models,http://arxiv.org/abs/2309.01219,2023-09-03,ref
+18,183,2212.10560,e65b346d442e9962a4276dc1c1af2956d9d5f1eb,Self-Instruct: Aligning Language Models with Self-Generated Instructions,http://arxiv.org/abs/2212.10560,2022-12-20,ref
+19,487,2309.12284,77b1f1c6d1658d120456b9046667cf009ceb39ce,MetaMath: Bootstrap Your Own Mathematical Questions for Large Language Models,http://arxiv.org/abs/2309.12284,2023-09-21,citer
+20,9,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+21,461,2405.00402,5c118e57b5398224ca4401c902cda33da7d29ec3,Self-Refine Instruction-Tuning for Aligning Reasoning in Language Models,http://arxiv.org/abs/2405.00402,2024-05-01,citer
+22,108,2005.14165,90abbc2cf38462b954ae1b772fac9532e2ccd8b0,Language Models are Few-Shot Learners,http://arxiv.org/abs/2005.14165,2020-05-28,ref
+23,126,2306.05685,a0a79dad89857a96f8f71b14238e5237cbfc4787,Judging LLM-as-a-judge with MT-Bench and Chatbot Arena,http://arxiv.org/abs/2306.05685,2023-06-09,ref
+24,17,2007.04192,205ab015f533482439c4dc9b4f3ac31e7e5687d6,Agent-Based Modelling: An Overview with Application to Disease Dynamics,http://arxiv.org/abs/2007.04192,2020-07-08,seed
+25,220,2112.10752,f58acfeb022ba15282ec5fc047c98010311fa9da,High-Resolution Image Synthesis with Latent Diffusion Models,http://arxiv.org/abs/2112.10752,2021-12-20,ref
+26,447,2410.17635,3b7409ee9784ea43eceb944b2d678b77557fd8bc,Markov Chain of Thought for Efficient Mathematical Reasoning,http://arxiv.org/abs/2410.17635,2024-10-23,citer
+27,140,2009.01325,053b1d7b97eb2c91fc3921d589c160b0923c70b1,Learning to summarize from human feedback,http://arxiv.org/abs/2009.01325,2020-09-02,ref
+28,423,2405.07248,3a0cb7f987c3af8eb72c61a72ceeb15e9a28a1b9,Limited Ability of LLMs to Simulate Human Psychological Behaviours: a Psychometric Analysis,http://arxiv.org/abs/2405.07248,2024-05-12,citer
+29,209,2304.08485,a5036f31f0e629dc661f120b8c3b1f374d479ab8,Visual Instruction Tuning,http://arxiv.org/abs/2304.08485,2023-04-17,ref
+30,64,2010.14374,786baf6a015ed9570f3d65d2dced0d2a88c83c1c,"Explainable machine learning for public policy: Use cases, gaps, and research directions",http://arxiv.org/abs/2010.14374,2020-10-27,seed

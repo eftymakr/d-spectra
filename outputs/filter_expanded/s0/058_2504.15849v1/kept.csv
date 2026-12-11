@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,358,2408.07401,0d74faa798bce46a6970723c042bdd15d2273079,DataVisT5: A Pre-Trained Language Model for Jointly Understanding Text and Data Visualization,http://arxiv.org/abs/2408.07401,2024-08-14,citer
+2,46,2403.13369,9ed5214024a7dea44259de287ad0bde999abbf31,Clinical information extraction for Low-resource languages with Few-shot learning using Pre-trained language models and Prompting,http://arxiv.org/abs/2403.13369,2024-03-20,seed
+3,66,2411.03356,5bb1be4119bf6db7433d2419133fde28328879df,Enhancing Table Representations with LLM-powered Synthetic Data Generation,http://arxiv.org/abs/2411.03356,2024-11-04,seed
+4,99,2205.11916,e7ad08848d5d7c5c47673ffe0da06af443643bda,Large Language Models are Zero-Shot Reasoners,http://arxiv.org/abs/2205.11916,2022-05-24,ref
+5,177,2106.09685,a8ca46b171467ceb2d7652fbfb67fe701ad86092,LoRA: Low-Rank Adaptation of Large Language Models,http://arxiv.org/abs/2106.09685,2021-06-17,ref
+6,134,1508.00305,b41e95c8c97846d5ca4c11ef79d7814499cc9663,Compositional Semantic Parsing on Semi-Structured Tables,http://arxiv.org/abs/1508.00305,2015-08-03,ref
+7,187,2103.17154,72af9b2e03d3668e09edd0ec413b0b20cbce8f9c,Learning Spatio-Temporal Transformer for Visual Tracking,http://arxiv.org/abs/2103.17154,2021-03-31,ref
+8,83,2205.01329,eedccf429b0956689475f193962a59d0832256ca,Deformed relativistic Hartree-Bogoliubov theory in continuum with a point-coupling functional. II. Examples of odd Nd isotopes,http://arxiv.org/abs/2205.01329,2022-05-03,seed
+9,398,,037602b2b79103a93619e955ffb0b69e2091ec7d,IOP: An Idempotent-Like Optimization Method on the Pareto Front of Hypernetwork,https://www.semanticscholar.org/paper/037602b2b79103a93619e955ffb0b69e2091ec7d,2025-04-11,citer
+10,335,2410.12455,ad98f0ecfaf1bf5fe287589e395ff7b8d1897607,Loss Landscape Characterization of Neural Networks without Over-Parametrization,http://arxiv.org/abs/2410.12455,2024-10-16,citer
+11,346,2108.12992,a7a3333bae96ee67f46351c75aead9cd52d9b2b3,SHIFT15M: Fashion-specific dataset for set-to-set matching with several distribution shifts,http://arxiv.org/abs/2108.12992,2021-08-30,citer
+12,269,2405.05904,54972b2e4304d2164a61036ae947df2503c07009,Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?,http://arxiv.org/abs/2405.05904,2024-05-09,ref
+13,290,1803.09050,c5420ef59d7508d82e53671b0d623027eb58e6ed,Learning to Reweight Examples for Robust Deep Learning,http://arxiv.org/abs/1803.09050,2018-03-24,ref
+14,407,2504.05342,d730d86d77d352da6d7ef7f73b3882513bacbc0c,MASS: MoErging through Adaptive Subspace Selection,http://arxiv.org/abs/2504.05342,2025-04-06,citer
+15,215,2012.07421,40848b41ed8c9c255ecd8a920006877691b52d03,WILDS: A Benchmark of in-the-Wild Distribution Shifts,http://arxiv.org/abs/2012.07421,2020-12-14,ref
+16,189,1902.09630,889c81b4d7b7ed43a3f69f880ea60b0572e02e27,Generalized Intersection Over Union: A Metric and a Loss for Bounding Box Regression,http://arxiv.org/abs/1902.09630,2019-02-25,ref
+17,418,,ea82d4fc62867e8a075f12d6de8b5ed80a6408f1,Spiking Generative Models Based on Variational Autoencoder and Adversarial Training,https://www.semanticscholar.org/paper/ea82d4fc62867e8a075f12d6de8b5ed80a6408f1,2025-04-06,citer
+18,147,1807.04991,0ef664dc1c68891ca1be58e7ab84eeb6098e5812,Shrunk halo and quenched shell gap at N = 16 in 22C: Inversion of sd states and deformation effects,http://arxiv.org/abs/1807.04991,2018-07-13,ref
+19,77,2311.05565,90a1b548102b068ea315f1d3e33c2a63caf57758,High-Performance Transformers for Table Structure Recognition Need Early Convolutions,http://arxiv.org/abs/2311.05565,2023-11-09,seed
+20,58,2310.07826,5dca3eaa09734273c631fde9e3809043e2a15336,Antarlekhaka: A Comprehensive Tool for Multi-task Natural Language Annotation,http://arxiv.org/abs/2310.07826,2023-10-11,seed
+21,173,2207.08677,2c0dd871b67bad56b35e227286f755be6d7735a4,Label2Label: A Language Modeling Framework for Multi-Attribute Learning,http://arxiv.org/abs/2207.08677,2022-07-18,ref
+22,8,2310.01946,500190b83b19268a1874b6afdf63834b7734c919,CoralVOS: Dataset and Benchmark for Coral Video Segmentation,http://arxiv.org/abs/2310.01946,2023-10-03,seed
+23,337,2312.04762,7dbf1219a8eef4f88a70397eebf0f59216636c02,"The Graph Lottery Ticket Hypothesis: Finding Sparse, Informative Graph Structure",http://arxiv.org/abs/2312.04762,2023-12-08,citer
+24,258,2205.01068,13a0d8bb38f739990c8cd65a44061c6534f17221,OPT: Open Pre-trained Transformer Language Models,http://arxiv.org/abs/2205.01068,2022-05-02,ref
+25,311,2304.06976,9e501f9547656ce8fe94af17c7ecfe4b9035b082,Bitstream-Corrupted JPEG Images are Restorable: Two-stage Compensation and Alignment Framework for Image Restoration,http://arxiv.org/abs/2304.06976,2023-04-14,ref
+26,11,1906.11561,9bce1b7e6b73f4fce32380d7012cef0e30ec49d2,A New Benchmark Dataset for Texture Image Analysis and Surface Defect Detection,http://arxiv.org/abs/1906.11561,2019-06-27,seed
+27,270,1809.08887,8e773b1840b894603c06b677a0f15ebcf0f26378,Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task,http://arxiv.org/abs/1809.08887,2018-09-24,ref
+28,432,2504.01399,db41fabc1f4cc90826ecc1f6f603456b2d6f2de1,Leveraging Generalizability of Image-to-Image Translation for Enhanced Adversarial Defense,http://arxiv.org/abs/2504.01399,2025-04-02,citer
+29,203,1905.11481,3e9af4289e4bbd3fb912a68ac8430fd2d9a8ab4d,AI Feynman: A physics-inspired method for symbolic regression,http://arxiv.org/abs/1905.11481,2019-05-27,ref
+30,7,2408.09720,0729563fa314f0440ffd313420ab0d27b2a977ef,Pedestrian Attribute Recognition: A New Benchmark Dataset and A Large Language Model Augmented Framework,http://arxiv.org/abs/2408.09720,2024-08-19,seed

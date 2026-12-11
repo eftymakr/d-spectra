@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,132,2304.04171,d66fe1ade1f2548bdcebd58005cf5fe7153ad9ca,Learning to Tokenize for Generative Retrieval,http://arxiv.org/abs/2304.04171,2023-04-09,ref
+2,434,2412.18768,5f6d5b298fc277faf88dbdf31e81433c251ab5a6,On the Robustness of Generative Information Retrieval Models,http://arxiv.org/abs/2412.18768,2024-12-25,citer
+3,453,2306.12756,ed010c45eeee9cae53d2e42a5c957ec5f4613bed,On the Robustness of Generative Retrieval Models: An Out-of-Distribution Perspective,http://arxiv.org/abs/2306.12756,2023-06-22,citer
+4,115,2311.09134,8a2c9d1d1fa54d33a638743b6fcc3c4383fc4f43,Scalable and Effective Generative Information Retrieval,http://arxiv.org/abs/2311.09134,2023-11-15,ref
+5,360,,5beaeee1e27007bd12967480bb9c379cebd15e6e,Recent Advances in Generative Information Retrieval,https://www.semanticscholar.org/paper/5beaeee1e27007bd12967480bb9c379cebd15e6e,2023-11-26,ref
+6,359,2411.18814,d34df5d9d9e84c3525c0c4023289eb43bd49f13c,Unifying Generative and Dense Retrieval for Sequential Recommendation,http://arxiv.org/abs/2411.18814,2024-11-27,citer
+7,100,2202.06991,9d40837175577bb0009b138269b422f6d5820d00,Transformer Memory as a Differentiable Search Index,http://arxiv.org/abs/2202.06991,2022-02-14,ref
+8,329,2404.14851,4fdf88a4b0677360c333d122699547d8485090f4,From Matching to Generation: A Survey on Generative Information Retrieval,http://arxiv.org/abs/2404.14851,2024-04-23,ref
+9,107,2005.11401,659bf9ce7175e1ec266ff54359e2bd76e0b7ff31,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,http://arxiv.org/abs/2005.11401,2020-05-22,ref
+10,444,2406.08891,9f4c8aad37a70135752fbdda9a2cd9bb1477ba4d,Robust Information Retrieval,http://arxiv.org/abs/2406.08891,2024-06-13,citer
+11,445,,088a08bc972a2e61eb5281c1cecf8cd995727be4,Typos Correction Training against Misspellings from Text-to-Text Transformers,https://www.semanticscholar.org/paper/088a08bc972a2e61eb5281c1cecf8cd995727be4,2024-05-01,citer
+12,260,2408.02657,1446e8a4ae7f851772edef992c23eed9c4cbe8cd,Lumina-mGPT: Illuminate Flexible Photorealistic Text-to-Image Generation with Multimodal Generative Pretraining,http://arxiv.org/abs/2408.02657,2024-08-05,ref
+13,432,2503.11751,0c2ff3753bbfa6668975c09e2a34ace4ef3423ce,reWordBench: Benchmarking and Improving the Robustness of Reward Models with Transformed Inputs,http://arxiv.org/abs/2503.11751,2025-03-14,citer
+14,431,,dd5a34880d0686afbdacf638ea80e82284d4df2e,Two Heads Are Better Than One: Improving Search Effectiveness Through LLM-Generated Query Variants,https://www.semanticscholar.org/paper/dd5a34880d0686afbdacf638ea80e82284d4df2e,2025-03-24,citer
+15,344,2203.00201,4fc55e7428c579a6381c8f97e56e8b8ec986dc2b,RMBR: A Regularized Minimum Bayes Risk Reranking Framework for Machine Translation,http://arxiv.org/abs/2203.00201,2022-03-01,citer
+16,343,2210.07228,a67914630d9d9ddb964110665b890efea1a7399b,Language Model Decoding as Likelihood–Utility Alignment,http://arxiv.org/abs/2210.07228,2022-10-13,citer
+17,24,2408.05738,de793243121f987f506d30f35ab009314acaafaa,Language-Informed Beam Search Decoding for Multilingual Machine Translation,http://arxiv.org/abs/2408.05738,2024-08-11,seed
+18,6,2408.02152,15ac4551a6fc199e247c2ff6bd63ff2014c61f07,Generative Retrieval with Few-shot Indexing,http://arxiv.org/abs/2408.02152,2024-08-04,seed
+19,328,2409.18409,a0df462ee5d0973a33ba6259a172e0017ae87dd5,Generative Retrieval Meets Multi-Graded Relevance,http://arxiv.org/abs/2409.18409,2024-09-27,ref
+20,418,2501.11034,d42345a0831f59297a99596d09f03d2fa9d09363,Generative Retrieval for Book Search,http://arxiv.org/abs/2501.11034,2025-01-19,ref
+21,1,2504.05181,ea9f2b40e15cf26943e16dcc3982b6168a31ec0b,Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval,http://arxiv.org/abs/2504.05181,2025-04-07,seed
+22,99,2206.02743,e960e608c47c4e8906850888fee96b345fc936ba,A Neural Corpus Indexer for Document Retrieval,http://arxiv.org/abs/2206.02743,2022-06-06,ref
+23,374,2503.10677,8ae4581027c682b9ebad687c76e3a0559016c760,A Survey on Knowledge-Oriented Retrieval-Augmented Generation,http://arxiv.org/abs/2503.10677,2025-03-11,citer
+24,336,2502.03678,ce9280163da1b7a646b5b1ca9a2bca40c5b522d5,Reflection-Window Decoding: Text Generation with Selective Refinement,http://arxiv.org/abs/2502.03678,2025-02-05,citer
+25,331,2410.16823,7cde9e83e5a30e1460c76dc35627375f53dc4e1b,Bridging Search and Recommendation in Generative Retrieval: Does One Task Help the Other?,http://arxiv.org/abs/2410.16823,2024-10-08,citer
+26,94,2104.08663,807600ef43073cd9c59d4208ee710e90cf14efa8,BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models,http://arxiv.org/abs/2104.08663,2021-04-17,ref
+27,90,2204.10628,155d712236147d90516045a71b66d5d32c03846f,Autoregressive Search Engines: Generating Substrings as Document Identifiers,http://arxiv.org/abs/2204.10628,2022-04-22,ref
+28,330,2412.11919,7ab7da90c65996f4c100e944f15ad55161c13c1b,RetroLLM: Empowering Large Language Models to Retrieve Fine-grained Evidence within Generation,http://arxiv.org/abs/2412.11919,2024-12-16,citer
+29,120,2206.10128,23af448f60ddbad785402055e96366b65464fa8f,Bridging the Gap Between Indexing and Retrieval for Differentiable Search Index with Query Generation,http://arxiv.org/abs/2206.10128,2022-06-21,ref
+30,98,2308.14968,2da3db5656b0539ba05b0d04f030544d59f1a56a,Continual Learning for Generative Retrieval over Dynamic Corpora,http://arxiv.org/abs/2308.14968,2023-08-29,ref

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,143,,25454f456c514219c9d6eeb42200ebbf378db9ca,Norm Adjusted Proximity Graph for Fast Inner Product Retrieval,https://www.semanticscholar.org/paper/25454f456c514219c9d6eeb42200ebbf378db9ca,2021-08-14,ref
+2,21,1911.04654,d6be0882f9af03445a1c8e06e6495079f3869713,Norm-Explicit Quantization: Improving Vector Quantization for Maximum Inner Product Search,http://arxiv.org/abs/1911.04654,2019-11-12,seed
+3,16,2212.07551,88318911ecde8b25f5520903e5c076ea1f089d79,Faster Maximum Inner Product Search in High Dimensions,http://arxiv.org/abs/2212.07551,2022-12-14,seed
+4,109,1202.6101,dcd2755f4e7b5ed96571ec6a741b172a217cabe2,Maximum inner-product search using cone trees,http://arxiv.org/abs/1202.6101,2012-02-28,ref
+5,29,2503.06882,369dad02547e83be77c6a3f8f15311addba23bdc,Maximum Inner Product is Query-Scaled Nearest Neighbor,http://arxiv.org/abs/2503.06882,2025-02-01,seed
+6,356,,06694e08d53dd1dc89067c6964d2c496bbe0a088,Reconsidering Tree based Methods for k-Maximum Inner-Product Search: The LRUS-CoverTree,https://www.semanticscholar.org/paper/06694e08d53dd1dc89067c6964d2c496bbe0a088,2024-05-13,citer
+7,359,,d2e9ced89ab676fd6f66d5236d195fb7a2cbc9e1,Efficient Approximate Maximum Inner Product Search Over Sparse Vectors,https://www.semanticscholar.org/paper/d2e9ced89ab676fd6f66d5236d195fb7a2cbc9e1,2024-05-13,citer
+8,189,,4d0dce74babcf393b5a4cbcb11c89ccca6a3b92b,On Efficient Retrieval of Top Similarity Vectors,https://www.semanticscholar.org/paper/4d0dce74babcf393b5a4cbcb11c89ccca6a3b92b,2019-11-01,ref
+9,393,2007.01230,709f809a5b7c2cf1ba45c30d03f750f67f970a20,Climbing the WOL: Training for Cheaper Inference,http://arxiv.org/abs/2007.01230,2020-07-02,citer
+10,159,,d204d3848bb76ecca93a0674230303785b82c3b2,Simple Yet Efficient Algorithms for Maximum Inner Product Search via Extreme Order Statistics,https://www.semanticscholar.org/paper/d204d3848bb76ecca93a0674230303785b82c3b2,2021-08-14,ref
+11,441,1810.09104,6ba403fe95d8e77fe699eaaee92546d61fc5373f,Norm-Range Partition: A Univiseral Catalyst for LSH based Maximum Inner Product Search (MIPS),http://arxiv.org/abs/1810.09104,2018-10-22,citer
+12,309,,7485185261e4caff81038806833c46be7f6584a3,FARGO: Fast Maximum Inner Product Search via Global Multi-Probing,https://www.semanticscholar.org/paper/7485185261e4caff81038806833c46be7f6584a3,2023-01-01,ref
+13,9,1610.03317,965b0591e4f63ec9841b6e0a95303e8189e792e6,A Greedy Approach for Budgeted Maximum Inner Product Search,http://arxiv.org/abs/1610.03317,2016-10-11,seed
+14,438,1904.04045,c1d143d7a346336fb577128ccdd492fb11d054c1,Subsets and Supermajorities: Optimal Hashing-based Set Similarity Search,http://arxiv.org/abs/1904.04045,2019-04-08,citer
+15,19,2309.09013,f12fe64fe811b1ebd18a35cd6928568e9fb82cea,Bridging Dense and Sparse Maximum Inner Product Search,http://arxiv.org/abs/2309.09013,2023-09-16,seed
+16,371,,d82643561c76009b81fcba0c1acd58b95ad05d23,AdaLSH: Adaptive LSH for Solving c-Approximate Maximum Inner Product Search Problem,https://www.semanticscholar.org/paper/d82643561c76009b81fcba0c1acd58b95ad05d23,2021-01-01,ref
+17,13,1809.08782,5509749efa6164f9a35cfe0a344eff257cf1a520,Norm-Ranging LSH for Maximum Inner Product Search,http://arxiv.org/abs/1809.08782,2018-09-24,seed
+18,0,2012.11098,bd31ad9cef4c21746591cf9273398ac4862d0362,Sublinear Maximum Inner Product Search using Concomitants of Extreme Order Statistics,http://arxiv.org/abs/2012.11098,2020-12-21,seed
+19,216,1605.07427,c17b6f2d9614878e3f860c187f72a18ffb5aabb6,Hierarchical Memory Networks,http://arxiv.org/abs/1605.07427,2016-05-24,ref
+20,11,1507.05910,a390fccb835d3a4e0b05252e7ad706ba8f118685,Clustering is Efficient for Approximate Maximum Inner Product Search,http://arxiv.org/abs/1507.05910,2015-07-21,seed
+21,219,,386854741f828d30e25a5e01d75e3363d49cad1e,Indexable Probabilistic Matrix Factorization for Maximum Inner Product Search,https://www.semanticscholar.org/paper/386854741f828d30e25a5e01d75e3363d49cad1e,2016-02-12,ref
+22,26,1509.01469,e15fdad9f7d160e11e9a313bd80ebe99952eff08,Quantization based Fast Inner Product Search,http://arxiv.org/abs/1509.01469,2015-09-04,seed
+23,274,2201.09290,aa1d21b5d34b705ceeb5698d9a2ecfc802125e92,Reinforcement Routing on Proximity Graph for Efficient Recommendation,http://arxiv.org/abs/2201.09290,2022-01-23,ref
+24,440,1903.08690,6a2512ba1a0984b41b454a58709bed52f22a3d71,Efficient Inner Product Approximation in Hybrid Spaces,http://arxiv.org/abs/1903.08690,2019-03-20,ref
+25,455,1612.01657,9a87e0b54ceeeb27ece54796f15eb54e58077694,Binary Subspace Coding for Query-by-Image Video Retrieval,http://arxiv.org/abs/1612.01657,2016-12-06,citer
+26,4,2104.04406,19fe888e4a1f305875bb21d44816c8066de6ae02,ProMIPS: Efficient High-Dimensional c-Approximate Maximum Inner Product Search with a Lightweight Index,http://arxiv.org/abs/2104.04406,2021-04-01,seed
+27,123,,865488b467250ceb85bb59d35b8d4fb4f10ae421,Accurate and Fast Asymmetric Locality-Sensitive Hashing Scheme for Maximum Inner Product Search,https://www.semanticscholar.org/paper/865488b467250ceb85bb59d35b8d4fb4f10ae421,2018-07-19,ref
+28,372,,5d663964b26e63796b3fedf2dba2619fcab1cfda,Knowledge Distillation for High Dimensional Search Index,https://www.semanticscholar.org/paper/5d663964b26e63796b3fedf2dba2619fcab1cfda,,citer
+29,378,2312.16828,71cd082c407277d6888dcff86a7e70536d154d60,GUITAR: Gradient Pruning toward Fast Neural Ranking,http://arxiv.org/abs/2312.16828,2023-12-28,citer
+30,20,2402.13858,13b4aab5432b08a84f88bb038fa2518c189420f0,Diversity-Aware k-Maximum Inner Product Search Revisited,http://arxiv.org/abs/2402.13858,2024-02-21,seed

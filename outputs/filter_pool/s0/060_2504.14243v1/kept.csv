@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,1,1908.05164,c6263ecc77be18970c19162387a5a4dd38e334f3,Unconstrained Monotonic Neural Networks,http://arxiv.org/abs/1908.05164,2019-08-01,seed
+2,111,2112.07428,2eb715a97a91ec9c183bf0e94d98a796a55c3d25,Obtaining Calibrated Probabilities with Personalized Ranking Models,http://arxiv.org/abs/2112.07428,2021-12-09,seed
+3,53,2406.08010,9a6ffb488aa4795062b43b04b983a38b973ad915,A Self-boosted Framework for Calibrated Ranking,http://arxiv.org/abs/2406.08010,2024-06-12,seed
+4,117,1903.03238,bb1eda8def02ae0481bab46054b14e9e2b47d208,Ranked List Loss for Deep Metric Learning,http://arxiv.org/abs/1903.03238,2019-02-25,seed
+5,68,1710.08901,8495266999638581b94acaa1ed4aa61dbbaea95f,Calibration of Machine Learning Classifiers for Probability of Default Modelling,http://arxiv.org/abs/1710.08901,2017-10-24,seed
+6,7,2307.05639,dd51559bb17b29f5ddbe5a33947faad40daeb51b,Learning Active Subspaces and Discovering Important Features with Gaussian Radial Basis Functions Neural Networks,http://arxiv.org/abs/2307.05639,2023-07-11,seed
+7,78,2301.04378,e91560fb07f88c081b1deddc064d27b9389549dd,Loss-Controlling Calibration for Predictive Models,http://arxiv.org/abs/2301.04378,2023-01-11,seed
+8,33,2404.13990,9464522d8b22800d2a40466aa30d08ee378479f6,"QCore: Data-Efficient, On-Device Continual Calibration for Quantized Models - Extended Version",http://arxiv.org/abs/2404.13990,2024-04-22,seed
+9,121,2207.01242,e68eafcb2b41d1c448634ad876d442dafc16b888,Parametric and Multivariate Uncertainty Calibration for Regression and Object Detection,http://arxiv.org/abs/2207.01242,2022-07-04,seed
+10,116,1408.2764,26a7aa26974cbbd52f06cd7742d3e762efa7a9af,Convex Calibration Dimension for Multiclass Loss Matrices,http://arxiv.org/abs/1408.2764,2014-08-12,seed
+11,36,2303.10761,e57a70e85d50eac16afc6b659ce08f68e2e209f0,Calibration of Neural Networks,http://arxiv.org/abs/2303.10761,2023-03-19,seed
+12,13,2106.07998,e757488d2e8684e3da7b14fbb000b7e4a0bab001,Revisiting the Calibration of Modern Neural Networks,http://arxiv.org/abs/2106.07998,2021-06-15,seed
+13,73,2411.02988,800fec9ed99611285ceb2782348d1fbb7964f720,Confidence Calibration of Classifiers with Many Classes,http://arxiv.org/abs/2411.02988,2024-11-05,seed
+14,11,2212.06370,939023636bca2387cd000a7ea4c55e07d951711c,Dual Accuracy-Quality-Driven Neural Network for Prediction Interval Generation,http://arxiv.org/abs/2212.06370,2022-12-13,seed
+15,57,2402.07307,10e7a192a264282dd0da84e264458b3d1b6a9533,Self-Calibrating Conformal Prediction,http://arxiv.org/abs/2402.07307,2024-02-11,seed
+16,76,2203.09278,30b123fbae05d5f3fdea81b69178041d6b2aff49,Confidence Calibration for Intent Detection via Hyperspherical Space and Rebalanced Accuracy-Uncertainty Loss,http://arxiv.org/abs/2203.09278,2022-03-17,seed
+17,14,1901.06610,d51a9fc27f6836e551094c5c261eddd30f472691,Hierarchical Attentional Hybrid Neural Networks for Document Classification,http://arxiv.org/abs/1901.06610,2019-01-20,seed
+18,63,1303.3257,41d59532a52e9555a4ab375b81d55f5cf136b084,Ranking and combining multiple predictors without labeled data,http://arxiv.org/abs/1303.3257,2013-03-13,seed
+19,97,1906.11052,da738d11d35b122f7644d08fd21644ed05bb9950,Further Advantages of Data Augmentation on Convolutional Neural Networks,http://arxiv.org/abs/1906.11052,2018-10-04,seed
+20,105,2302.00232,77c9debde91689f4ddfd931cd03195207c34128f,SPIDE: A Purely Spike-based Method for Training Feedback Spiking Neural Networks,http://arxiv.org/abs/2302.00232,2023-01-01,seed
+21,66,2001.08941,f9af2d10e78dfe20f871ee81a6bec08ad323f93e,Symmetries and periodic orbits in simple hybrid Routhian systems,http://arxiv.org/abs/2001.08941,2020-01-24,seed
+22,64,2210.07774,aa11b040ce0b3f345c5a1a3d568b51b8f5c538b0,Learning To Rank Diversely At Airbnb,http://arxiv.org/abs/2210.07774,2022-09-19,seed
+23,79,2501.19047,424fec1ca847c35c7f42fb0447cac7913a20bd2c,Understanding Model Calibration - A gentle introduction and visual exploration of calibration and the expected calibration error (ECE),http://arxiv.org/abs/2501.19047,2025-01-31,seed
+24,55,2105.14716,fe6c27d80ccfc140f2be58d18e4c840970255e19,Improving the Accuracy and Efficiency of Online Calibration for Simulation-based Dynamic Traffic Assignment,http://arxiv.org/abs/2105.14716,2021-05-31,seed
+25,106,1902.04760,9b15a6f2434b9274cd1228eed4288b98cd316394,"Scaling Limits of Wide Neural Networks with Weight Sharing: Gaussian Process Behavior, Gradient Independence, and Neural Tangent Kernel Derivation",http://arxiv.org/abs/1902.04760,2019-02-13,seed
+26,41,1002.1164,d09a87ba0631315f801df1581b2f7edcb3639064,Existence and Global Logarithmic Stability of Impulsive Neural Networks with Time Delay,http://arxiv.org/abs/1002.1164,2010-02-05,seed
+27,119,2407.20713,55d85b9b173ad13bc2b2a56a5fc98a679f7753f5,Static and dynamic SABR stochastic volatility models: Calibration and option pricing using GPUs,http://arxiv.org/abs/2407.20713,2024-07-30,seed
+28,24,2310.02576,db8845282d9b8daf09be11f2414d81dc9bf66191,A Prototype-Based Neural Network for Image Anomaly Detection and Localization,http://arxiv.org/abs/2310.02576,2023-10-04,seed
+29,69,2201.09170,29ec5cd8635dd33916ab0e72dbe4871204ae2462,"Online Self-Calibration for Visual-Inertial Navigation Systems: Models, Analysis and Degeneracy",http://arxiv.org/abs/2201.09170,2022-01-23,seed
+30,108,2006.06494,1dc1b22a412cf83cbb3b97bbcb379248026a2311,Blissful Ignorance: Anti-Transfer Learning for Task Invariance,http://arxiv.org/abs/2006.06494,2020-06-11,seed

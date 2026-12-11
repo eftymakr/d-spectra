@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,9,2211.08110,ec68079f15b620a8a7ad19b3477f895e2ecf193d,HeatViT: Hardware-Efficient Adaptive Token Pruning for Vision Transformers,http://arxiv.org/abs/2211.08110,2022-11-15,seed
+2,387,,1ec9b653475287e95fdaef2f5247f82a8376c56c,EQ-ViT: Algorithm-Hardware Co-Design for End-to-End Acceleration of Real-Time Vision Transformer Inference on Versal ACAP Architecture,https://www.semanticscholar.org/paper/1ec9b653475287e95fdaef2f5247f82a8376c56c,2024-11-01,ref
+3,351,,c0fa88102012f0342e59e0e4953c5819131c1525,AdapTiV: Sign-Similarity Based Image-Adaptive Token Merging for Vision Transformer Acceleration,https://www.semanticscholar.org/paper/c0fa88102012f0342e59e0e4953c5819131c1525,2024-11-02,citer
+4,11,2206.10552,6be32b4321f95b79bb2e37feeab0c3c7f902195e,Vicinity Vision Transformer,http://arxiv.org/abs/2206.10552,2022-06-21,seed
+5,380,,4d430067d728647f041e6c13c0c9a2773a867ea7,AToM: Adaptive Token Merging for Efficient Acceleration of Vision Transformer,https://www.semanticscholar.org/paper/4d430067d728647f041e6c13c0c9a2773a867ea7,2025-05-01,citer
+6,333,,f47b726ad00e1a93adc5b3e266c71d75bb05e1ff,ReViT: Vision Transformer Accelerator With Reconfigurable Semantic-Aware Differential Attention,https://www.semanticscholar.org/paper/f47b726ad00e1a93adc5b3e266c71d75bb05e1ff,2025-03-01,citer
+7,24,2503.02891,03277a0133cdc7c1449980a8da40fab191796f88,Vision Transformers on the Edge: A Comprehensive Survey of Model Compression and Acceleration Strategies,http://arxiv.org/abs/2503.02891,2025-02-26,seed
+8,362,,81fc3f59794c9d1d33cb54635b9cccbedbd5ba0c,Improving Transformer Inference Through Optimized Nonlinear Operations With Quantization-Approximation-Based Strategy,https://www.semanticscholar.org/paper/81fc3f59794c9d1d33cb54635b9cccbedbd5ba0c,2025-04-01,citer
+9,65,2505.14201,59ac68c4ac411cfdc678f67074f23c9a2a6615fe,FLASH-D: FlashAttention with Hidden Softmax Division,http://arxiv.org/abs/2505.14201,2025-05-20,seed
+10,266,,5fd1b67482e4b9fe70b480c0fd0467900d6db436,PackQViT: Faster Sub-8-bit Vision Transformers via Full and Packed Quantization on the Mobile,https://www.semanticscholar.org/paper/5fd1b67482e4b9fe70b480c0fd0467900d6db436,,ref
+11,346,,d55605692e7919c0dcfe64a85de423b514ba9602,Zebra: Leveraging Diagonal Attention Pattern for Vision Transformer Accelerator,https://www.semanticscholar.org/paper/d55605692e7919c0dcfe64a85de423b514ba9602,2025-03-31,citer
+12,331,2302.14017,0a6906bd6f026d3da3031c641ed03081bd0b574e,Full Stack Optimization of Transformer Inference: a Survey,http://arxiv.org/abs/2302.14017,2023-02-27,ref
+13,37,2411.17847,2884ccb1da414651cb908959e5591cbb14e6bd08,SoftmAP: Software-Hardware Co-Design for Integer-Only Softmax on Associative Processors,http://arxiv.org/abs/2411.17847,2024-11-26,seed
+14,182,2510.17189,b1819c8b33385d8ad4a5a7341e9da7b84aec916f,SOLE: Hardware-Software Co-design of Softmax and LayerNorm for Efficient Transformer Inference,http://arxiv.org/abs/2510.17189,2023-10-28,ref
+15,446,,24a8b1a8edc2432af642887b6696636ecacf94ef,An Energy-Efficient Architecture of Approximate Softmax Functions for Transformer in Edge Computing,https://www.semanticscholar.org/paper/24a8b1a8edc2432af642887b6696636ecacf94ef,2023-12-01,citer
+16,107,2208.05163,f27c847e2909f30745f4a3528b574f5acfd76ea7,Auto-ViT-Acc: An FPGA-Aware Automatic Acceleration Framework for Vision Transformer with Mixed-Scheme Quantization,http://arxiv.org/abs/2208.05163,2022-08-01,ref
+17,445,2403.20230,d0bad52ef89befd2beef016484674bf968e7e576,An FPGA-Based Reconfigurable Accelerator for Convolution-Transformer Hybrid EfficientViT,http://arxiv.org/abs/2403.20230,2024-03-29,citer
+18,336,2405.19915,cc24f933b343b6a9701088cf6ae1dbf3299c0c9e,P2-ViT: Power-of-Two Post-Training Quantization and Acceleration for Fully Quantized Vision Transformer,http://arxiv.org/abs/2405.19915,2024-05-30,citer
+19,257,2207.01405,9fb327c55a30b9771a364f45f33f77778756a164,I-ViT: Integer-only Quantization for Efficient Vision Transformer Inference,http://arxiv.org/abs/2207.01405,2022-07-04,ref
+20,244,2105.15168,07e987364bf0be1949e379f976f8dea675977337,MSG-Transformer: Exchanging Local Spatial Information by Manipulating Messenger Tokens,http://arxiv.org/abs/2105.15168,2021-05-31,ref
+21,428,,a20f281399e4f11661b86546929cf1d6f47c8c4b,VisionAGILE: A Versatile Domain-Specific Accelerator for Computer Vision Tasks,https://www.semanticscholar.org/paper/a20f281399e4f11661b86546929cf1d6f47c8c4b,2024-12-01,citer
+22,222,,f5edad3a50ba8a6329d202f31677d988f1d0cf87,TransPIM: A Memory-based Acceleration via Software-Hardware Co-Design for Transformer,https://www.semanticscholar.org/paper/f5edad3a50ba8a6329d202f31677d988f1d0cf87,2022-04-01,ref
+23,357,2203.03821,ed00842931ebb0db2c634330a77c8dee6f77e547,CF-ViT: A General Coarse-to-Fine Method for Vision Transformer,http://arxiv.org/abs/2203.03821,2022-03-08,ref
+24,263,2004.09602,c9d3c181d999b0e11c6e4c51b3f9aefd01489e0f,Integer Quantization for Deep Learning Inference: Principles and Empirical Evaluation,http://arxiv.org/abs/2004.09602,2020-04-20,ref
+25,151,2211.10438,2c994fadbb84fb960d8306ee138dbeef41a5b323,SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models,http://arxiv.org/abs/2211.10438,2022-11-18,ref
+26,315,2102.04010,5e38dc1ccf33ac1df09b8eb6476f110cb3d1966f,Learning N: M Fine-grained Structured Sparse Neural Networks From Scratch,http://arxiv.org/abs/2102.04010,2021-02-08,ref
+27,183,2309.02031,dcb74fb63acd87d3db0a77de89720300fb28b50a,"A Survey on Efficient Vision Transformers: Algorithms, Techniques, and Performance Benchmarking",http://arxiv.org/abs/2309.02031,2023-09-05,ref
+28,194,2111.11418,57150ca7d793d6f784cf82da1c349edf7beb6bc2,MetaFormer is Actually What You Need for Vision,http://arxiv.org/abs/2111.11418,2021-11-22,ref
+29,255,2212.08254,529ddd65f6c252aaea91d6a8e5b55b7bc3951841,RepQ-ViT: Scale Reparameterization for Post-Training Quantization of Vision Transformers,http://arxiv.org/abs/2212.08254,2022-12-16,ref
+30,370,2405.09789,0888a04419210dfce13fe40db1728ee5e2c5387a,LeMeViT: Efficient Vision Transformer with Learnable Meta Tokens for Remote Sensing Image Interpretation,http://arxiv.org/abs/2405.09789,2024-05-16,citer

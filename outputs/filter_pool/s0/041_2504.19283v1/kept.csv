@@ -1,0 +1,21 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,12,2207.08175,e51a70eb7424aa9720742d987aed7d6713580033,FaaSLight: General Application-level Cold-start Latency Optimization for Function-as-a-Service in Serverless Computing,http://arxiv.org/abs/2207.08175,2022-07-17,seed
+2,33,2308.07541,b4312d40a1a8467ff6fd8739635a7349b0244a3d,On-demand Cold Start Frequency Reduction with Off-Policy Reinforcement Learning in Serverless Computing,http://arxiv.org/abs/2308.07541,2023-08-15,seed
+3,15,1903.12221,3495b1549c0fc0ead5922e82dd851db9b78d51ff,Mitigating Cold Starts in Serverless Platforms: A Pool-Based Approach,http://arxiv.org/abs/1903.12221,2019-03-28,seed
+4,4,2105.13894,24b12c02cf6016274f82aabfe540e7e24c2e9a07,Performance Evaluation of Snapshot Methods to Warm the Serverless Cold Start,http://arxiv.org/abs/2105.13894,2021-05-28,seed
+5,6,2502.15524,96c895a6bccaa6179fb0cd48fa500c1f00575f67,HydraServe: Minimizing Cold Start Latency for Serverless LLM Serving in Public Clouds,http://arxiv.org/abs/2502.15524,2025-02-21,seed
+6,1,2310.08437,8049a85cb3db9a091c730798f454a0ccea55b752,"Cold Start Latency in Serverless Computing: A Systematic Review, Taxonomy, and Future Directions",http://arxiv.org/abs/2310.08437,2023-10-12,seed
+7,71,2108.11240,ef5a2aef6784fa119fe5b9bc28d51dd7d52b1b31,Pagurus: Eliminating Cold Startup in Serverless Computing with Inter-Action Container Sharing,http://arxiv.org/abs/2108.11240,2021-08-25,seed
+8,38,2403.17574,2a85f343b47f3a54580d9845cc036703bccba67f,SPES: Towards Optimizing Performance-Resource Trade-Off for Serverless Functions,http://arxiv.org/abs/2403.17574,2024-03-26,seed
+9,9,2010.04312,750b50301aa9266480c957814a424317599a38ff,Proactive Serverless Function Resource Management,http://arxiv.org/abs/2010.04312,2020-10-09,seed
+10,29,2211.08056,57111110ffc5ee64f6cfbb86b2328f6660b77942,MeSHwA: The case for a Memory-Safe Software and Hardware Architecture for Serverless Computing,http://arxiv.org/abs/2211.08056,2022-11-15,seed
+11,13,2309.15471,2cf2954ff6daf1c95cbf05d333cda019aa1b1a81,ProFaaStinate: Delaying Serverless Function Calls to Optimize Platform Performance,http://arxiv.org/abs/2309.15471,2023-09-27,seed
+12,2,2204.12651,c6ae71173699f3151650a40f208ca50d09c639f6,Generating Self-Serendipity Preference in Recommender Systems for Addressing Cold Start Problems,http://arxiv.org/abs/2204.12651,2022-04-27,seed
+13,25,1911.07449,bf924614988b0c8843164689c57e6845467083c5,Understanding Open Source Serverless Platforms: Design Considerations and Performance,http://arxiv.org/abs/1911.07449,2019-11-18,seed
+14,19,2206.15176,c02aa7aa50ed664b7b1bbc3591f8ae5f2dacfae4,A Time Series Forecasting Approach to Minimize Cold Start Time in Cloud-Serverless Platform,http://arxiv.org/abs/2206.15176,2022-06-06,seed
+15,46,2103.06460,fa3bc410e0dd057642ecc484645acdbacfbe7d2e,Recent Advances on Neural Network Pruning at Initialization,http://arxiv.org/abs/2103.06460,2021-03-11,seed
+16,20,2304.00396,b6ceabc75a2afd39ddaf9ae067af2f19b71c5994,Managing Cold-start in The Serverless Cloud with Temporal Convolutional Networks,http://arxiv.org/abs/2304.00396,2023-04-01,seed
+17,54,1506.07933,0a610d0904095199454b736b1f6dade31c8762bc,AccFFT: A library for distributed-memory FFT on CPU and GPU architectures,http://arxiv.org/abs/1506.07933,2015-06-26,seed
+18,48,2101.06608,8b5097dab4a6a3c3b67a80fe3601496f72f714d4,Network Automatic Pruning: Start NAP and Take a Nap,http://arxiv.org/abs/2101.06608,2021-01-17,seed
+19,49,2406.12315,76e715216b526b3af514190ba3ea90a88ba5cc6e,A Comprehensive Study of Structural Pruning for Vision Models,http://arxiv.org/abs/2406.12315,2024-06-18,seed
+20,68,2402.07064,fb91b2a0bb00e2e47e2debae0004460ef4987061,Piecewise SOS-convex moment optimization and applications via exact semi-definite programs,http://arxiv.org/abs/2402.07064,2024-02-10,seed

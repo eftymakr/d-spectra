@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,60,2405.13058,e68a15b356c3ae91607cfa417f0c5be85716b918,The AI community building the future? A quantitative analysis of development activity on Hugging Face Hub,http://arxiv.org/abs/2405.13058,2024-05-20,seed
+2,11,2011.01103,e89b870f2ac6a8807bb9ec98901f195983ff459f,Generating Knowledge Graphs by Employing Natural Language Processing and Machine Learning Techniques within the Scholarly Domain,http://arxiv.org/abs/2011.01103,2020-10-28,seed
+3,38,2204.12833,01dc7802385f5a3326b247651d5421dcb5f895c0,Transfer learning with pre-trained conditional generative models,http://arxiv.org/abs/2204.12833,2022-04-27,seed
+4,101,2301.01737,b1bd6e69a7d0d31f5c7a95f70b9c44c98ae992f4,Episodes Discovery Recommendation with Multi-Source Augmentations,http://arxiv.org/abs/2301.01737,2023-01-04,seed
+5,89,2409.16674,52a9002cb9d5e342d10326ed7b638dfe7ec118a3,A Prompting-Based Representation Learning Method for Recommendation with Large Language Models,http://arxiv.org/abs/2409.16674,2024-09-25,seed
+6,91,1707.09258,0d343c21053eea4309be19275fd9ce3d36b7643d,Patterns of Multistakeholder Recommendation,http://arxiv.org/abs/1707.09258,2017-07-28,seed
+7,41,2107.02363,3c923af1aec44e70fd220afa309be71c54941a8f,Asymptotics of Network Embeddings Learned via Subsampling,http://arxiv.org/abs/2107.02363,2021-07-06,seed
+8,27,2207.10896,af10e2205b6162ac4b76e01ba140056c9a43a32b,Privacy and transparency in graph machine learning: A unified perspective,http://arxiv.org/abs/2207.10896,2022-07-22,seed
+9,95,2206.07351,02c7fe8bbae8257305089f6ca9c7ca40bf454f20,RecBole 2.0: Towards a More Up-to-Date Recommendation Library,http://arxiv.org/abs/2206.07351,2022-06-15,seed
+10,1,2006.16189,231bd4a1ebd3f10ae0cb4c7612bc2ee39536be5e,Recommendations for machine learning validation in biology,http://arxiv.org/abs/2006.16189,2020-06-25,seed
+11,2,2201.12150,457272913419674331b5e3aab54d44942a3f6224,Learning curves for decision making in supervised machine learning: a survey,http://arxiv.org/abs/2201.12150,2022-01-28,seed
+12,72,2504.07198,996dfdba73e471b0dc62fcee6ea49bbf8c913be5,Face-LLaVA: Facial Expression and Attribute Understanding through Instruction Tuning,http://arxiv.org/abs/2504.07198,2025-04-09,seed
+13,56,2303.17580,d1120d67b700e4dfe8b39eb1e48fbdea4e1a0c43,HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face,http://arxiv.org/abs/2303.17580,,seed
+14,13,1906.01101,068188c6294d89766f985d393d228dd847968274,MEMe: An Accurate Maximum Entropy Method for Efficient Approximations in Large-Scale Machine Learning,http://arxiv.org/abs/1906.01101,2019-05-31,seed
+15,16,2007.08216,f4ebf12325c7a62f8dc3078f079011968731cc22,Graph Topology Inference Benchmarks for Machine Learning,http://arxiv.org/abs/2007.08216,2020-07-16,seed
+16,54,2410.04490,9c6e3dd66160be152553f9c5d6e76e20aeff6d3a,A Large-Scale Exploit Instrumentation Study of AI/ML Supply Chain Attacks in Hugging Face Models,http://arxiv.org/abs/2410.04490,2024-10-06,seed
+17,66,2310.17644,091554b6e63b4b50e6546debee9232bb7d9eac98,"torchdistill Meets Hugging Face Libraries for Reproducible, Coding-Free Deep Learning Studies: A Case Study on NLP",http://arxiv.org/abs/2310.17644,2023-10-26,seed
+18,17,2402.01393,a4acb31dd03eb904ce646db5fa1646eeaa482318,ALERT-Transformer: Bridging Asynchronous and Synchronous Machine Learning for Real-Time Event-based Spatio-Temporal Data,http://arxiv.org/abs/2402.01393,2024-02-02,seed
+19,118,1908.00831,e1aa0675431d9e2191c5dc207197bfb313f09631,Bias Disparity in Collaborative Recommendation: Algorithmic Evaluation and Comparison,http://arxiv.org/abs/1908.00831,2019-08-02,seed
+20,51,2104.11502,ca352afda791ed1a237ff9caa23911dfc021a867,Learning to Cluster Faces via Transformer,http://arxiv.org/abs/2104.11502,2021-04-23,seed
+21,40,1901.09697,ba0574f53721f5a10b45fba365d3e5d645b45433,Improved Accounting for Differentially Private Learning,http://arxiv.org/abs/1901.09697,2019-01-28,seed
+22,6,2303.15563,d218b1009dc8fc810f8bcbc04f704cbcd2aa9ebb,Privacy-preserving machine learning for healthcare: open challenges and future perspectives,http://arxiv.org/abs/2303.15563,2023-03-27,seed
+23,84,2412.17541,b29a5eee6f87e7486d6f17c384a5a05cc6b6afc3,Spoof Trace Discovery for Deep Learning Based Explainable Face Anti-Spoofing,http://arxiv.org/abs/2412.17541,2024-12-23,seed
+24,28,2201.01769,5a14af1a3180eea851a845855729d09ca08aba3e,Knowledge Informed Machine Learning using a Weibull-based Loss Function,http://arxiv.org/abs/2201.01769,2022-01-04,seed
+25,116,2410.23180,288ba03fd161df4d6d1aab03638e2b175890e083,ReasoningRec: Bridging Personalized Recommendations and Human-Interpretable Explanations through LLM Reasoning,http://arxiv.org/abs/2410.23180,2024-10-30,seed
+26,77,2211.07371,1d6d1e9d12963f17b57f8e839b647cf082e6a2d7,Unsupervised Face Recognition using Unlabeled Synthetic Data,http://arxiv.org/abs/2211.07371,2022-11-14,seed
+27,112,1809.03040,8621cfd9f7987a3274932ba95576447fc881e382,Fairness-Aware Recommendation of Information Curators,http://arxiv.org/abs/1809.03040,2018-09-09,seed
+28,48,1005.0140,df631308489477f5c6e2c6a016dc85d22f38f935,Representations of Hom-Lie Algebras,http://arxiv.org/abs/1005.0140,2010-05-02,seed
+29,108,1608.03350,f0be28626ca503f9384d29dc34df871b673ac3cc,Close Encounters of the Higher Kind Emulating Constructor Classes in Standard ML,http://arxiv.org/abs/1608.03350,2016-08-11,seed
+30,12,2110.08265,24de93faaf0b7c0bc2563d53bbfe026015429a55,Knowledge-driven Active Learning,http://arxiv.org/abs/2110.08265,2021-10-15,seed

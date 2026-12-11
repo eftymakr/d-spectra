@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,480,,61c15a1723d210ac75824bf185b547cee37c70af,OutfitGAN: Learning Compatible Items for Generative Fashion Outfits,https://www.semanticscholar.org/paper/61c15a1723d210ac75824bf185b547cee37c70af,2022-06-01,citer
+2,36,2005.12566,6089f063ebd5995c69a92b66f15779563a622809,Hierarchical Fashion Graph Network for Personalized Outfit Recommendation,http://arxiv.org/abs/2005.12566,2020-05-26,seed
+3,305,2402.13228,07038b2d2da9f1785a1e8e260a75c8215bd36ac7,Smaug: Fixing Failure Modes of Preference Optimisation with DPO-Positive,http://arxiv.org/abs/2402.13228,2024-02-20,ref
+4,442,,24132a12bb86258b702f44d5543eef758edeebc6,Personalized Fashion Compatibility Modeling via Metapath-guided Heterogeneous Graph Learning,https://www.semanticscholar.org/paper/24132a12bb86258b702f44d5543eef758edeebc6,2022-07-06,citer
+5,130,2305.18290,0d1c76d45afa012ded7ab741194baf142117c495,Direct Preference Optimization: Your Language Model is Secretly a Reward Model,http://arxiv.org/abs/2305.18290,2023-05-29,ref
+6,432,,db239b2a46a4265fc9b360d0273b45edb41cbab5,Outfit Compatibility Model with Multi-Modal Semantic Interaction Learning,https://www.semanticscholar.org/paper/db239b2a46a4265fc9b360d0273b45edb41cbab5,2023-10-22,citer
+7,147,2310.12036,f3460dc3ae5cfd41099d576a3bb77411e1fc2e3f,A General Theoretical Paradigm to Understand Learning from Human Preferences,http://arxiv.org/abs/2310.12036,2023-10-18,ref
+8,444,,9d1509a4af8fb65a92f479b2c35eeae316f2775b,DMAP: Decoupling-Driven Multi-Level Attribute Parsing for Interpretable Outfit Collocation,https://www.semanticscholar.org/paper/9d1509a4af8fb65a92f479b2c35eeae316f2775b,,citer
+9,333,2309.06657,22ab4219371366a4e890382bc0ca606130840ca7,Statistical Rejection Sampling Improves Preference Optimization,http://arxiv.org/abs/2309.06657,2023-09-13,ref
+10,306,2402.10571,ed81c644692ec88f59e287366c8cba619948295a,Direct Preference Optimization with an Offset,http://arxiv.org/abs/2402.10571,2024-02-16,ref
+11,0,2407.14477,9875390100a25da7855e9c7cb25fcd9a6c35e9e0,Data-Centric Human Preference with Rationales for Direct Preference Alignment,http://arxiv.org/abs/2407.14477,2024-07-19,seed
+12,240,2304.06767,3ab661db57d924f4ff1706e05ac807873ca00e0a,RAFT: Reward rAnked FineTuning for Generative Foundation Model Alignment,http://arxiv.org/abs/2304.06767,2023-04-13,ref
+13,383,2101.08301,058aa2c1ab961002f8b02a02021c726821afe51a,"Exploring AI in fashion: a review of aesthetics, personalization, virtual try-on, and forecasting",http://arxiv.org/abs/2101.08301,2021-01-20,citer
+14,57,2502.00992,b47d4209193a16cd29a0aa6ace5b694914e97be0,FCBoost-Net: A Generative Network for Synthesizing Multiple Collocated Outfits via Fashion Compatibility Boosting,http://arxiv.org/abs/2502.00992,2023-10-26,seed
+15,83,2203.16161,ccfd31923594df432138fb5d478ce0fbf5fc8a88,Recommendation of Compatible Outfits Conditioned on Style,http://arxiv.org/abs/2203.16161,2022-03-30,seed
+16,48,1902.01096,890520ca24c3bb91c817deec386c3bee6bf506f8,FiNet: Compatible and Diverse Fashion Image Inpainting,http://arxiv.org/abs/1902.01096,2019-02-04,seed
+17,443,,23956aa609b358c41cf54149f9eb1b9831fcdc69,TryonCM2: Try-on-Enhanced Fashion Compatibility Modeling Framework,https://www.semanticscholar.org/paper/23956aa609b358c41cf54149f9eb1b9831fcdc69,2022-05-16,citer
+18,416,,c16dbfb1303c5dce657e29a84a12ee8a43caedcd,Personalized Outfit Compatibility Prediction Using Outfit Graph Network,https://www.semanticscholar.org/paper/c16dbfb1303c5dce657e29a84a12ee8a43caedcd,2023-06-18,citer
+19,428,,e1007f837a6173fc57825c7a6f464ae67ae9848b,Prototype-guided Attribute-wise Interpretable Scheme for Clothing Matching,https://www.semanticscholar.org/paper/e1007f837a6173fc57825c7a6f464ae67ae9848b,2019-07-18,ref
+20,468,,d03638e90846c1780428e332f538c5ab5598f47f,Neural Compatibility Modeling With Probabilistic Knowledge Distillation,https://www.semanticscholar.org/paper/d03638e90846c1780428e332f538c5ab5598f47f,,ref
+21,466,,54190c6f965b31aa800c71241605726541ec0ffa,MGCM: Multi-modal generative compatibility modeling for clothing matching,https://www.semanticscholar.org/paper/54190c6f965b31aa800c71241605726541ec0ffa,2020-11-01,citer
+22,421,,35ac7665d2672219d9fd556afad7fe5032436075,CI-OCM: Counterfactural Inference towards Unbiased Outfit Compatibility Modeling,https://www.semanticscholar.org/paper/35ac7665d2672219d9fd556afad7fe5032436075,2022-10-10,citer
+23,61,2502.06827,69139c7fc6f55b7b14efcf233d8fbcbbb9701427,Learning to Synthesize Compatible Fashion Items Using Semantic Alignment and Collocation Classification: An Outfit Generation Framework,http://arxiv.org/abs/2502.06827,2022-09-15,seed
+24,40,2404.13846,315a5cb5dbbbe2be8468b2bb7c62ea72af8930da,Filtered Direct Preference Optimization,http://arxiv.org/abs/2404.13846,2024-04-22,seed
+25,467,,c7675f1bc34030d2cfe9b55d460e096a7b64fc19,Neural fashion experts: I know how to make the complementary clothing matching,https://www.semanticscholar.org/paper/c7675f1bc34030d2cfe9b55d460e096a7b64fc19,2019-09-01,citer
+26,393,,6808ff459e79915a6c7322f38d9c1a0c11dc72da,Collocation and Try-on Network: Whether an Outfit is Compatible,https://www.semanticscholar.org/paper/6808ff459e79915a6c7322f38d9c1a0c11dc72da,2021-10-17,ref
+27,80,2211.16353,1ded5f8601f1c0dc2f644cb707390a7dbe92cfac,Outfit Generation and Recommendation - An Experimental Study,http://arxiv.org/abs/2211.16353,2022-11-29,seed
+28,412,2502.01080,9005b58ea8c3f577814cb8b9b7857a0e128cee05,BC-GAN: A Generative Adversarial Network for Synthesizing a Batch of Collocated Clothing,http://arxiv.org/abs/2502.01080,2024-05-01,citer
+29,218,,ca064483ce24c92b738a16a33d4eeb4541bdd9f6,Interpretable Fashion Matching with Rich Attributes,https://www.semanticscholar.org/paper/ca064483ce24c92b738a16a33d4eeb4541bdd9f6,2019-07-18,ref
+30,37,2502.04370,f6ceaa899b85a978020f534c587adabaf9a694d1,DreamDPO: Aligning Text-to-3D Generation with Human Preferences via Direct Preference Optimization,http://arxiv.org/abs/2502.04370,2025-02-05,seed

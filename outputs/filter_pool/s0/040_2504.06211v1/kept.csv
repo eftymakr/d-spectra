@@ -1,0 +1,16 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,2,2408.05890,098e5f393f898b2822a14d38940f6b3c24fe5595,SZKP: A Scalable Accelerator Architecture for Zero-Knowledge Proofs,http://arxiv.org/abs/2408.05890,2024-08-12,seed
+2,4,2412.12481,0a2ea52b2509b0d7cabef69195fe3d3045364e89,if-ZKP: Intel FPGA-Based Acceleration of Zero Knowledge Proofs,http://arxiv.org/abs/2412.12481,2024-05-05,seed
+3,56,1305.5359,76ea81e664c08ea26f7075377ab9e19ba772b665,A coercion-resistant protocol for conducting elections by telephone,http://arxiv.org/abs/1305.5359,2013-05-23,seed
+4,31,1912.00446,b3a86c4fbe814f6d0b98d5746e3b093e3e7a4b22,Zero knowledge Proofs for Cloud Storage Integrity Checking,http://arxiv.org/abs/1912.00446,2019-12-01,seed
+5,28,2012.10452,295e24903df1e2c8fc8311f337c6e5bada23cc66,Experimental relativistic zero-knowledge proofs,http://arxiv.org/abs/2012.10452,2020-12-18,seed
+6,18,1906.08819,9adeed8efeaea9b5a8acac5aaf0bb5bf3a41627c,Performance Comparison Between OpenCV Built in CPU and GPU Functions on Image Processing Operations,http://arxiv.org/abs/1906.08819,2017-06-30,seed
+7,29,2206.13350,7f52c84481d41a754ad16c4f4c5b71028ef95b05,Intractable Group-theoretic Problems Around Zero-knowledge Proofs,http://arxiv.org/abs/2206.13350,2022-06-08,seed
+8,49,2309.07555,590a2c42019da2b27acffa8a28f30ad5ebe12697,Implementation of coherent one way protocol for quantum key distribution up to an effective distance of 145 km,http://arxiv.org/abs/2309.07555,2023-09-14,seed
+9,10,2207.12116,ecada436b177dcf54aaada58372286921dd6d25d,A Variant of Concurrent Constraint Programming on GPU,http://arxiv.org/abs/2207.12116,2022-06-28,seed
+10,71,2411.06350,42514051b5a20089819584eb434b1fd8e17deffb,AMAZE: Accelerated MiMC Hardware Architecture for Zero-Knowledge Applications on the Edge,http://arxiv.org/abs/2411.06350,2024-10-27,seed
+11,466,,,A Fundamental Scale for Acceleration from the Holographic Principle,,2005-05-25,seed
+12,65,2501.11807,d33f3c6890a06c2fe84d4ab22b63227bc2f002b2,Accelerating charged and rotating black holes in scalar multipolar universes,http://arxiv.org/abs/2501.11807,2025-01-21,seed
+13,77,2401.16448,9b48919e9046c3533b0daee6c802f1c6f90fbf89,LLM4SecHW: Leveraging Domain-Specific Large Language Model for Hardware Debugging,http://arxiv.org/abs/2401.16448,2023-12-13,seed
+14,36,1610.09628,378a45406d9418e4b418dc574a02fe1f2d80f475,Cosmic ray acceleration via magnetic reconnection of magnetic islands/flux-ropes,http://arxiv.org/abs/1610.09628,2016-10-30,seed
+15,78,1709.02538,1db3d317c45f5b3ad4a83fb64cd97e26f6057591,CuRTAIL: ChaRacterizing and Thwarting AdversarIal Deep Learning,http://arxiv.org/abs/1709.02538,2017-09-08,seed

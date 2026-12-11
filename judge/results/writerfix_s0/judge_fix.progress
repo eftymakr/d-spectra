@@ -1,0 +1,20 @@
+writer stopped: 12 MiB 11-26_02:57
+judge up 11-26_02:59
+oracle judged exit 0 (0 failed OpenAlex lookups) 11-26_05:18
+dsbase_rerun judged exit 0 (335 failed OpenAlex lookups) 11-26_14:39
+dspectra judged exit 0 (471 failed OpenAlex lookups) 11-26_19:01
+chain2 started (first chain hung in wait since 11-26_19:01) 11-27_17:51
+qlink_rel judged exit 0 (no document importance) 11-27_20:33
+usvt_cocite_rel judged exit 0 (no document importance) 11-27_22:19
+cocite_rel judged exit 0 (no document importance) 11-27_22:20
+relevance_only judged exit 1 (no document importance) 11-27_23:25
+fixed_k judged exit 1 (no document importance) 11-27_23:25
+JUDGEFIX DONE 11-27_23:25
+chain3: judge up 11-28_14:22
+relevance_only claim coverage + coverage relevance exit 1 11-28_15:01
+fixed_k claim coverage + coverage relevance exit 1 11-28_15:03
+JUDGEFIX2 DONE 11-28_15:03
+chain3 (rerun 11-29, max-seq-len-to-capture 12288): judge up 11-29_16:32
+relevance_only claim coverage + coverage relevance exit 0 11-29_17:42
+fixed_k claim coverage + coverage relevance exit 0 11-29_19:04
+JUDGEFIX2 DONE 11-29_19:04

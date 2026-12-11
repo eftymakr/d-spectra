@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,37,2211.11309,1dc1ec86dedd525ab4c47a645bc9ecc350ea1369,H-VFI: Hierarchical Frame Interpolation for Videos with Large Motions,http://arxiv.org/abs/2211.11309,2022-11-21,seed
+2,21,2112.01161,7efae948a33d93eb293a2f38ef1bf542a4e29fd9,Video Frame Interpolation without Temporal Priors,http://arxiv.org/abs/2112.01161,2021-12-02,seed
+3,32,1904.00830,6c8a56ae495e5c8871061d1cd0f863d174f5e2ce,Depth-Aware Video Frame Interpolation,http://arxiv.org/abs/1904.00830,2019-04-01,seed
+4,44,2111.13817,831e08f873e8d2ad25e5ef6d607d067a2bcbed88,Video Frame Interpolation Transformer,http://arxiv.org/abs/2111.13817,2021-11-27,seed
+5,69,2210.11170,e1a15eb917114636f41f533d1b82b1a9ea6a0623,Coordinates Are NOT Lonely - Codebook Prior Helps Implicit Neural 3D Representations,http://arxiv.org/abs/2210.11170,2022-10-20,seed
+6,54,2110.15678,7f03aa91b5bfdfc2b5c1a177262ca5da21dfca04,A Shading-Guided Generative Implicit Model for Shape-Accurate 3D-Aware Image Synthesis,http://arxiv.org/abs/2110.15678,2021-10-29,seed
+7,30,2303.09508,3bc8bbf3f3909d83b96759af4831cf175a1a0e6e,LDMVFI: Video Frame Interpolation with Latent Diffusion Models,http://arxiv.org/abs/2303.09508,2023-03-16,seed
+8,28,2307.16144,ca68db179d73a3f36c771f191a70a3ef10861d85,Video Frame Interpolation with Flow Transformer,http://arxiv.org/abs/2307.16144,2023-07-30,seed
+9,17,2206.10886,bac30c9af1c2d1b972d3c51e24acd643619a33bb,Optical Flow Regularization of Implicit Neural Representations for Video Frame Interpolation,http://arxiv.org/abs/2206.10886,2022-06-22,seed
+10,24,1703.07514,841832fae29497f20ed795604ce76358ed7e51c3,Video Frame Interpolation via Adaptive Convolution,http://arxiv.org/abs/1703.07514,2017-03-22,seed
+11,39,1708.01692,ed74b9390eda908060fa3501b8f20a836ec98d63,Video Frame Interpolation via Adaptive Separable Convolution,http://arxiv.org/abs/1708.01692,2017-08-05,seed
+12,7,2202.04901,549987a4d2ec3eccc6c4a1c2ffbc361de071e08f,FILM: Frame Interpolation for Large Motion,http://arxiv.org/abs/2202.04901,2022-02-10,seed
+13,31,2312.15659,3d023e2a438a64725698682e8a11777a50d9d6ef,Perceptual Quality Assessment for Video Frame Interpolation,http://arxiv.org/abs/2312.15659,2023-12-04,seed
+14,40,2503.02316,b422ea3a56678ffb0929fccaed9a29a4e7135a3c,Unified Arbitrary-Time Video Frame Interpolation and Prediction,http://arxiv.org/abs/2503.02316,2025-03-04,seed
+15,70,1807.07796,fe3d479143218ceafffbb643fe34a779474d3814,3D-LMNet: Latent Embedding Matching for Accurate and Diverse 3D Point Cloud Reconstruction from a Single Image,http://arxiv.org/abs/1807.07796,2018-07-20,seed
+16,52,2011.00844,7d7d189796efa8fbd3f516b183954bc36f262f3f,Do 2D GANs Know 3D Shape? Unsupervised 3D shape reconstruction from 2D Image GANs,http://arxiv.org/abs/2011.00844,2020-11-02,seed
+17,10,2210.01879,6632401a887ada81c3686ac60402f2acab0389b9,A Perceptual Quality Metric for Video Frame Interpolation,http://arxiv.org/abs/2210.01879,2022-10-04,seed
+18,9,2207.12305,e4872822687a60cbaddcfc506130bfabab12008a,Error-Aware Spatial Ensembles for Video Frame Interpolation,http://arxiv.org/abs/2207.12305,2022-07-25,seed
+19,38,2407.14066,7db55f5176dcea7b004b62551d7a779b5a3fa8da,360VFI: A Dataset and Benchmark for Omnidirectional Video Frame Interpolation,http://arxiv.org/abs/2407.14066,2024-07-19,seed
+20,22,2210.00823,42422cf1e7b1fad74f35f60eca0d17b748f59cd2,BVI-VFI: A Video Quality Database for Video Frame Interpolation,http://arxiv.org/abs/2210.00823,2022-10-03,seed
+21,5,1906.05928,d0cacb90967827cb7bf1876dc49e6bd8881e4d81,Unsupervised Video Interpolation Using Cycle Consistency,http://arxiv.org/abs/1906.05928,2019-06-13,seed
+22,0,2203.03621,5288c942a0130ee6ca9524df1d1087da15bfc505,Triple Motion Estimation and Frame Interpolation based on Adaptive Threshold for Frame Rate Up-Conversion,http://arxiv.org/abs/2203.03621,2022-03-05,seed
+23,67,2312.00846,ee1dff8cc9c04ad321884d1e79b40456154a07f8,NeuSG: Neural Implicit Surface Reconstruction with 3D Gaussian Splatting Guidance,http://arxiv.org/abs/2312.00846,2023-12-01,seed
+24,75,2207.10985,fcb3698ce4174ee7a2e4d3a9c0e94bc31d023538,NeurAR: Neural Uncertainty for Autonomous 3D Reconstruction With Implicit Neural Representations,http://arxiv.org/abs/2207.10985,2022-07-22,seed
+25,61,1707.07360,c78f56ac9fba5c19dc29de6805bf242638a576b1,Compact Model Representation for 3D Reconstruction,http://arxiv.org/abs/1707.07360,2017-07-23,seed
+26,64,2101.06860,97583b1ce961b959324a35c76b7f8f73c0e4a455,Mending Neural Implicit Modeling for 3D Vehicle Reconstruction in the Wild,http://arxiv.org/abs/2101.06860,2021-01-18,seed
+27,18,2201.10075,cf7400f4b8aa7d8d17df0aae98b8ccd7ec22e9bd,Splatting-based Synthesis for Video Frame Interpolation,http://arxiv.org/abs/2201.10075,2022-01-25,seed
+28,11,2005.06684,52a0df13066799d8774408fb576bb07802789764,W-Cell-Net: Multi-frame Interpolation of Cellular Microscopy Videos,http://arxiv.org/abs/2005.06684,2020-05-14,seed
+29,60,2110.11599,31a30f86cbaee4856cf86d0a783f2b0a3c12f24a,High Fidelity 3D Reconstructions with Limited Physical Views,http://arxiv.org/abs/2110.11599,2021-10-22,seed
+30,66,2411.14384,568516ca7d5feda8f7289bee31e4f2412f4493e7,Baking Gaussian Splatting Into Diffusion Denoiser for Fast and Scalable Single-Stage Image-to-3D Generation and Reconstruction,http://arxiv.org/abs/2411.14384,2024-11-21,seed

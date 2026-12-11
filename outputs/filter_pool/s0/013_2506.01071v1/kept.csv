@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,2,2207.09052,a8d8c304e21e2c5af66d6e804ce2e649640aedf4,Balanced Contrastive Learning for Long-Tailed Visual Recognition,http://arxiv.org/abs/2207.09052,2022-06-01,seed
+2,3,2111.13998,2121c6910b5f187fdaecf65981ed76a6a668a559,Targeted Supervised Contrastive Learning for Long-Tailed Recognition,http://arxiv.org/abs/2111.13998,2021-11-27,seed
+3,72,2106.05967,25cfb808b30e365b109e42d66cee7eb23393644a,Revisiting Contrastive Methods for Unsupervised Learning of Visual Representations,http://arxiv.org/abs/2106.05967,2021-06-10,seed
+4,106,2305.03900,1e95f2a0da5bba3fe433fecffb7d698a4e3f7745,Rethinking Class Imbalance in Machine Learning,http://arxiv.org/abs/2305.03900,2023-05-06,seed
+5,9,2403.06151,83d85f92f7f21a3bdef232da28b7f0f5d68077cd,Decoupled Contrastive Learning for Long-Tailed Recognition,http://arxiv.org/abs/2403.06151,2024-03-10,seed
+6,41,2305.01160,7a975c8ab4dc5c6ab8b8e97b75d1eb2a5bbb3250,Long-Tailed Recognition by Mutual Information Maximization between Latent Features and Ground-Truth Labels,http://arxiv.org/abs/2305.01160,2023-05-02,seed
+7,14,2203.11506,45a4b527e2d6b8a7355b62adec47dc70f14a66ea,Rebalanced Siamese Contrastive Mining for Long-Tailed Recognition,http://arxiv.org/abs/2203.11506,2022-03-22,seed
+8,87,2109.04075,2eb3766268a24de4f59d42c8cdf757d8f3f0b91c,Self Supervision to Distillation for Long-Tailed Visual Recognition,http://arxiv.org/abs/2109.04075,2021-09-09,seed
+9,97,2008.05524,560fbf371c1364b5595aa720dc5834b0eceaa8c5,Mitigating Dataset Imbalance via Joint Generation and Classification,http://arxiv.org/abs/2008.05524,2020-08-12,seed
+10,67,2011.02803,31c36cdb98c5d40ef8d49b30ef689ca8bbff834e,Intriguing Properties of Contrastive Losses,http://arxiv.org/abs/2011.02803,2020-11-05,seed
+11,4,2211.11938,27ab5b5f2209089792702f78369fcca1d1526a09,Supervised Contrastive Learning on Blended Images for Long-tailed Recognition,http://arxiv.org/abs/2211.11938,2022-11-22,seed
+12,69,2505.04937,b3d753758f1bca5d947dcba59350e23c3ab07e0f,Generalization Analysis for Supervised Contrastive Representation Learning under Non-IID Settings,http://arxiv.org/abs/2505.04937,2025-05-08,seed
+13,18,2309.16135,5bdf3e99b9ada6b3cca27226147f8d8b26f00c67,A dual-branch model with inter- and intra-branch contrastive loss for long-tailed recognition,http://arxiv.org/abs/2309.16135,2023-09-01,seed
+14,27,2403.06726,70f1530cb242254fd0e0871c3454f23021e52625,Probabilistic Contrastive Learning for Long-Tailed Visual Recognition,http://arxiv.org/abs/2403.06726,2024-02-23,seed
+15,34,2206.01010,4b503f353ce6f4f666ae070b8743d1c4c91b0263,Long-tailed Recognition by Learning from Latent Categories,http://arxiv.org/abs/2206.01010,2022-06-02,seed
+16,93,2107.09249,ac8d104db6214ab3c42718064873976160dd626d,Self-Supervised Aggregation of Diverse Experts for Test-Agnostic Long-Tailed Recognition,http://arxiv.org/abs/2107.09249,2021-07-20,seed
+17,16,2406.02223,dd2ec05920810a2fc0bc48880303ee46f468a43a,SMCL: Saliency Masked Contrastive Learning for Long-Tailed Visual Recognition,http://arxiv.org/abs/2406.02223,2023-06-04,seed
+18,6,2306.15925,558070a76b80346049d1da3b1bd2e8a4dbf766c0,Subclass-balancing Contrastive Learning for Long-tailed Recognition,http://arxiv.org/abs/2306.15925,2023-06-28,seed
+19,11,2309.07186,3256daf6bf9340da436cdce9f4c9f2a00795d532,LCReg: Long-Tailed Image Classification with Latent Categories based Recognition,http://arxiv.org/abs/2309.07186,2023-09-01,seed
+20,25,2407.04911,dcef209c8bf39168bcc9604049060938fa3ca0cf,Enhanced Long-Tailed Recognition With Contrastive CutMix Augmentation,http://arxiv.org/abs/2407.04911,2024-07-06,seed
+21,5,2009.12991,c5e4ed93580d50c46426642cd85b93d0e64629a3,Long-Tailed Classification by Keeping the Good and Removing the Bad Momentum Causal Effect,http://arxiv.org/abs/2009.12991,2020-09-28,seed
+22,102,2207.00391,152e7ff98ad99ba07bfe773f319076e23b715805,A Theoretical Analysis of the Learning Dynamics under Class Imbalance,http://arxiv.org/abs/2207.00391,2022-07-01,seed
+23,10,2004.03706,ffafec886d1ed59a8068b434e9caad6d8334b549,Long-Tailed Recognition Using Class-Balanced Experts,http://arxiv.org/abs/2004.03706,2020-04-07,seed
+24,79,2112.05340,84f792bc446e47acf47ab00de0713a7c4e2ec686,Tradeoffs Between Contrastive and Supervised Learning: An Empirical Study,http://arxiv.org/abs/2112.05340,2021-12-10,seed
+25,86,2003.09168,ef572d33efb7ca6ace69972bd1f883fb46df035c,Fine-Grained Species Recognition With Privileged Pooling: Better Sample Efficiency Through Supervised Attention,http://arxiv.org/abs/2003.09168,2020-03-20,seed
+26,107,2504.06544,ee84739d145ff879c1a6c2d2f0253ba27dbc9779,LCGC: Learning from Consistency Gradient Conflicting for Class-Imbalanced Semi-Supervised Debiasing,http://arxiv.org/abs/2504.06544,2025-04-09,seed
+27,83,2212.11187,e191db42e846991f340acdea9d27e45d235055ad,Similarity contrastive estimation for image and video soft contrastive self-supervised learning,http://arxiv.org/abs/2212.11187,2022-12-21,seed
+28,100,2402.19449,94223e2ef04af94f7971264a2c101d49ebff7079,Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models,http://arxiv.org/abs/2402.19449,2024-02-29,seed
+29,35,2206.14988,9fd903320eae554ecc9068ff2895ddfa625d02c7,Towards Federated Long-Tailed Learning,http://arxiv.org/abs/2206.14988,2022-06-30,seed
+30,38,2005.10242,9a56ab8b1aba50dc2fea3cf4b531d30891a88ba9,Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere,http://arxiv.org/abs/2005.10242,2020-05-20,seed

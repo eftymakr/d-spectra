@@ -1,0 +1,8 @@
+e24 started 11-24_19:40
+pool rows 20-62: 43 queries done, 0 failed, 62 truncated, 11-24_22:53
+expanded rows 20-62: 32 queries done, 11 failed, 800 truncated, 11-25_10:50
+pool rows 0-19: 62 queries done, 1 failed, 320 truncated, 11-25_13:16
+e24 design leg of the expanded arm stopped by hand 11-25_19:01 (not used by the tests; judge queue was waiting)
+expanded retry pass 1: 37 of 43 held-out queries done 11-25_23:47
+expanded retry pass 2: 39 of 43 held-out queries done 11-26_02:54
+E24 DONE 11-26_02:54

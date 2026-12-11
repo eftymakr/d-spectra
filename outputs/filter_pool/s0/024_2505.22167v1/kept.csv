@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,22,2411.14172,48837bd999affaf57796347279b29566cc058e1d,TaQ-DiT: Time-Aware Quantization for Diffusion Transformers,http://arxiv.org/abs/2411.14172,2024-11-21,seed
+2,66,2407.11585,12cc7b40c22992d5f27082f38fbd997967262cca,QVD: Post-training Quantization for Video Diffusion Models,http://arxiv.org/abs/2407.11585,2024-07-16,seed
+3,40,2406.17343,7b01a39038e2f9dcd389d3271be8de47b08771fc,Q-DiT: Accurate Post-Training Quantization for Diffusion Transformers,http://arxiv.org/abs/2406.17343,2024-06-25,seed
+4,8,2505.18663,607fe955e6db0df679fda1b64d21a7582301af1c,DVD-Quant: Data-free Video Diffusion Transformers Quantization,http://arxiv.org/abs/2505.18663,2025-05-24,seed
+5,4,2502.15077,196e6bd3fa6e8fbeb3857579bc14318e59602ab4,Hardware-Friendly Static Quantization Method for Video Diffusion Transformers,http://arxiv.org/abs/2502.15077,2025-02-20,seed
+6,57,2502.04056,9b263bf3290b4488d30eb6d7ef6a6223d9003f05,TQ-DiT: Efficient Time-Aware Quantization for Diffusion Transformers,http://arxiv.org/abs/2502.04056,2025-02-06,seed
+7,38,2505.14302,2d126126b5add4e24326426eecd27c1cc81da3b5,Scaling Law for Quantization-Aware Training,http://arxiv.org/abs/2505.14302,2025-05-20,seed
+8,25,2307.00331,87127eb8c9374a038493ddafbd43dffcf6b0a652,Quantization Variation: A New Perspective on Training Transformers with Low-Bit Precision,http://arxiv.org/abs/2307.00331,2023-07-01,seed
+9,5,2312.06662,905ba940236b00bebb2fd348d4d932e7887b0c0a,Photorealistic Video Generation with Diffusion Models,http://arxiv.org/abs/2312.06662,2023-12-11,seed
+10,46,2502.07590,4152185f760b77e695dbaa695fe471caef96d84d,Dynamic Sparsity in Large-Scale Video DiT Training,http://arxiv.org/abs/2502.07590,2025-02-11,seed
+11,34,2503.09942,df3c147f6984fdea0d235f602d9e1b11eca0a23a,Cosh-DiT: Co-Speech Gesture Video Synthesis via Hybrid Audio-Visual Diffusion Transformers,http://arxiv.org/abs/2503.09942,2025-03-13,seed
+12,24,2401.03048,e0eac8c64be3313e581c28a495bec192e7e67284,Latte: Latent Diffusion Transformer for Video Generation,http://arxiv.org/abs/2401.03048,2024-01-05,seed
+13,52,2503.19881,ed68d3a973b55185a55e711b8039dd0425711402,Mask2DiT: Dual Mask-based Diffusion Transformer for Multi-Scene Long Video Generation,http://arxiv.org/abs/2503.19881,2025-03-25,seed
+14,48,2407.15508,10f9dbffdaa1153d0a43034ca7a517314f9c1624,Compensate Quantization Errors+: Quantized Models Are Inquisitive Learners,http://arxiv.org/abs/2407.15508,2024-07-22,seed
+15,6,2210.02303,498ac9b2e494601d20a3d0211c16acf2b7954a54,Imagen Video: High Definition Video Generation with Diffusion Models,http://arxiv.org/abs/2210.02303,2022-10-05,seed
+16,78,2211.01639,28bfc904cabfd4b78d9e4f95e5b2b6fd31c3bacb,Temporal Consistency Learning of Inter-Frames for Video Super-Resolution,http://arxiv.org/abs/2211.01639,2022-11-03,seed
+17,86,2210.02396,665cb3688363364aadaa650d41c30ce4df82c2ac,Temporally Consistent Transformers for Video Generation,http://arxiv.org/abs/2210.02396,2022-10-05,seed
+18,68,2501.05442,a8072049f9ee5da00abe30130186ad46cc9f30d1,Progressive Growing of Video Tokenizers for Temporally Compact Latent Spaces,http://arxiv.org/abs/2501.05442,2025-01-09,seed
+19,89,2108.08305,d4e77dbea8df5a510ea829fe7f3f3b59990ce789,Temporal Kernel Consistency for Blind Video Super-Resolution,http://arxiv.org/abs/2108.08305,2021-08-18,seed
+20,87,2005.06803,7f31f46193b0b02e19ecdb8e20c9221659ea79b2,TAM: Temporal Adaptive Module for Video Recognition,http://arxiv.org/abs/2005.06803,2020-05-14,seed
+21,0,2405.03150,48cbad923c60ff4cfab54a52de491fa62268cf43,Video Diffusion Models: A Survey,http://arxiv.org/abs/2405.03150,2024-05-06,seed
+22,45,1503.00081,4a8070512e0cca2d32155a888b6ba6b1253bc7de,Activity Recognition Using a Combination of Category Components and Local Models for Video Surveillance,http://arxiv.org/abs/1503.00081,2008-08-01,seed
+23,55,1712.06435,6fe34007d3da66ce259699143ede4cddbea285e3,Optimal and heuristic network coding algorithms for multi‐layered video broadcast,http://arxiv.org/abs/1712.06435,2017-12-18,seed
+24,60,2201.01893,f110c5d656f3303e296be71564fc82a147a4b64d,Flow-Guided Sparse Transformer for Video Deblurring,http://arxiv.org/abs/2201.01893,2022-01-06,seed
+25,47,2207.10357,0795d8d0e415484710025f0ac3ce1c5c79666fcd,Synthesizing Light Field Video from Monocular Video,http://arxiv.org/abs/2207.10357,2022-07-21,seed
+26,75,2406.02541,4437854b36a71d150cda9812c2e9f337f60f457d,Enhancing Temporal Consistency in Video Editing by Reconstructing Videos with 3D Gaussian Splatting,http://arxiv.org/abs/2406.02541,2024-06-04,seed
+27,23,2405.11473,f25aeb6e9bb6b52540d9b9f2cf7b4df1a59f85a9,FIFO-Diffusion: Generating Infinite Videos from Text without Training,http://arxiv.org/abs/2405.11473,2024-05-19,seed
+28,50,2411.17160,923b6d28ed4f034892b6ee96c18280796002d0f9,Motion Free B-frame Coding for Neural Video Compression,http://arxiv.org/abs/2411.17160,2024-11-26,seed
+29,37,2504.14977,18b7e655fdc67b78d5c7883d757bb1c22b0923e7,RealisDance-DiT: Simple yet Strong Baseline towards Controllable Character Animation in the Wild,http://arxiv.org/abs/2504.14977,2025-04-21,seed
+30,17,2303.16897,83397788e30473ad5a996a062f7c62bb1122ad52,Physics-Driven Diffusion Models for Impact Sound Synthesis from Videos,http://arxiv.org/abs/2303.16897,2023-03-29,seed

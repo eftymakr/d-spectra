@@ -1,0 +1,24 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,75,2305.13500,d0630326f5b7a70406d8d94c2af6b147bd6b5464,Learning Emotion Representations from Verbal and Nonverbal Communication,http://arxiv.org/abs/2305.13500,2023-05-22,seed
+2,70,2502.16671,f538c7748599797b83dc5b8b5253f6fabcf5e079,MimeQA: Towards Socially-Intelligent Nonverbal Foundation Models,http://arxiv.org/abs/2502.16671,2025-02-23,seed
+3,20,2306.13394,697e0add95e880bd42e00bef838181e105f91981,MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models,http://arxiv.org/abs/2306.13394,2023-06-23,seed
+4,85,2407.08133,c87e2e6cc3c8760fb5398badfa30de5f01aa8274,Nonverbal Interaction Detection,http://arxiv.org/abs/2407.08133,2024-07-11,seed
+5,19,2308.12898,c399a78321c2b0900d903eead65c683e0e451ad5,Can Linguistic Knowledge Improve Multimodal Alignment in Vision-Language Pretraining?,http://arxiv.org/abs/2308.12898,2023-08-24,seed
+6,35,1811.09362,5d9273f34a6418c0291dd63f89810896962289e2,Words Can Shift: Dynamically Adjusting Word Representations Using Nonverbal Behaviors,http://arxiv.org/abs/1811.09362,2018-11-23,seed
+7,64,2407.12580,cd5d736218589e0d9a8db4808f31eddcc038a3cb,E5-V: Universal Embeddings with Multimodal Large Language Models,http://arxiv.org/abs/2407.12580,2024-07-17,seed
+8,25,2412.15834,fd6155dceda06bc70e9c33a6e351564d51be9dcf,Anger Speaks Louder? Exploring the Effects of AI Nonverbal Emotional Cues on Human Decision Certainty in Moral Dilemmas,http://arxiv.org/abs/2412.15834,2024-12-20,seed
+9,83,2104.02841,5f301194501ac11d0abb8ad513dbd3a9a2544ab7,Learning Triadic Belief Dynamics in Nonverbal Communication from Videos,http://arxiv.org/abs/2104.02841,2021-04-07,seed
+10,44,2305.03715,95fb44d8ddf3e62a7a0023a9ed6be7b3d840cda2,Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management,http://arxiv.org/abs/2305.03715,2023-05-05,seed
+11,56,2402.12065,f608011b0f50a14bb2949c186a7c632a099aa75b,WKVQuant: Quantizing Weight and Key/Value Cache for Large Language Models Gains More,http://arxiv.org/abs/2402.12065,2024-02-19,seed
+12,36,2501.05032,92e1cc36262be8e4c99cd41436311532728e81ad,Enhancing Human-Like Responses in Large Language Models,http://arxiv.org/abs/2501.05032,2025-01-09,seed
+13,26,1807.03915,9d55bd57e64c8e48c61e4f1746a2c280d608a8d2,Seq2Seq2Sentiment: Multimodal Sequence to Sequence Models for Sentiment Analysis,http://arxiv.org/abs/1807.03915,2018-07-01,seed
+14,61,2404.07214,5506409ad47e709ed1a1e4ab0319f4f931b7e379,Exploring the Frontier of Vision-Language Models: A Survey of Current Methodologies and Future Directions,http://arxiv.org/abs/2404.07214,2024-02-20,seed
+15,34,2411.12287,2c3676b24a25c58a8052224bda48610c13f9ebae,CUE-M: Contextual Understanding and Enhanced Search with Multimodal Large Language Model,http://arxiv.org/abs/2411.12287,2024-11-19,seed
+16,48,2412.16117,24ef9c055b8d86cb2ea61d8404929f08ddf4c610,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,http://arxiv.org/abs/2412.16117,2024-12-20,seed
+17,24,1712.04314,75f467b8b8e089e4fa8b6404fba95ea3be5799ab,Generating and Estimating Nonverbal Alphabets for Situated and Multimodal Communications,http://arxiv.org/abs/1712.04314,2017-12-12,seed
+18,45,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+19,49,2305.14982,9f87c8e27a10d71500314e7e21853f5a23efce59,LAraBench: Benchmarking Arabic AI with Large Language Models,http://arxiv.org/abs/2305.14982,2023-05-24,seed
+20,41,2407.01505,5580ad685438d871923ded77e49b415316e6f101,Self-Cognition in Large Language Models: An Exploratory Study,http://arxiv.org/abs/2407.01505,2024-07-01,seed
+21,96,2011.00884,5c1b5b2e12596a22733a30635616e9ae5dfcdc18,Mobile human ad hoc networks: A communication engineering viewpoint on interhuman airborne pathogen transmission,http://arxiv.org/abs/2011.00884,2020-11-02,seed
+22,481,,,"The meaning of systematic errors, a comment to ""Reply to On the Systematic Errors in the Detection of the Lense-Thirring Effect with a Mars Orbiter"", by Lorenzo Iorio",,2007-03-03,seed
+23,38,2402.14679,a33064a26f736fbc568fa4d9b8c88e95fd97a731,Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality,http://arxiv.org/abs/2402.14679,2024-02-22,seed

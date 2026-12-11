@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,74,2406.03078,cf9fe86bab45a0a17a593467911346cf9d4f4d51,Towards Federated Domain Unlearning: Verification Methodologies and Challenges,http://arxiv.org/abs/2406.03078,2024-06-05,seed
+2,72,2207.05521,e2517eb744907d02665636e36cd8b11d5257dc79,Federated Unlearning: How to Efficiently Erase a Client in FL?,http://arxiv.org/abs/2207.05521,2022-07-12,seed
+3,57,2401.05146,dfd1bd15955542e9bfdf0a1f7a3217969e652036,"Federated Unlearning: A Survey on Methods, Design Guidelines, and Evaluation Metrics",http://arxiv.org/abs/2401.05146,2024-01-10,seed
+4,64,2401.11018,d2c5029d0fb17b45365574b4e74c4c3e516c6d80,Communication Efficient and Provable Federated Unlearning,http://arxiv.org/abs/2401.11018,2024-01-01,seed
+5,77,2310.20448,2346defec98067fe7102abdf985066c2f123b7c0,"A Survey on Federated Unlearning: Challenges, Methods, and Future Directions",http://arxiv.org/abs/2310.20448,2023-10-31,seed
+6,60,2403.02437,4d8af3cb184c10cab2bbd631db8a719f729e7f73,A Survey on Federated Unlearning: Challenges and Opportunities,http://arxiv.org/abs/2403.02437,2024-03-04,seed
+7,7,2405.17462,9d3bc4ec1056e28c8f9afe8e6b359b0feff92aa1,Ferrari: Federated Feature Unlearning via Optimizing Feature Sensitivity,http://arxiv.org/abs/2405.17462,2024-05-23,seed
+8,78,2405.15474,fb91c79acb928fd8238f0c42be11d1e7c83f08e2,Unlearning during Learning: An Efficient Federated Machine Unlearning Method,http://arxiv.org/abs/2405.15474,2024-05-24,seed
+9,11,2412.19069,bca4107af5bb41315802397912ff6b34177703a3,Effective and secure federated online learning to rank,http://arxiv.org/abs/2412.19069,2024-12-26,seed
+10,3,2306.02216,c9e0e0afaf053f0b1a2ed6cc7e32c4dd15ed43ad,Forgettable Federated Linear Learning With Certified Data Unlearning,http://arxiv.org/abs/2306.02216,2023-06-03,seed
+11,63,2012.13891,6082f10f282abc2ec8c20ba6d5c6799309481b56,Federated Unlearning,http://arxiv.org/abs/2012.13891,2020-12-27,seed
+12,75,2210.16424,742c39b9fd2db956a94211030a90d8060ab881be,Machine Unlearning of Federated Clusters,http://arxiv.org/abs/2210.16424,2022-10-28,seed
+13,73,2502.20709,b7b364998fc54dccee57b7078cc18f15e78b0027,Unlearning through Knowledge Overwriting: Reversible Federated Unlearning via Selective Sparse Adapter,http://arxiv.org/abs/2502.20709,2025-02-28,seed
+14,68,2405.17878,86ad15549410aa221a2694f5f3cb8f03e14cd594,An Information Theoretic Evaluation Metric for Strong Unlearning,http://arxiv.org/abs/2405.17878,2024-05-28,seed
+15,58,2310.19218,7d4cfaf07fef7c8b877a2dd15bba60c0566425fd,"Exploring Federated Unlearning: Review, Comparison, and Insights",http://arxiv.org/abs/2310.19218,2023-10-30,seed
+16,67,2307.14754,c3aa2ccd6b260a90e8d8b95d1dd794bb2b48e474,Fair Machine Unlearning: Data Removal while Mitigating Disparities,http://arxiv.org/abs/2307.14754,2023-07-27,seed
+17,54,2208.10836,79783926efdcfc553bad934b85008748f982706c,Evaluating Machine Unlearning via Epistemic Uncertainty,http://arxiv.org/abs/2208.10836,2022-08-23,seed
+18,70,2211.11656,a070015d00cbb7be22760e78e4754699b8bea08f,SIFU: Sequential Informed Federated Unlearning for Efficient and Provable Client Unlearning in Federated Optimization,http://arxiv.org/abs/2211.11656,2022-11-21,seed
+19,5,2410.09947,26678fef389511d83f22a74cd43b8c4d0c6b4acc,Efficient federated unlearning under plausible deniability,http://arxiv.org/abs/2410.09947,2024-10-13,seed
+20,28,2002.11223,4bffe2715f145e31a71fdc1c8701f8f6d2a47406,Federated learning with superquantile aggregation for heterogeneous data,http://arxiv.org/abs/2002.11223,2020-02-25,seed
+21,21,2206.02535,2e533f2d1b44166277576baa8e9c159c04d668d1,Certified Robustness in Federated Learning,http://arxiv.org/abs/2206.02535,2022-06-06,seed
+22,56,2402.01401,385f2bdc5cb58d83dd4878cac771f6961933411d,An Information Theoretic Approach to Machine Unlearning,http://arxiv.org/abs/2402.01401,2024-02-02,seed
+23,59,2308.12502,0f50706b4c6e26aedefcae4cc7fc681a41bcccd7,Incentivized Federated Learning and Unlearning,http://arxiv.org/abs/2308.12502,2023-08-24,seed
+24,66,2312.01235,da7b6d6eed9b928651d29f6ac322b55b82cf04ad,Strategic Data Revocation in Federated Unlearning,http://arxiv.org/abs/2312.01235,2023-12-02,seed
+25,71,2501.17396,9dc409ffd788e9bfb378a9d0c3a7bf234e0fedf7,Poisoning Attacks and Defenses to Federated Unlearning,http://arxiv.org/abs/2501.17396,2025-01-29,seed
+26,62,2003.04247,0f68573a482a2b75b5db5306b8cb61529c866566,Towards Probabilistic Verification of Machine Unlearning,http://arxiv.org/abs/2003.04247,2020-03-09,seed
+27,25,2402.00342,c4b2335b6d4fa7d512156429829baf3e27fe417b,Survey of Privacy Threats and Countermeasures in Federated Learning,http://arxiv.org/abs/2402.00342,2024-02-01,seed
+28,30,2405.00909,a5606d534d9c4d63c064986e78a0a127ddffa240,Quantum Federated Learning Experiments in the Cloud with Data Encoding,http://arxiv.org/abs/2405.00909,2024-05-01,seed
+29,36,1911.09824,42ad5478352477159afd57e7cf09d05c7ce60661,Parallel Distributed Logistic Regression for Vertical Federated Learning without Third-Party Coordinator,http://arxiv.org/abs/1911.09824,2019-11-22,seed
+30,43,2110.06978,0064b639732f4329747a2898840c407558666292,WAFFLE: Weighted Averaging for Personalized Federated Learning,http://arxiv.org/abs/2110.06978,2021-10-13,seed

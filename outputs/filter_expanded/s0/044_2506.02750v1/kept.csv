@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,4,1906.01829,8112e6c7a5284e012485dc534dedc4047e434f3a,Binarized Collaborative Filtering with Distilling Graph Convolutional Networks,http://arxiv.org/abs/1906.01829,2019-06-05,seed
+2,408,,62f19dc672ca2cd55f1c2ce5e1116e5587186ba0,Multiple Neighbor Relation Enhanced Graph Collaborative Filtering,https://www.semanticscholar.org/paper/62f19dc672ca2cd55f1c2ce5e1116e5587186ba0,2022-11-01,citer
+3,229,1707.05176,23b0a959d07a744a80734119e94262f14f2d83e1,Latent Relational Metric Learning via Memory-based Attention for Collaborative Ranking,http://arxiv.org/abs/1707.05176,2017-07-17,ref
+4,358,1811.04392,eb2ae9f753c4318c0a052218af0a2ba1fdfd8969,Deep Item-based Collaborative Filtering for Top-N Recommendation,http://arxiv.org/abs/1811.04392,2018-11-11,ref
+5,346,2102.10044,a7febdc89a0235b7e944512a7e5358e268c8e1c3,Interest-aware Message-Passing GCN for Recommendation,http://arxiv.org/abs/2102.10044,2021-02-19,ref
+6,20,1809.06120,c3007fa342ac22b9c5bc4c8d6525293b7ff394cf,cf2vec: Collaborative Filtering algorithm selection using graph distributed representations,http://arxiv.org/abs/1809.06120,2018-09-17,seed
+7,29,2307.04384,cad03f6936e8e84a6d08d6ec9ce71463e531e2d4,Neural Causal Graph collaborative filtering,http://arxiv.org/abs/2307.04384,2023-07-10,seed
+8,215,2206.12811,097860f5c7d13a6212a02d9968cf86c5973174f4,Towards Representation Alignment and Uniformity in Collaborative Filtering,http://arxiv.org/abs/2206.12811,2022-06-26,ref
+9,128,1806.01973,6c96c2d4a3fbd572fef2d59cb856521ee1746789,Graph Convolutional Neural Networks for Web-Scale Recommender Systems,http://arxiv.org/abs/1806.01973,2018-06-06,ref
+10,31,2203.15789,c76d23247523243be232f0db25546c77d23fe244,Revisiting Neighborhood-based Link Prediction for Collaborative Filtering,http://arxiv.org/abs/2203.15789,2022-03-29,seed
+11,404,,1b99ce60b875f72627daa9432b9f78e684e8725d,Candidate-aware Graph Contrastive Learning for Recommendation,https://www.semanticscholar.org/paper/1b99ce60b875f72627daa9432b9f78e684e8725d,2023-07-18,citer
+12,387,2404.08660,cc9719ffd47c5cdac5ce0993b911d1788f81d263,How Does Message Passing Improve Collaborative Filtering?,http://arxiv.org/abs/2404.08660,2024-03-27,citer
+13,399,,2dc84e5bd11f7b92a302320e077626cba77835a3,Hierarchical Graph Signal Processing for Collaborative Filtering,https://www.semanticscholar.org/paper/2dc84e5bd11f7b92a302320e077626cba77835a3,2024-05-13,ref
+14,71,1803.09065,e5e6059b26728b1f9a888a8fd5a017b2ec00915d,Near-lossless Binarization of Word Embeddings,http://arxiv.org/abs/1803.09065,2018-03-24,seed
+15,497,,bcf2b3bfd3f7df75c0590444ad531e3cf1f02bb1,Community-Enhanced Contrastive Learning for Graph Collaborative Filtering,https://www.semanticscholar.org/paper/bcf2b3bfd3f7df75c0590444ad531e3cf1f02bb1,2023-11-29,citer
+16,380,2501.03228,2a6e359933cf718c9debff2637ea158d8873e850,LightGNN: Simple Graph Neural Network for Recommendation,http://arxiv.org/abs/2501.03228,2025-01-06,citer
+17,147,1808.10523,f778186c42aac4822385ce43ebaeb79ac2ea5c1f,Spectral collaborative filtering,http://arxiv.org/abs/1808.10523,2018-08-30,ref
+18,485,2403.16656,68dfea218c1d38f7255e4218926d24a88afcd639,Graph Augmentation for Recommendation,http://arxiv.org/abs/2403.16656,2024-03-25,citer
+19,345,2306.03624,5aa5e268f10be86957e990005fb64fb93094390d,On Manipulating Signals of User-Item Graph: A Jacobi Polynomial-based Graph Collaborative Filtering,http://arxiv.org/abs/2306.03624,2023-06-06,ref
+20,422,2304.14987,6f5bf9574e29b146c409aa633b9ec3e79da85157,Knowledge-refined Denoising Network for Robust Recommendation,http://arxiv.org/abs/2304.14987,2023-04-28,citer
+21,170,1409.2944,3eaf79589dbb9bce5a502e867a8f03917e52de26,Collaborative Deep Learning for Recommender Systems,http://arxiv.org/abs/1409.2944,2014-09-09,ref
+22,433,,3fce61ad222e64d58adc3cb618e43fc617ef236f,Joint Factual and Counterfactual Explanations for Top-k GNN-based Recommendations,https://www.semanticscholar.org/paper/3fce61ad222e64d58adc3cb618e43fc617ef236f,2025-05-13,citer
+23,388,2306.02330,ea0f566dc014e106ef82a2533610704d5cfe8041,Graph Transformer for Recommendation,http://arxiv.org/abs/2306.02330,2023-06-04,citer
+24,15,1805.03352,7b1858b7dde70f15c4daad7162ff051ffb3a43c1,Learning over Knowledge-Base Embeddings for Recommendation,http://arxiv.org/abs/1805.03352,2018-03-17,seed
+25,75,2008.13454,7b665634928a372715d113fbf6e67240d6d5bbc4,Complex-valued embeddings of generic proximity data,http://arxiv.org/abs/2008.13454,2020-08-31,seed
+26,382,,a194dae103ce4593a8e15ecb1c1385cef3c60004,Simplify to the Limit! Embedding-Less Graph Collaborative Filtering for Recommender Systems,https://www.semanticscholar.org/paper/a194dae103ce4593a8e15ecb1c1385cef3c60004,2024-10-19,citer
+27,177,1804.10862,b4bd65c7bd51f4a1b70a74d952fe1bf98e465cc9,Collaborative Memory Network for Recommendation Systems,http://arxiv.org/abs/1804.10862,2018-04-29,ref
+28,413,,097ec5407871f88517ed2521e2ab0e811a670b1b,Graph Convolution Network based Recommender Systems: Learning Guarantee and Item Mixture Powered Strategy,https://www.semanticscholar.org/paper/097ec5407871f88517ed2521e2ab0e811a670b1b,,citer
+29,461,2410.20580,18734344d94248a8a9796fd276fdef45516ff975,Coherence-guided Preference Disentanglement for Cross-domain Recommendations,http://arxiv.org/abs/2410.20580,2024-10-27,citer
+30,494,2312.12882,2a00328722f7f700bd2a5325d599e73d46a2cf01,BSL: Understanding and Improving Softmax Loss for Recommendation,http://arxiv.org/abs/2312.12882,2023-12-20,citer

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,19,2302.05836,823f2ad9fe793916f1d7aa869be5178d576e4a5e,Theory on Forgetting and Generalization of Continual Learning,http://arxiv.org/abs/2302.05836,2023-02-12,seed
+2,11,2401.12617,0bf7de1850a34ceb4108cbb07d2a8fe59c95aada,The Joint Effect of Task Similarity and Overparameterization on Catastrophic Forgetting - An Analytical Model,http://arxiv.org/abs/2401.12617,2024-01-23,seed
+3,2,2405.17583,43c16086367d3b8aedbbfc2b4f812fd8aae7343f,Understanding Forgetting in Continual Learning with Linear Regression,http://arxiv.org/abs/2405.17583,2024-05-27,seed
+4,10,2502.10442,bc82541586ce06bbb2a74757c8f7a4302d5e8ebe,Analysis of Overparameterization in Continual Learning under a Linear Model,http://arxiv.org/abs/2502.10442,2025-02-11,seed
+5,36,2408.16939,684f55d1ce1c31d8ce6f9cf97b502341024c49f5,Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning,http://arxiv.org/abs/2408.16939,2024-08-29,seed
+6,89,2203.14544,516f19c1cdf2dfd130b262fa53ce876fd015b86f,Gradient-Matching Coresets for Rehearsal-Based Continual Learning,http://arxiv.org/abs/2203.14544,2022-03-28,seed
+7,18,2207.04998,c483e3f9448e208f2cb2dce8e2ab667f49061312,Consistency is the key to further mitigating catastrophic forgetting in continual learning,http://arxiv.org/abs/2207.04998,2022-07-11,seed
+8,28,2503.18511,648cd0be421581e68b417de055f98814637352be,Global Convergence of Continual Learning on Non-IID Data,http://arxiv.org/abs/2503.18511,2025-03-24,seed
+9,21,2206.07932,31c61969b56849d247d14f8a843ceecc09c9d867,Lifelong Wandering: A realistic few-shot online continual learning setting,http://arxiv.org/abs/2206.07932,2022-06-16,seed
+10,6,2202.09826,5da3a114eb67c0b625967238bc3d5503ba4e99a1,Continual Learning Beyond a Single Model,http://arxiv.org/abs/2202.09826,2022-02-20,seed
+11,94,1708.02072,4f03dcc7cc3aadae16655c87c6c882407617c725,Measuring Catastrophic Forgetting in Neural Networks,http://arxiv.org/abs/1708.02072,2017-08-07,seed
+12,83,1904.07734,23f425d6cb57938ceaa98fce8133a6924c2f953b,Three scenarios for continual learning,http://arxiv.org/abs/1904.07734,2019-04-15,seed
+13,32,2504.10561,c0fe02247120f6cc8931fb4bb2727c5be7a8790d,Self-Controlled Dynamic Expansion Model for Continual Learning,http://arxiv.org/abs/2504.10561,2025-04-14,seed
+14,9,2006.10974,073baf6a50271598be17900f9a1121613800c661,SOLA: Continual Learning with Second-Order Loss Approximation,http://arxiv.org/abs/2006.10974,2020-06-19,seed
+15,14,2010.04003,1799eaa287c08077e4bf0b6c1f3a12d6e20bb9a2,A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix,http://arxiv.org/abs/2010.04003,2020-10-07,seed
+16,60,2107.09957,57e40b71dd64b98330eeebfaf8ec9c06b495a13f,Memorization in Deep Neural Networks: Does the Loss Function Matter?,http://arxiv.org/abs/2107.09957,2021-07-21,seed
+17,4,1810.10612,c226bd5b226390f33a5b75d5f12cd465381c5e1d,Continual Classification Learning Using Generative Models,http://arxiv.org/abs/1810.10612,2018-10-24,seed
+18,93,2102.07686,2fd4cb66bd046d6ea9d7b39759d7e8c83a4080a7,Does the Adam Optimizer Exacerbate Catastrophic Forgetting?,http://arxiv.org/abs/2102.07686,2021-02-15,seed
+19,5,2211.14177,d88b2342f0414789349e1ff8ca9c473be6d79a2f,Overcoming Catastrophic Forgetting by XAI,http://arxiv.org/abs/2211.14177,2022-11-25,seed
+20,87,2406.09384,741270fb88312d554de034019e873292a8855725,Reflecting on the State of Rehearsal-free Continual Learning with Pretrained Models,http://arxiv.org/abs/2406.09384,2024-06-13,seed
+21,24,2104.07446,764d29d5ee85502e4d486f11d9c21dadff24ec03,Rehearsal revealed: The limits and merits of revisiting samples in continual learning,http://arxiv.org/abs/2104.07446,2021-04-15,seed
+22,34,1812.02464,9718971bd0e36b32145623d4fdd566d1b3291108,Pseudo-Rehearsal: Achieving Deep Reinforcement Learning without Catastrophic Forgetting,http://arxiv.org/abs/1812.02464,2018-12-06,seed
+23,73,1906.10015,44c5bee6da2200f1c923f34860bf40fdaa561416,A Review on Neural Network Models of Schizophrenia and Autism Spectrum Disorder,http://arxiv.org/abs/1906.10015,2019-06-24,seed
+24,16,2303.09914,9e5351e215b3b7ee6ef0423ab297449c56199dfa,Rehearsal-Free Domain Continual Face Anti-Spoofing: Generalize More and Forget Less,http://arxiv.org/abs/2303.09914,2023-03-16,seed
+25,99,1906.02568,e5e33640ccf7de93b963da0a4719499d05b84b6b,Localizing Catastrophic Forgetting in Neural Networks,http://arxiv.org/abs/1906.02568,2019-06-06,seed
+26,85,2203.13167,274c9fe2b5cb9b8b312c4317cd6eb617577418c0,"Towards Exemplar-Free Continual Learning in Vision Transformers: an Account of Attention, Functional and Weight Regularization",http://arxiv.org/abs/2203.13167,2022-03-24,seed
+27,33,2304.01239,95bacceaafb6a1373819c4e74da9ac697d91a3c1,Online Distillation with Continual Learning for Cyclic Domain Shifts,http://arxiv.org/abs/2304.01239,2023-04-03,seed
+28,27,2201.09196,38ed26280d2732d7c3cfa113aa0eab42a26dc513,Learning to Predict Gradients for Semi-Supervised Continual Learning,http://arxiv.org/abs/2201.09196,2022-01-23,seed
+29,105,1312.6211,0407b605b8f55db72e2545586bfe8e946b691b70,An Empirical Investigation of Catastrophic Forgeting in Gradient-Based Neural Networks,http://arxiv.org/abs/1312.6211,2013-12-20,seed
+30,84,1905.12019,d636fec6031a18709ff238a7bbffbfcfd81282cf,Unified Probabilistic Deep Continual Learning through Generative Replay and Open Set Recognition,http://arxiv.org/abs/1905.12019,2019-05-28,seed

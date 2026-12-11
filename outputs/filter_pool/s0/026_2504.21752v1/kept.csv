@@ -1,0 +1,30 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,33,2208.09011,f352fe55fe7c795c2d904ebdd06bf91bf2593268,Interactive Proofs For Differentially Private Counting,http://arxiv.org/abs/2208.09011,2022-08-18,seed
+2,58,2104.06569,66804930897dc88a1893364bc925d038d3acb670,Preventing Manipulation Attack in Local Differential Privacy using Verifiable Randomization Mechanism,http://arxiv.org/abs/2104.06569,2021-04-14,seed
+3,21,2406.18940,973c096fbf8e383d97d3cf65baa45f8821527a7b,Efficient Verifiable Differential Privacy with Input Authenticity in the Local and Shuffle Model,http://arxiv.org/abs/2406.18940,2024-06-27,seed
+4,47,1709.05361,3f9a733ff17f080a15eab97dd26697652363d933,Synthesizing coupling proofs of differential privacy,http://arxiv.org/abs/1709.05361,2017-09-15,seed
+5,13,2409.10667,afc93ef72f3af66a05f844d21700217f6ebdae9f,Benchmarking Secure Sampling Protocols for Differential Privacy,http://arxiv.org/abs/2409.10667,2024-09-16,seed
+6,61,1803.02139,e4bafaf2af5b18a81a850fb59ad859e3270370b5,"Connecting Randomized Response, Post-Randomization, Differential Privacy and t-Closeness via Deniability and Permutation",http://arxiv.org/abs/1803.02139,2018-03-06,seed
+7,46,1911.02459,0fb1569a383d6f059e23843ead476db645268a4a,zksk: A Library for Composable Zero-Knowledge Proofs,http://arxiv.org/abs/1911.02459,2019-11-06,seed
+8,53,2202.10209,ab0027c98c798ac0eda524dfafa43c4685ce39dc,Degree-Preserving Randomized Response for Graph Neural Networks under Local Differential Privacy,http://arxiv.org/abs/2202.10209,2022-02-21,seed
+9,48,2504.12217,1e1397c202097b2ea908c800ff4b203f4118d822,zkVC: Fast Zero-Knowledge Proof for Private and Verifiable Computing,http://arxiv.org/abs/2504.12217,2025-04-16,seed
+10,67,2504.17523,522003de0e4972b6a9d6c75f251099894398111d,From Randomized Response to Randomized Index: Answering Subset Counting Queries with Local Differential Privacy,http://arxiv.org/abs/2504.17523,2025-04-24,seed
+11,3,1906.01337,74ee8202cb157089efc2697ed64419857e5029e6,SoK: Differential privacies,http://arxiv.org/abs/1906.01337,2019-06-04,seed
+12,49,2502.18535,d1bc1ebaf08519f6456686f1e4317adcf978524d,A survey of zero-knowledge proof based verifiable machine learning,http://arxiv.org/abs/2502.18535,2025-02-25,seed
+13,22,2412.16916,f1e85cd1b8cfd89bd1339638dc828adb91e2c5f4,On the Differential Privacy and Interactivity of Privacy Sandbox Reports,http://arxiv.org/abs/2412.16916,2024-12-22,seed
+14,0,0803.3946,9fe2aff7e12f4592c68581e6ee146dcd7f8eeda3,On the 'Semantics' of Differential Privacy: A Bayesian Formulation,http://arxiv.org/abs/0803.3946,2008-03-27,seed
+15,16,1212.1186,1abafbf29d5585d1c274f927fa42b46822dbada3,The optimal mechanism in differential privacy,http://arxiv.org/abs/1212.1186,2012-12-05,seed
+16,51,2310.14848,4fad1b09dfe31399034af4b352fd280e0c150ffc,Zero-Knowledge Proof-Based Verifiable Decentralized Machine Learning in Communication Network: A Comprehensive Survey,http://arxiv.org/abs/2310.14848,2023-10-23,seed
+17,50,2409.17509,b5fadca022885397032fb81526a4575bad9ca9f9,BioZero: Privacy-Preserving and Publicly Verifiable On-Chain Biometric Authentication via Homomorphic Commitments and Zero-Knowledge Proofs,http://arxiv.org/abs/2409.17509,2024-09-26,seed
+18,5,2104.01987,1059c558288a2ad0ada8d79917ae54f52cf096d5,Rejoinder: Gaussian Differential Privacy,http://arxiv.org/abs/2104.01987,2021-04-05,seed
+19,55,2203.03591,df40bb5f153f330bd097d1ccb5f56428be1345eb,Quantum Differential Privacy in the Local Model,http://arxiv.org/abs/2203.03591,2022-03-07,seed
+20,30,2109.02496,f64df599359f5c1edc2cdc966bc5645fefaba2b1,Statistical Privacy Guarantees of Machine Learning Preprocessing Techniques,http://arxiv.org/abs/2109.02496,2021-09-06,seed
+21,23,2006.05609,ef220d6910a5546c30e26c2555c8fd416d0b4b28,Learning With Differential Privacy,http://arxiv.org/abs/2006.05609,2020-06-10,seed
+22,65,1705.00831,68cf05b4efb856411549ad9802b66ec7d1cd239b,BLENDER: Enabling Local Search with a Hybrid Differential Privacy Model,http://arxiv.org/abs/1705.00831,2017-05-02,seed
+23,38,1812.02890,f54eb7340972c2095af057b237b959c9c0f3ac73,Three Tools for Practical Differential Privacy,http://arxiv.org/abs/1812.02890,2018-12-07,seed
+24,44,2307.00521,252616a21f8221f86201d2de0853f21cbc2de7ce,zkFi: Privacy-Preserving and Regulation Compliant Transactions using Zero Knowledge Proofs,http://arxiv.org/abs/2307.00521,2023-07-02,seed
+25,64,2209.15091,15c2bf60914d8a527e6c71046a38a24b03e244d4,L-SRR: Local Differential Privacy for Location-Based Services with Staircase Randomized Response,http://arxiv.org/abs/2209.15091,2022-09-29,seed
+26,59,1804.02781,90acca203bc159e985a39bb6f6f40e8ab0dffb91,An Efficient Privacy-Preserving Algorithm Based on Randomized Response in IoT-Based Smart Grid,http://arxiv.org/abs/1804.02781,2018-04-09,seed
+27,52,2502.06425,20252ba7e291653195bcf118aef0f29d58f6550c,Generating Privacy-Preserving Personalized Advice with Zero-Knowledge Proofs and LLMs,http://arxiv.org/abs/2502.06425,2025-02-10,seed
+28,43,1804.01735,0740cab766e9c3c9cb96a62120db465ea5047026,ERA: Towards privacy preservation and verifiability for online ad exchanges,http://arxiv.org/abs/1804.01735,2017-11-15,seed
+29,68,2405.01678,91dedcca295918ae68f90549b5ebe5cfc2005b9a,1-Diffractor: Efficient and Utility-Preserving Text Obfuscation Leveraging Word-Level Metric Differential Privacy,http://arxiv.org/abs/2405.01678,2024-05-02,seed

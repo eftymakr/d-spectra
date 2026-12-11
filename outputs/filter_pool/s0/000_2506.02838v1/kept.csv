@@ -1,0 +1,23 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,58,2311.17252,722755c6470265d222d01ce19188b6c377c9ee4f,Analyzing the Impact of Tax Credits on Households in Simulated Economic Systems with Learning Agents,http://arxiv.org/abs/2311.17252,2023-11-28,seed
+2,3,2006.05048,874c927fbdf12437969b3808e5bb8f6a42c7dd07,Policy-focused Agent-based Modeling using RL Behavioral Models,http://arxiv.org/abs/2006.05048,2020-06-09,seed
+3,87,1409.8528,af74b8692bd3cbaad471ffcfe584436604174563,Tax Compliance and Public Goods Provision -- An Agent-based Econophysics Approach,http://arxiv.org/abs/1409.8528,2014-09-01,seed
+4,52,2408.12038,a88ed172797708e6e00cbe8b8cd4515f29729246,Empirical Equilibria in Agent-based Economic systems with Learning agents,http://arxiv.org/abs/2408.12038,2024-08-21,seed
+5,91,2501.08573,74a28abf760f1a635a82a135b92eac3e46dd1a3a,"Effects of taxes, redistribution actions and fiscal evasion on wealth inequality: An agent-based model approach",http://arxiv.org/abs/2501.08573,2025-01-15,seed
+6,17,2007.04192,205ab015f533482439c4dc9b4f3ac31e7e5687d6,Agent-Based Modelling: An Overview with Application to Disease Dynamics,http://arxiv.org/abs/2007.04192,2020-07-08,seed
+7,64,2010.14374,786baf6a015ed9570f3d65d2dced0d2a88c83c1c,"Explainable machine learning for public policy: Use cases, gaps, and research directions",http://arxiv.org/abs/2010.14374,2020-10-27,seed
+8,35,1901.03951,d8904238fe49b34a35efada68866c130c7a38bbd,"Inequality, mobility and the financial accumulation process: a computational economic analysis",http://arxiv.org/abs/1901.03951,2019-01-11,seed
+9,56,1804.09284,eb8f4b889649098c2ecc998b6337aee004c4772a,Economic inequality and Islamic Charity: An exploratory agent-based modeling approach,http://arxiv.org/abs/1804.09284,2018-04-24,seed
+10,13,2202.13695,da047cc9287c69a58f07b13017b3888575724d52,Taxpayer deductions and the endogenous probability of tax penalisation,http://arxiv.org/abs/2202.13695,2022-02-28,seed
+11,9,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+12,60,2304.01724,a2b77a1fac49365a9226be36df36fb66e1ea136d,Adaptive parallelization of multi-agent simulations with localized dynamics,http://arxiv.org/abs/2304.01724,2023-04-04,seed
+13,14,2407.08029,0803ac7e525445c541bc0a14b77fc7cfe9cc700e,A Critical Review of Causal Reasoning Benchmarks for Large Language Models,http://arxiv.org/abs/2407.08029,2024-07-10,seed
+14,2,2504.18693,789e80522bc3ddd935ad56410b9d827068ce84d7,Technical Challenges in Maintaining Tax Prep Software with Large Language Models,http://arxiv.org/abs/2504.18693,2025-04-25,seed
+15,104,2402.11651,b156cdef9e685be5e8aa4a5ab45eb8a5b25ee167,Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents,http://arxiv.org/abs/2402.11651,2024-02-18,seed
+16,8,2405.11357,ff38dbb8adac3bbafe03a586b342e8f5915526d8,Large Language Models Lack Understanding of Character Composition of Words,http://arxiv.org/abs/2405.11357,2024-05-18,seed
+17,88,1507.06243,c00843cb73d24d9a4bfc89aaf9470d009c8a131e,A Smooth Primal-Dual Optimization Framework for Nonsmooth Composite Convex Minimization,http://arxiv.org/abs/1507.06243,2015-07-22,seed
+18,78,2304.02281,587608818c723510b7fc771da664edb977c5444a,Multilevel optimization for policy design with agent-based epidemic models,http://arxiv.org/abs/2304.02281,2023-04-05,seed
+19,7,2402.14679,a33064a26f736fbc568fa4d9b8c88e95fd97a731,Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality,http://arxiv.org/abs/2402.14679,2024-02-22,seed
+20,67,2006.01601,534354f503e736d7e9f5ab70cee61f140ad6ddce,Optimizing carbon tax for decentralized electricity markets using an agent-based model,http://arxiv.org/abs/2006.01601,2020-05-28,seed
+21,49,2002.00162,77be6a4352207a21b9918cf13de15dc8d3af3f3f,Adaptive Backstepping Control for Fractional-Order Nonlinear Systems With External Disturbance and Uncertain Parameters Using Smooth Control,http://arxiv.org/abs/2002.00162,2020-02-01,seed
+22,97,2312.12006,d6efbf247f5d59dfdcca1e699e09883e584f2555,Can ChatGPT be Your Personal Medical Assistant?,http://arxiv.org/abs/2312.12006,2023-11-21,seed

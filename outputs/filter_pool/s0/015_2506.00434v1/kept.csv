@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,19,2403.06396,e3bbe8a4807e9412e9d6cd2bfcd33e8dbc2e0e0f,A Segmentation Foundation Model for Diverse-type Tumors,http://arxiv.org/abs/2403.06396,2024-03-11,seed
+2,103,2307.15872,6d6ded2c5eab1e21a3d60c64c128ccd1a0780b3e,Cross-dimensional transfer learning in medical image segmentation with deep learning,http://arxiv.org/abs/2307.15872,2023-06-17,seed
+3,40,1803.08691,c4d6c1489833466e9c28c0678ae42a98ae8a786f,Deep learning and its application to medical image segmentation,http://arxiv.org/abs/1803.08691,2018-03-23,seed
+4,136,2109.09960,8fba2ddafba784325bf4d1fa8e53e9252e867f5c,Mutual consistency learning for semi-supervised medical image segmentation,http://arxiv.org/abs/2109.09960,2021-09-21,seed
+5,62,2303.15288,0498512543cd30a540950fedbe781b880551c9f7,Memory-Efficient 3D Denoising Diffusion Models for Medical Image Processing,http://arxiv.org/abs/2303.15288,2023-03-27,seed
+6,32,2111.12991,8e7e4cd39a222fec8a536c1fe937967091f0a025,Non Parametric Data Augmentations Improve Deep-Learning based Brain Tumor Segmentation,http://arxiv.org/abs/2111.12991,2021-11-01,seed
+7,31,2402.07008,661cffbf3f7215a196c3bfbd29bb3fcf4329fb1a,An Optimization Framework for Processing and Transfer Learning for the Brain Tumor Segmentation,http://arxiv.org/abs/2402.07008,2024-02-10,seed
+8,33,1812.11588,f20928ed7e36f83032b663eaae91be76e89c3b17,"Brainlesion: Glioma, Multiple Sclerosis, Stroke and Traumatic Brain Injuries",http://arxiv.org/abs/1812.11588,2017-09-14,seed
+9,12,2409.13229,b28c2fe4514b19c2d615135236b9949ef47b5cf6,Multiscale Encoder and Omni-Dimensional Dynamic Convolution Enrichment in nnU-Net for Brain Tumor Segmentation,http://arxiv.org/abs/2409.13229,2024-09-20,seed
+10,34,2107.05975,79896420ad94d67cb67d6e4a49bdd4e18945dfd6,Detecting when pre-trained nnU-Net models fail silently for Covid-19 lung lesion segmentation,http://arxiv.org/abs/2107.05975,2021-07-13,seed
+11,30,2410.14020,9a69008eb8b3207eb5b134162ad7f4ecd6a2909f,"Segmentation of Pediatric Brain Tumors using a Radiologically informed, Deep Learning Cascade",http://arxiv.org/abs/2410.14020,2024-10-17,seed
+12,17,2412.14100,1305b78cb3b9d8c3f09c7daccc4bd05f2e4a305f,Parameter-efficient Fine-tuning for improved Convolutional Baseline for Brain Tumor Segmentation in Sub-Saharan Africa Adult Glioma Dataset,http://arxiv.org/abs/2412.14100,2024-12-18,seed
+13,6,2009.12188,e41db48ac40fca4aa931288aee0fd1f7379c45c0,Brain Tumor Segmentation using 3D-CNNs with Uncertainty Estimation,http://arxiv.org/abs/2009.12188,2020-09-24,seed
+14,69,2304.10517,c6ac64877b2bcac2389be4d91a62dea8c6f73844,Segment Anything Model for medical image analysis: an experimental study,http://arxiv.org/abs/2304.10517,2023-04-20,seed
+15,137,2005.00966,6af3f80dfc19651187ef568880ba61a542f54010,Boundary-aware Context Neural Network for Medical Image Segmentation,http://arxiv.org/abs/2005.00966,2020-05-03,seed
+16,93,1705.03820,e0067a9c3f30aab46d9e6f8844dc36e83c85869f,Automatic Brain Tumor Detection and Segmentation Using U-Net Based Fully Convolutional Networks,http://arxiv.org/abs/1705.03820,2017-05-10,seed
+17,91,2404.05911,b0dce6a1fe6bd29f661526595a0579d5220591fd,LATUP-Net: A Lightweight 3D Attention U-Net with Parallel Convolutions for Brain Tumor Segmentation,http://arxiv.org/abs/2404.05911,2024-04-09,seed
+18,101,2408.00273,a7eee5dcd8dcded42b06f6715d8c0d46b7b3c546,UKAN-EP: enhancing U-KAN with efficient attention and pyramid aggregation for 3D multi-modal MRI brain tumor segmentation,http://arxiv.org/abs/2408.00273,2024-08-01,seed
+19,90,2407.12329,edb1e667cf868ae4cac84607c08a31b7a93debf1,Label-Efficient 3D Brain Segmentation via Complementary 2D Diffusion Models with Orthogonal Views,http://arxiv.org/abs/2407.12329,2024-07-17,seed
+20,16,2211.07876,03cf6cfab217d2b4241c592737a8fddef0eca19e,Brain Tumor Sequence Registration with Non-iterative Coarse-to-fine Networks and Dual Deep Supervision,http://arxiv.org/abs/2211.07876,2022-11-15,seed
+21,55,1704.05629,d5250bcda4b4754d724bcf60ed12318b6dafbe8e,ConvNet-Based Localization of Anatomical Structures in 3-D Medical Images,http://arxiv.org/abs/1704.05629,2017-02-23,seed
+22,68,1911.13273,ed8d8ef1d9b917428319d06b1aa5696d444d8f66,Confidence Calibration and Predictive Uncertainty Estimation for Deep Medical Image Segmentation,http://arxiv.org/abs/1911.13273,2019-11-29,seed
+23,5,2001.02040,f594987abee3e89adb3744ccd962cada246809ce,Robust Semantic Segmentation of Brain Tumor Regions from 3D MRIs,http://arxiv.org/abs/2001.02040,2019-10-17,seed
+24,9,2202.05268,493438b7ebf1b06e374e4e1d01b1343f05956589,HNF-Netv2 for Brain Tumor Segmentation using multi-modal MR Imaging,http://arxiv.org/abs/2202.05268,2022-02-10,seed
+25,108,2406.17608,4c5973091ccb3fac0e7d18ea83214b7ba94d5a4d,Test-Time Generative Augmentation for Medical Image Segmentation,http://arxiv.org/abs/2406.17608,2024-06-25,seed
+26,18,2010.13082,685aecfbececa26b3ae304383bad27b8f2a1beb5,Context Aware 3D UNet for Brain Tumor Segmentation,http://arxiv.org/abs/2010.13082,2020-10-25,seed
+27,23,1708.02757,68381ab1367c16ebd9af356de68de870b18c1f0d,Isointense infant brain MRI segmentation with a dilated convolutional neural network,http://arxiv.org/abs/1708.02757,2017-08-09,seed
+28,123,2301.07670,17796db9641fb16c8773bc93018574d601f06242,Active learning for medical image segmentation with stochastic batches,http://arxiv.org/abs/2301.07670,2023-01-18,seed
+29,129,2204.10983,9185af785258e6fad83b05134ca00d07359984f4,Federated Contrastive Learning for Volumetric Medical Image Segmentation,http://arxiv.org/abs/2204.10983,2022-04-23,seed
+30,120,1704.06040,8291a823dbbdf7ea23c71a7b9f96a415719d5633,Understanding the Mechanisms of Deep Transfer Learning for Medical Images,http://arxiv.org/abs/1704.06040,2016-10-21,seed

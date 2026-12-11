@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,64,2004.03072,f1e624001f789b6722b791b0ac19831703f54661,Characterizing and Modeling Distributed Training with Transient Cloud GPU Servers,http://arxiv.org/abs/2004.03072,2020-04-07,seed
+2,142,1909.08053,8323c591e119eb09b28b29fd6c7bc76bd889df7a,Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism,http://arxiv.org/abs/1909.08053,2019-09-17,ref
+3,67,2209.12769,c9706e8421d086348845b97f53c96f34254dfd79,Optimizing DNN Compilation for Distributed Training With Joint OP and Tensor Fusion,http://arxiv.org/abs/2209.12769,2022-09-26,seed
+4,178,2206.04615,bd1331b233e84bab7eba503abc60b31ac08e7881,Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models,http://arxiv.org/abs/2206.04615,2022-06-09,ref
+5,137,2109.01652,ff0b2681d7b05e16c46dfb71d980cc2f605907cd,Finetuned Language Models Are Zero-Shot Learners,http://arxiv.org/abs/2109.01652,2021-09-03,ref
+6,144,2009.03300,814a4f680b9ba6baba23b93499f4b48af1a27678,Measuring Massive Multitask Language Understanding,http://arxiv.org/abs/2009.03300,2020-09-07,ref
+7,120,1802.05799,e2c8726d092aea573e69f5b0a2654225883cfacf,Horovod: fast and easy distributed deep learning in TensorFlow,http://arxiv.org/abs/1802.05799,2018-02-15,ref
+8,160,1706.03292,079932bf6ff8b99c899172ba60071818f6b5dfcb,Poseidon: An Efficient Communication Architecture for Distributed Deep Learning on GPU Clusters,http://arxiv.org/abs/1706.03292,2017-06-11,ref
+9,390,1405.1167,52251567652a96e7112b947b354209c6cc58074d,Self-healing Computation,http://arxiv.org/abs/1405.1167,2014-05-05,citer
+10,455,2406.05322,f236d6f9c376dc453d7db11d15c8d9bc519adf65,Teaching-Assistant-in-the-Loop: Improving Knowledge Distillation from Imperfect Teacher Models in Low-Budget Scenarios,http://arxiv.org/abs/2406.05322,2024-06-08,citer
+11,130,2210.03629,99832586d55f540f603637e458a292406a0ed75d,ReAct: Synergizing Reasoning and Acting in Language Models,http://arxiv.org/abs/2210.03629,2022-10-06,ref
+12,15,2412.16117,24ef9c055b8d86cb2ea61d8404929f08ddf4c610,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,http://arxiv.org/abs/2412.16117,2024-12-20,seed
+13,437,2503.02875,485ac73320040449bdd224f2d89732e69c585c2d,The First Few Tokens Are All You Need: An Efficient and Effective Unsupervised Prefix Fine-Tuning Method for Reasoning Models,http://arxiv.org/abs/2503.02875,2025-03-04,citer
+14,459,2404.00560,a0f15d57cc627e5224aa439fde4e9b78cf7336e7,A Theory for Length Generalization in Learning to Reason,http://arxiv.org/abs/2404.00560,2024-03-31,ref
+15,227,2303.17580,d1120d67b700e4dfe8b39eb1e48fbdea4e1a0c43,HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face,http://arxiv.org/abs/2303.17580,,ref
+16,408,1610.01227,33c9b5d03944c5c5978a9662fbdfce5c701eab31,A Duality Result for Robust Optimization with Expectation Constraints,http://arxiv.org/abs/1610.01227,2016-10-04,citer
+17,299,2006.13838,6dfddbca08f6c72aafca09ffa9b83d58e2dab940,Advances in Asynchronous Parallel and Distributed Optimization,http://arxiv.org/abs/2006.13838,2020-06-24,ref
+18,168,2208.01066,de32da8f5c6a50a6c311e9357ba16aa7d05a1bc9,What Can Transformers Learn In-Context? A Case Study of Simple Function Classes,http://arxiv.org/abs/2208.01066,2022-08-01,ref
+19,394,,1cc2b5754787d506c48b467ccf8f6ded39d25052,Formalization and Concretization of Ordered Networks,https://www.semanticscholar.org/paper/1cc2b5754787d506c48b467ccf8f6ded39d25052,2012-12-07,citer
+20,355,2404.06209,a58112381efffe6f1b43f8b663a5d30a2ff27eef,Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models,http://arxiv.org/abs/2404.06209,2024-04-09,citer
+21,444,2410.17635,3b7409ee9784ea43eceb944b2d678b77557fd8bc,Markov Chain of Thought for Efficient Mathematical Reasoning,http://arxiv.org/abs/2410.17635,2024-10-23,citer
+22,361,2310.00367,9486179c5ab6e0cff0ef919c34080a882bb9fe9f,AutomaTikZ: Text-Guided Synthesis of Scientific Vector Graphics with TikZ,http://arxiv.org/abs/2310.00367,2023-09-30,citer
+23,104,2205.11916,e7ad08848d5d7c5c47673ffe0da06af443643bda,Large Language Models are Zero-Shot Reasoners,http://arxiv.org/abs/2205.11916,2022-05-24,ref
+24,338,2410.11055,efab0199b447384941e1d3c73d9378af33b8845f,Varying Shades of Wrong: Aligning LLMs with Wrong Answers Only,http://arxiv.org/abs/2410.11055,2024-10-14,citer
+25,14,2310.00905,72e05fac8cf01593f70c63e16385a7bf6fd0fe09,All Languages Matter: On the Multilingual Safety of Large Language Models,http://arxiv.org/abs/2310.00905,2023-10-02,seed
+26,225,,44040913380206991b1991daf1192942e038fe31,From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions,https://www.semanticscholar.org/paper/44040913380206991b1991daf1192942e038fe31,2014-02-28,ref
+27,435,2410.18819,5b1f3b1445c2e08f67e183ab4b8af4e199668bb7,From Imitation to Introspection: Probing Self-Consciousness in Language Models,http://arxiv.org/abs/2410.18819,2024-10-24,citer
+28,198,2306.02858,5d321194696f1f75cf9da045e6022b2f20ba5b9c,Video-LLaMA: An Instruction-tuned Audio-Visual Language Model for Video Understanding,http://arxiv.org/abs/2306.02858,2023-06-05,ref
+29,129,2306.02707,0244aeb7c6927e2fb0c2e668687e160a00737dbe,Orca: Progressive Learning from Complex Explanation Traces of GPT-4,http://arxiv.org/abs/2306.02707,2023-06-05,ref
+30,381,2009.05776,66ae0899a1dc4209e9030a64a76776fc57971077,Terminating cases of flooding,http://arxiv.org/abs/2009.05776,2020-09-12,citer

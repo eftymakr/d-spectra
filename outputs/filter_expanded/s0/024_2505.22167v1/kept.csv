@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,22,2411.14172,48837bd999affaf57796347279b29566cc058e1d,TaQ-DiT: Time-Aware Quantization for Diffusion Transformers,http://arxiv.org/abs/2411.14172,2024-11-21,seed
+2,358,2505.11497,70f5dcadc305a53288a42fd9586d215c0b6eabad,QVGen: Pushing the Limit of Quantized Video Generative Models,http://arxiv.org/abs/2505.11497,2025-05-16,citer
+3,40,2406.17343,7b01a39038e2f9dcd389d3271be8de47b08771fc,Q-DiT: Accurate Post-Training Quantization for Diffusion Transformers,http://arxiv.org/abs/2406.17343,2024-06-25,seed
+4,66,2407.11585,12cc7b40c22992d5f27082f38fbd997967262cca,QVD: Post-training Quantization for Video Diffusion Models,http://arxiv.org/abs/2407.11585,2024-07-16,seed
+5,4,2502.15077,196e6bd3fa6e8fbeb3857579bc14318e59602ab4,Hardware-Friendly Static Quantization Method for Video Diffusion Transformers,http://arxiv.org/abs/2502.15077,2025-02-20,seed
+6,8,2505.18663,607fe955e6db0df679fda1b64d21a7582301af1c,DVD-Quant: Data-free Video Diffusion Transformers Quantization,http://arxiv.org/abs/2505.18663,2025-05-24,seed
+7,388,2409.07756,a5208116a521333e1e752b5faf8f904b5f3a3697,DiTAS: Quantizing Diffusion Transformers via Enhanced Activation Smoothing,http://arxiv.org/abs/2409.07756,2024-09-12,ref
+8,360,2503.06564,1ddbd9b6b12da18a7b1b9e3bbab371782fd79638,TR-DQ: Time-Rotation Diffusion Quantization,http://arxiv.org/abs/2503.06564,2025-03-09,citer
+9,243,2306.02316,9eccc707103ccd8039b5e360c58c836a394da920,Temporal Dynamic Quantization for Diffusion Models,http://arxiv.org/abs/2306.02316,2023-06-04,ref
+10,174,2305.10657,936d32864240bde74f5824df3bd8343d8de08843,PTQD: Accurate Post-Training Quantization for Diffusion Models,http://arxiv.org/abs/2305.10657,2023-05-18,ref
+11,57,2502.04056,9b263bf3290b4488d30eb6d7ef6a6223d9003f05,TQ-DiT: Efficient Time-Aware Quantization for Diffusion Transformers,http://arxiv.org/abs/2502.04056,2025-02-06,seed
+12,350,2505.05215,a22bf99ce2fa242ce539a75b0d7ec96f65b97b11,Diffusion Model Quantization: A Review,http://arxiv.org/abs/2505.05215,2025-05-08,citer
+13,60,2201.01893,f110c5d656f3303e296be71564fc82a147a4b64d,Flow-Guided Sparse Transformer for Video Deblurring,http://arxiv.org/abs/2201.01893,2022-01-06,seed
+14,227,2306.00943,52b10ae66d025e99fbb602935e155f97f4f0696f,Make-Your-Video: Customized Video Generation Using Textual and Structural Guidance,http://arxiv.org/abs/2306.00943,2023-06-01,ref
+15,286,2401.09047,492bc8339d8aac442c4ec13f8c1d59e980a3af2f,VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diffusion Models,http://arxiv.org/abs/2401.09047,2024-01-17,ref
+16,132,2211.11018,94b690162ead76af6a487d6e10998ea585c035d1,MagicVideo: Efficient Video Generation With Latent Diffusion Models,http://arxiv.org/abs/2211.11018,2022-11-20,ref
+17,68,2501.05442,a8072049f9ee5da00abe30130186ad46cc9f30d1,Progressive Growing of Video Tokenizers for Temporally Compact Latent Spaces,http://arxiv.org/abs/2501.05442,2025-01-09,seed
+18,337,1703.06211,4a73a1840945e87583d89ca0216a2c449d50a4a3,Deformable Convolutional Networks,http://arxiv.org/abs/1703.06211,2017-03-17,ref
+19,320,2401.08740,1eac5d12f30697aa74d66f4026fb662c5d51bd43,SiT: Exploring Flow and Diffusion-based Generative Models with Scalable Interpolant Transformers,http://arxiv.org/abs/2401.08740,2024-01-16,ref
+20,34,2503.09942,df3c147f6984fdea0d235f602d9e1b11eca0a23a,Cosh-DiT: Co-Speech Gesture Video Synthesis via Hybrid Audio-Visual Diffusion Transformers,http://arxiv.org/abs/2503.09942,2025-03-13,seed
+21,167,2309.15103,ed4603ea341acc26cab24f41aa40524fb7779917,LaVie: High-Quality Video Generation with Cascaded Latent Diffusion Models,http://arxiv.org/abs/2309.15103,2023-09-26,ref
+22,52,2503.19881,ed68d3a973b55185a55e711b8039dd0425711402,Mask2DiT: Dual Mask-based Diffusion Transformer for Multi-Scene Long Video Generation,http://arxiv.org/abs/2503.19881,2025-03-25,seed
+23,23,2405.11473,f25aeb6e9bb6b52540d9b9f2cf7b4df1a59f85a9,FIFO-Diffusion: Generating Infinite Videos from Text without Training,http://arxiv.org/abs/2405.11473,2024-05-19,seed
+24,225,2311.10709,85b10400864187230714506412c85610c786b5c3,Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning,http://arxiv.org/abs/2311.10709,2023-11-17,ref
+25,226,2310.19512,1891c3756f870d902a0b793a1dcd5cc34c778612,VideoCrafter1: Open Diffusion Models for High-Quality Video Generation,http://arxiv.org/abs/2310.19512,2023-10-30,ref
+26,463,2402.03162,266cd6516e87580d3a4f9278c794a8896bba5cc1,Direct-a-Video: Customized Video Generation with User-Directed Camera Movement and Object Motion,http://arxiv.org/abs/2402.03162,2024-02-05,ref
+27,258,2102.00719,94b69cf199fa0b6c842e17fe5d6174a9d161c3df,Video Transformer Network,http://arxiv.org/abs/2102.00719,2021-02-01,ref
+28,24,2401.03048,e0eac8c64be3313e581c28a495bec192e7e67284,Latte: Latent Diffusion Transformer for Video Generation,http://arxiv.org/abs/2401.03048,2024-01-05,seed
+29,6,2210.02303,498ac9b2e494601d20a3d0211c16acf2b7954a54,Imagen Video: High Definition Video Generation with Diffusion Models,http://arxiv.org/abs/2210.02303,2022-10-05,seed
+30,471,2306.08707,33e7493ebe199b44620957e91f65f5b2de34df5e,VidEdit: Zero-Shot and Spatially Aware Text-Driven Video Editing,http://arxiv.org/abs/2306.08707,2023-06-14,citer

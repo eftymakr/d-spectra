@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,41,2305.01160,7a975c8ab4dc5c6ab8b8e97b75d1eb2a5bbb3250,Long-Tailed Recognition by Mutual Information Maximization between Latent Features and Ground-Truth Labels,http://arxiv.org/abs/2305.01160,2023-05-02,seed
+2,415,2312.01753,39f6b5940a1a2f22dbf8b9eda4faa27e5c5f1cb8,Long-Tail Learning with Rebalanced Contrastive Loss,http://arxiv.org/abs/2312.01753,2023-12-04,citer
+3,3,2111.13998,2121c6910b5f187fdaecf65981ed76a6a668a559,Targeted Supervised Contrastive Learning for Long-Tailed Recognition,http://arxiv.org/abs/2111.13998,2021-11-27,seed
+4,446,,c6a7194b47a0504ff934211610d1515ad6a436f3,Class-Aware Feature Perturbation for Long-Tailed Visual Recognition,https://www.semanticscholar.org/paper/c6a7194b47a0504ff934211610d1515ad6a436f3,2024-07-15,citer
+5,156,2107.12028,6900eaf98c9d35aaf2f1f8a411ca62343fe449a2,Parametric Contrastive Learning,http://arxiv.org/abs/2107.12028,2021-07-26,ref
+6,9,2403.06151,83d85f92f7f21a3bdef232da28b7f0f5d68077cd,Decoupled Contrastive Learning for Long-Tailed Recognition,http://arxiv.org/abs/2403.06151,2024-03-10,seed
+7,14,2203.11506,45a4b527e2d6b8a7355b62adec47dc70f14a66ea,Rebalanced Siamese Contrastive Mining for Long-Tailed Recognition,http://arxiv.org/abs/2203.11506,2022-03-22,seed
+8,2,2207.09052,a8d8c304e21e2c5af66d6e804ce2e649640aedf4,Balanced Contrastive Learning for Long-Tailed Visual Recognition,http://arxiv.org/abs/2207.09052,2022-06-01,seed
+9,488,2107.03758,2745cc83411af41200d73af64a8f063a3b3ed4f5,Investigate the Essence of Long-Tailed Recognition from a Unified Perspective,http://arxiv.org/abs/2107.03758,2021-07-08,citer
+10,388,,4de2921b4ddda8abaa657da7d1742ca52a430968,Adversarial Mixup-Based Contrast Learning for Data-Driven Predictive Maintenance in Long-Tailed Recognition,https://www.semanticscholar.org/paper/4de2921b4ddda8abaa657da7d1742ca52a430968,2025-05-01,citer
+11,403,2503.17024,715b5a761ed0e84000954a928519935ec35fb071,A Tale of Two Classes: Adapting Supervised Contrastive Learning to Binary Imbalanced Datasets,http://arxiv.org/abs/2503.17024,2025-03-21,citer
+12,176,2103.14267,f5fc6db18cfcd2f26fb700194bfdd07b0cfca2a5,Contrastive Learning based Hybrid Networks for Long-Tailed Image Classification,http://arxiv.org/abs/2103.14267,2021-03-26,ref
+13,504,,9a715468d022c3cf3fa87f1c72d6809f6c266444,Contrastive Learning via Variational Information Bottleneck,https://www.semanticscholar.org/paper/9a715468d022c3cf3fa87f1c72d6809f6c266444,2025-05-20,citer
+14,4,2211.11938,27ab5b5f2209089792702f78369fcca1d1526a09,Supervised Contrastive Learning on Blended Images for Long-tailed Recognition,http://arxiv.org/abs/2211.11938,2022-11-22,seed
+15,487,2204.13208,1e7ce1d80bbaaeaf785a05ceaecf6269c83938c8,ELM: Embedding and Logit Margins for Long-Tail Learning,http://arxiv.org/abs/2204.13208,2022-04-27,ref
+16,478,2501.11638,502d842b6d21785d77426ca7761511da2b2c94dc,Class Imbalance in Anomaly Detection: Learning from an Exactly Solvable Model,http://arxiv.org/abs/2501.11638,2025-01-20,citer
+17,485,,780d2ffd8361767aa937cb785c7cc47ef8555963,Towards prior gap and representation gap for long-tailed recognition,https://www.semanticscholar.org/paper/780d2ffd8361767aa937cb785c7cc47ef8555963,2022-08-01,ref
+18,479,,f7ea0a04f795a14126d2a350b4eb179df36a13b7,Semi-Discrete Optimal Transport for Long-Tailed Classification,https://www.semanticscholar.org/paper/f7ea0a04f795a14126d2a350b4eb179df36a13b7,2025-01-01,citer
+19,72,2106.05967,25cfb808b30e365b109e42d66cee7eb23393644a,Revisiting Contrastive Methods for Unsupervised Learning of Visual Representations,http://arxiv.org/abs/2106.05967,2021-06-10,seed
+20,421,2307.05322,99be3c1d262c745ee6ec3d997784468037539808,Class Instance Balanced Learning for Long-Tailed Classification,http://arxiv.org/abs/2307.05322,2023-06-01,citer
+21,424,2210.05566,8ba36b305f05245433a5f0a0aa0b4372e98195c5,The Equalization Losses: Gradient-Driven Training for Long-tailed Object Recognition,http://arxiv.org/abs/2210.05566,2022-10-11,citer
+22,473,2305.10648,7c61374019b0a268264d26ffc1d7b8cdfe7380c8,Adjusting Logit in Gaussian Form for Long-Tailed Visual Recognition,http://arxiv.org/abs/2305.10648,2023-05-18,citer
+23,418,,cdd864aaf8beecc30850b6c038af0d0766b64c17,AREA: Adaptive Reweighting via Effective Area for Long-Tailed Classification,https://www.semanticscholar.org/paper/cdd864aaf8beecc30850b6c038af0d0766b64c17,2023-10-01,ref
+24,439,2412.16540,cd9f22357c6ae1bc1b07b15283463d9a19367585,Prior2Posterior: Model Prior Correction for Long-Tailed Learning,http://arxiv.org/abs/2412.16540,2024-12-21,citer
+25,6,2306.15925,558070a76b80346049d1da3b1bd2e8a4dbf766c0,Subclass-balancing Contrastive Learning for Long-tailed Recognition,http://arxiv.org/abs/2306.15925,2023-06-28,seed
+26,219,2104.03066,6f9918ad83b2e6058acfc15ed66601879b855494,Distributional Robustness Loss for Long-tail Learning,http://arxiv.org/abs/2104.03066,2021-04-07,ref
+27,16,2406.02223,dd2ec05920810a2fc0bc48880303ee46f468a43a,SMCL: Saliency Masked Contrastive Learning for Long-Tailed Visual Recognition,http://arxiv.org/abs/2406.02223,2023-06-04,seed
+28,34,2206.01010,4b503f353ce6f4f666ae070b8743d1c4c91b0263,Long-tailed Recognition by Learning from Latent Categories,http://arxiv.org/abs/2206.01010,2022-06-02,seed
+29,11,2309.07186,3256daf6bf9340da436cdce9f4c9f2a00795d532,LCReg: Long-Tailed Image Classification with Latent Categories based Recognition,http://arxiv.org/abs/2309.07186,2023-09-01,seed
+30,19,2005.12419,af0f80583fe6ce887ed38bfed23fe83286ea51e3,Network Comparison with Interpretable Contrastive Network Representation Learning,http://arxiv.org/abs/2005.12419,2020-05-25,seed

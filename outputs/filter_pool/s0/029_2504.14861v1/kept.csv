@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,21,1911.04654,d6be0882f9af03445a1c8e06e6495079f3869713,Norm-Explicit Quantization: Improving Vector Quantization for Maximum Inner Product Search,http://arxiv.org/abs/1911.04654,2019-11-12,seed
+2,29,2503.06882,369dad02547e83be77c6a3f8f15311addba23bdc,Maximum Inner Product is Query-Scaled Nearest Neighbor,http://arxiv.org/abs/2503.06882,2025-02-01,seed
+3,0,2012.11098,bd31ad9cef4c21746591cf9273398ac4862d0362,Sublinear Maximum Inner Product Search using Concomitants of Extreme Order Statistics,http://arxiv.org/abs/2012.11098,2020-12-21,seed
+4,16,2212.07551,88318911ecde8b25f5520903e5c076ea1f089d79,Faster Maximum Inner Product Search in High Dimensions,http://arxiv.org/abs/2212.07551,2022-12-14,seed
+5,19,2309.09013,f12fe64fe811b1ebd18a35cd6928568e9fb82cea,Bridging Dense and Sparse Maximum Inner Product Search,http://arxiv.org/abs/2309.09013,2023-09-16,seed
+6,26,1509.01469,e15fdad9f7d160e11e9a313bd80ebe99952eff08,Quantization based Fast Inner Product Search,http://arxiv.org/abs/1509.01469,2015-09-04,seed
+7,13,1809.08782,5509749efa6164f9a35cfe0a344eff257cf1a520,Norm-Ranging LSH for Maximum Inner Product Search,http://arxiv.org/abs/1809.08782,2018-09-24,seed
+8,24,2301.10622,25625a129873dcb896e55c964e42f7c0f863be73,An Approximate Algorithm for Maximum Inner Product Search over Streaming Sparse Vectors,http://arxiv.org/abs/2301.10622,2023-01-25,seed
+9,27,1908.08656,1e08e475beab34edf5b0f53148d2c689ce2de4cd,Revisiting Wedge Sampling for Budgeted Maximum Inner Product Search,http://arxiv.org/abs/1908.08656,2019-08-23,seed
+10,6,2110.07131,11eaaa9c9af6ca95d82fa76be76e946e9e1465e7,Reverse Maximum Inner Product Search: How to efficiently find users who would like to buy my item?,http://arxiv.org/abs/2110.07131,2021-09-13,seed
+11,11,1507.05910,a390fccb835d3a4e0b05252e7ad706ba8f118685,Clustering is Efficient for Approximate Maximum Inner Product Search,http://arxiv.org/abs/1507.05910,2015-07-21,seed
+12,4,2104.04406,19fe888e4a1f305875bb21d44816c8066de6ae02,ProMIPS: Efficient High-Dimensional c-Approximate Maximum Inner Product Search with a Lightweight Index,http://arxiv.org/abs/2104.04406,2021-04-01,seed
+13,23,1410.5410,61a5de284be0243ff811c4ffb96c788cd9dd6999,Improved Asymmetric Locality Sensitive Hashing (ALSH) for Maximum Inner Product Search (MIPS),http://arxiv.org/abs/1410.5410,2014-10-20,seed
+14,20,2402.13858,13b4aab5432b08a84f88bb038fa2518c189420f0,Diversity-Aware k-Maximum Inner Product Search Revisited,http://arxiv.org/abs/2402.13858,2024-02-21,seed
+15,5,2405.12207,e1789e60d284dce69f5d2ad6a1209edd060c7ed4,Optimistic Query Routing in Clustering-based Approximate Maximum Inner Product Search,http://arxiv.org/abs/2405.12207,2024-05-20,seed
+16,9,1610.03317,965b0591e4f63ec9841b6e0a95303e8189e792e6,A Greedy Approach for Budgeted Maximum Inner Product Search,http://arxiv.org/abs/1610.03317,2016-10-11,seed
+17,33,2310.20419,de39315b3058d0fbdda788f4f327e79080ccad8e,Relative NN-Descent: A Fast Index Construction for Graph-Based Approximate Nearest Neighbor Search,http://arxiv.org/abs/2310.20419,2023-10-26,seed
+18,12,1812.06360,0fc13cc36357176f5fa7565327cd6e1be53d49e6,A Bandit Approach to Maximum Inner Product Search,http://arxiv.org/abs/1812.06360,2018-12-15,seed
+19,82,1912.10759,8ada97f246004426d65be8b7b3c0fd5f0fb615fd,A rigidity result for metric measure spaces with Euclidean heat kernel,http://arxiv.org/abs/1912.10759,2019-12-23,seed
+20,68,1602.08426,670a166d0c1fd55bde18d6ad56c6551bbcf33cd4,A Union of Euclidean Metric Spaces is Euclidean,http://arxiv.org/abs/1602.08426,2016-02-26,seed
+21,1,1706.01449,29c25ccd23c414a47f19c18b0b2ab4e946c42d6a,SimDex: Exploiting Model Similarity in Exact Matrix Factorization Recommendations,http://arxiv.org/abs/1706.01449,2017-06-05,seed
+22,103,0902.1332,220a8ece1ae2b236dbe7813e2b5a6d412e71dd5b,Coarse Equivalences of Euclidean Buildings,http://arxiv.org/abs/0902.1332,2009-02-08,seed
+23,28,2009.13836,8543623c8b76b75e0d6ace0110e3dd15c454946d,SIR: Similar Image Retrieval for Product Search in E-Commerce,http://arxiv.org/abs/2009.13836,2020-09-29,seed
+24,7,2410.18987,e5f7ec0af15e8fc2fb7c19b5a3af06a97e3bcc6a,Point Cloud Synthesis Using Inner Product Transforms,http://arxiv.org/abs/2410.18987,2024-10-09,seed
+25,489,1408.1422,,"The Galois Complexity of Graph Drawing: Why Numerical Solutions are Ubiquitous for Force-Directed, Spectral, and Circle Packing Drawings",http://arxiv.org/abs/1408.1422,2014-08-06,seed
+26,35,2006.07954,c3b36d8af4d0fdc6af63200b45d1b07546256374,An efficient algorithm for three-component key index construction,http://arxiv.org/abs/2006.07954,2019-03-01,seed
+27,91,1802.02069,99ae611167b784b90f2683c41f3618dd0c11c554,Differentiation of Measures in Metric Spaces,http://arxiv.org/abs/1802.02069,2018-02-06,seed
+28,53,1901.00899,12aa6f116b539fc1dc31ae3eda57e3fd3c743fea,Recursion Relations for Chromatic Coefficients for Graphs and Hypergraphs,http://arxiv.org/abs/1901.00899,2019-01-03,seed
+29,58,1708.08778,fd5bb9ea2282109f7f8b9a80c3be0d632cdb2c05,Aligned Drawings of Planar Graphs,http://arxiv.org/abs/1708.08778,2017-08-29,seed
+30,75,1301.6013,57271e0dcb9ec21a2ae7fd5a08c64fa3210d802e,Dimension Distortion by Sobolev Mappings in Foliated Metric Spaces,http://arxiv.org/abs/1301.6013,2013-01-25,seed

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,385,,5d2b69b7ba59017fbf7fed60ffe85165b3207e57,Angular Deviation Diffuser: A Transformer-Based Diffusion Model for Efficient Protein Conformational Ensemble Generation,https://www.semanticscholar.org/paper/5d2b69b7ba59017fbf7fed60ffe85165b3207e57,2025-03-08,citer
+2,251,,1446b534858fc3fc6d9406920450b5c3ca87ee13,Predicting equilibrium distributions for molecular systems with deep learning,https://www.semanticscholar.org/paper/1446b534858fc3fc6d9406920450b5c3ca87ee13,2024-05-01,ref
+3,445,,c7c22781ba155b04f7350d3b5be07dbfbfbabb1d,Modeling Boltzmann-weighted structural ensembles of proteins using artificial intelligence–based methods,https://www.semanticscholar.org/paper/c7c22781ba155b04f7350d3b5be07dbfbfbabb1d,2025-02-08,citer
+4,29,2403.14088,2516bb58657965236cab56e71a98b9fa7ffc886d,Protein Conformation Generation via Force-Guided SE(3) Diffusion Models,http://arxiv.org/abs/2403.14088,2024-03-21,seed
+5,384,,bcf4f0cd55f0888b80c2bf7d47969aa34b222a99,Deep generative modeling of temperature-dependent structural ensembles of proteins,https://www.semanticscholar.org/paper/bcf4f0cd55f0888b80c2bf7d47969aa34b222a99,2025-03-13,citer
+6,463,,35264fd2173da3bc5e64c30ae9d5662dbe0d57d2,Finding the needle in the haystack: towards solving the protein-folding problem computationally,https://www.semanticscholar.org/paper/35264fd2173da3bc5e64c30ae9d5662dbe0d57d2,2017-10-04,citer
+7,467,,ca9fc7f85b40405716fb952c8ca415d21974ca82,Accurate Conformation Sampling via Protein Structural Diffusion,https://www.semanticscholar.org/paper/ca9fc7f85b40405716fb952c8ca415d21974ca82,2024-09-07,citer
+8,394,,2f328f1c2c7ef798cc9f8540c56bfa940d97ceed,Diffusion models in protein structure and docking,https://www.semanticscholar.org/paper/2f328f1c2c7ef798cc9f8540c56bfa940d97ceed,2024-03-01,citer
+9,192,2306.05445,a078463c48fc988e0d9b24b219804179f25fb254,Towards Predicting Equilibrium Distributions for Molecular Systems with Deep Learning,http://arxiv.org/abs/2306.05445,2023-06-08,ref
+10,31,2410.18403,86637c5e96d397b6e81211027712167c7cfbf04f,Structure Language Models for Protein Conformation Generation,http://arxiv.org/abs/2410.18403,2024-10-24,seed
+11,356,,f2fd3a32a29723464bf3777d59dbc70bb1aa00c2,Conditional Diffusion with Locality-Aware Modal Alignment for Generating Diverse Protein Conformational Ensembles,https://www.semanticscholar.org/paper/f2fd3a32a29723464bf3777d59dbc70bb1aa00c2,2025-02-27,citer
+12,252,2402.04845,8136c9a5915cee9bf332e0969719dd4884f7c673,AlphaFold Meets Flow Matching for Generating Protein Ensembles,http://arxiv.org/abs/2402.04845,2024-02-07,ref
+13,164,,74d37f4ad2c017067c4da89059be1eee823b5da9,Impact of protein conformational diversity on AlphaFold predictions,https://www.semanticscholar.org/paper/74d37f4ad2c017067c4da89059be1eee823b5da9,2021-10-28,ref
+14,160,,21a4afa74caf78e28880b7fe4c30a09a5f9c14e3,Direct generation of protein conformational ensembles via machine learning,https://www.semanticscholar.org/paper/21a4afa74caf78e28880b7fe4c30a09a5f9c14e3,2022-06-19,ref
+15,387,,43389c0e79b5db0b210bef998f867910db9d8d44,Deep learning of protein energy landscape and conformational dynamics from experimental structures in PDB,https://www.semanticscholar.org/paper/43389c0e79b5db0b210bef998f867910db9d8d44,2024-06-27,citer
+16,16,2402.10433,a1625eaec70f1efce37a4d0c251e8e5df4cfadeb,Fusing Neural and Physical: Augment Protein Conformation Sampling with Tractable Simulations,http://arxiv.org/abs/2402.10433,2024-02-16,seed
+17,4,2004.13167,248b58b3d024158607002ef483df7a8701b5a8fb,Energy-based models for atomic-resolution protein conformations,http://arxiv.org/abs/2004.13167,2020-04-27,seed
+18,25,2505.17478,8854d51b01a85685fab9e2fde036d53badcbdfee,Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression,http://arxiv.org/abs/2505.17478,2025-05-23,seed
+19,386,2408.15126,8594c1a438019cee57a7065edb888c62c759afb8,Force-Guided Bridge Matching for Full-Atom Time-Coarsened Dynamics of Peptides,http://arxiv.org/abs/2408.15126,2024-08-27,citer
+20,444,,d296949a4bf9c5548bf43ad95c413f88deb47469,AF2χ: Predicting protein side-chain rotamer distributions with AlphaFold2,https://www.semanticscholar.org/paper/d296949a4bf9c5548bf43ad95c413f88deb47469,2025-04-17,citer
+21,143,,2eb1ed9d4baf548391d8220c0a8a3d0be79845ed,Boltzmann generators: Sampling equilibrium states of many-body systems with deep learning,https://www.semanticscholar.org/paper/2eb1ed9d4baf548391d8220c0a8a3d0be79845ed,2019-09-05,ref
+22,8,2306.03117,122a1743b8481874cbab7238ccd6fd7bbea6ebc0,Str2Str: A Score-based Framework for Zero-shot Protein Conformation Sampling,http://arxiv.org/abs/2306.03117,2023-06-05,seed
+23,338,,8fa4f6b5232868c2e400670716540f6877068439,Scalable emulation of protein equilibrium ensembles with generative deep learning,https://www.semanticscholar.org/paper/8fa4f6b5232868c2e400670716540f6877068439,2025-02-25,ref
+24,459,2503.14569,d43b460d944abde4b8a4e6d9f950b1ae61751bed,Potential Score Matching: Debiasing Molecular Structure Sampling with Potential Energy Guidance,http://arxiv.org/abs/2503.14569,2025-03-18,citer
+25,236,2203.11167,c0973d2499f20fb55a08ebddacb0492a9265628a,Flow-Matching: Efficient Coarse-Graining of Molecular Dynamics without Forces.,http://arxiv.org/abs/2203.11167,2022-03-21,ref
+26,138,,ff9b84297f16760472c791456befb31ff1d224ef,Sampling alternative conformational states of transporters and receptors with AlphaFold2,https://www.semanticscholar.org/paper/ff9b84297f16760472c791456befb31ff1d224ef,2022-03-03,ref
+27,360,2503.03989,13d8054b93c45d6858f27d10171e6e3506bb1a15,Integrating Protein Dynamics into Structure-Based Drug Design via Full-Atom Stochastic Flows,http://arxiv.org/abs/2503.03989,2025-03-06,citer
+28,364,2406.04239,9a804e863cee2db54653283e284bce4c7eff3237,Solving Inverse Problems in Protein Space Using Diffusion-Based Priors,http://arxiv.org/abs/2406.04239,2024-06-06,citer
+29,161,2302.00600,90e7dfe131b21c12c2998ec0b87010ac6eb4d337,Two for One: Diffusion Models and Force Fields for Coarse-Grained Molecular Dynamics,http://arxiv.org/abs/2302.00600,2023-02-01,ref
+30,461,2406.05832,6207695cb4114bcf07f4933b6ef3d61beb1da0fe,Improving Antibody Design with Force-Guided Sampling in Diffusion Models,http://arxiv.org/abs/2406.05832,2024-06-09,citer

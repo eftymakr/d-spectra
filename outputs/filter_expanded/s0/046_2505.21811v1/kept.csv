@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,364,,27670ed18e96550c674e022e284fc5356a7458c2,Proxy-Aware Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/27670ed18e96550c674e022e284fc5356a7458c2,2023-06-18,ref
+2,384,2407.11245,72d35cc6a6489d7ec661e3f9c73befa28fe91d68,Pacer and Runner: Cooperative Learning Framework between Single- and Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2407.11245,2024-07-10,ref
+3,9,2304.03891,4ef2669f17aa5126561fa57f1e8be8739d925969,Contrastive Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2304.03891,2022-10-17,seed
+4,42,2410.13588,c5f27c46582e77f090b2856478f7aba306131e52,Cross-Domain Sequential Recommendation via Neural Process,http://arxiv.org/abs/2410.13588,2024-10-17,seed
+5,382,,10715bc315c7c1075b5bf35e603fc08aaf5dff36,Contrastive cross-domain sequential recommendation with attention-aware mechanism,https://www.semanticscholar.org/paper/10715bc315c7c1075b5bf35e603fc08aaf5dff36,2025-04-22,citer
+6,452,,73b219f3c0ae43460267ba57eeeb4e5934bc1a6f,Contrastive Multi-view Interest Learning for Cross-domain Sequential Recommendation,https://www.semanticscholar.org/paper/73b219f3c0ae43460267ba57eeeb4e5934bc1a6f,2023-11-09,ref
+7,4,2012.00485,a6b9eed2d721705977a8cc137aa665a31249ec3e,Mixed Information Flow for Cross-domain Sequential Recommendations,http://arxiv.org/abs/2012.00485,2020-12-01,seed
+8,391,,1e2d7089ca778d34db6871fb68ab89b96e2fd5f1,A Multi-view Graph Contrastive Learning Framework for Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/1e2d7089ca778d34db6871fb68ab89b96e2fd5f1,2024-09-13,citer
+9,432,,b3097b5a7072ba3a3a12236c836f966ce558127f,Recognizing Semantics-Consistent Subsequences for Sequential Recommendation,https://www.semanticscholar.org/paper/b3097b5a7072ba3a3a12236c836f966ce558127f,2023-12-17,citer
+10,385,,756e3e6c0956d1daa19367eb13115151b20eeb7f,Multi-Domain Sequential Recommendation via Domain Space Learning,https://www.semanticscholar.org/paper/756e3e6c0956d1daa19367eb13115151b20eeb7f,2024-07-10,citer
+11,428,2406.02048,141e7d48992592081339731996c8bc7d6b93b12b,Your Causal Self-Attentive Recommender Hosts a Lonely Neighborhood,http://arxiv.org/abs/2406.02048,2024-06-04,citer
+12,356,,4124740c5376b23d87a1d539051b3f350aeb4326,Hierarchical Gating Network for Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/4124740c5376b23d87a1d539051b3f350aeb4326,2025-03-03,citer
+13,97,1810.04650,2b0d7e51efd004fe3847f54863540c79312f3546,Multi-Task Learning as Multi-Objective Optimization,http://arxiv.org/abs/1810.04650,2018-10-10,seed
+14,360,2405.20710,2f4343d9c84f2106585e322795dd5548728d6341,i2VAE: Interest Information Augmentation with Variational Regularizers for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2405.20710,2024-05-31,citer
+15,14,2502.15694,dddd245b6b421b2a98c4ba0dec7275006f625c7f,Image Fusion for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2502.15694,2024-12-31,seed
+16,13,1910.02448,411bae78bc9f4f26604f58e2fddd0f5aad38d95c,Parallel Split-Join Networks for Shared Account Cross-Domain Sequential Recommendations,http://arxiv.org/abs/1910.02448,2019-10-06,seed
+17,441,2207.07483,7bee1fd8f10d37aefca0e5a94ae8611090e107f3,A Systematic Review and Replicability Study of BERT4Rec for Sequential Recommendation,http://arxiv.org/abs/2207.07483,2022-07-15,citer
+18,332,,6dd0605f7de7581c69b4acf0ab78000748a09f3e,Cross-Domain Attentive Sequential Recommendations based on General and Current User Preferences (CD-ASR),https://www.semanticscholar.org/paper/6dd0605f7de7581c69b4acf0ab78000748a09f3e,2021-12-14,ref
+19,104,1904.06690,690edf44e8739fd80bdfb76f40c9a4a222f3bba8,BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer,http://arxiv.org/abs/1904.06690,2019-04-14,ref
+20,362,2310.14304,71aa4204cc7ce745cbe0073ea78a1d197132596a,One Model for All: Large Language Models Are Domain-Agnostic Recommendation Systems,http://arxiv.org/abs/2310.14304,2023-10-22,citer
+21,249,,24a473700894dbfab0bfd9dc3d542acfeef66bca,Cross-Domain Recommendation via Preference Propagation GraphNet,https://www.semanticscholar.org/paper/24a473700894dbfab0bfd9dc3d542acfeef66bca,2019-11-03,ref
+22,351,,fb369a92e2107b88000eb3511081e5a5c981281e,Heterogeneous Graph Transfer Learning for Category-aware Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/fb369a92e2107b88000eb3511081e5a5c981281e,2025-04-22,citer
+23,358,,7768e63d08be5df8ad7295b271d6bb11bc801cc4,MIBR: Bridging Domains through Diverse Interests for Cross-Domain Sequential Recommendation,https://www.semanticscholar.org/paper/7768e63d08be5df8ad7295b271d6bb11bc801cc4,2024-12-15,citer
+24,380,2309.07602,a4b799b5c739a2ea76ee1a33994af1ad5ac47fdd,Turning Dross Into Gold Loss: is BERT4Rec really better than SASRec?,http://arxiv.org/abs/2309.07602,2023-09-14,citer
+25,138,2111.10093,9bc3f849240dfd823aff42cf3a23c445de3d8a53,RecGURU: Adversarial Learning of Generalized User Representations for Cross-Domain Recommendation,http://arxiv.org/abs/2111.10093,2021-11-19,ref
+26,17,2302.03221,9af261825fa149a917a6e3b01d3065529acf7052,Towards Lightweight Cross-domain Sequential Recommendation via External Attention-enhanced Graph Convolution Network,http://arxiv.org/abs/2302.03221,2023-02-07,seed
+27,19,2408.08209,bed6c75735cb1899a1e5d027cc0d27f6ea70bbff,Modeling Domain and Feedback Transitions for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2408.08209,2024-08-15,seed
+28,463,2405.03562,ed3993207bbef268add936e6be222997f01441d8,ID-centric Pre-training for Recommendation,http://arxiv.org/abs/2405.03562,2024-05-06,citer
+29,20,2410.21048,2f834ef84885ea64c9eb43a5ad5a0b482074557b,Pay Attention to Attention for Sequential Recommendation,http://arxiv.org/abs/2410.21048,2024-10-08,seed
+30,424,2301.00979,6fa9f4edb7a512656f554ceb1e212bcc212125a3,Improving Sequential Recommendation Models with an Enhanced Loss Function,http://arxiv.org/abs/2301.00979,2023-01-03,citer

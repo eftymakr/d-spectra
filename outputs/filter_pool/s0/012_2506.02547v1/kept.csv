@@ -1,0 +1,18 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,61,2112.09898,ca293ff85ab714e7331de97205944a63944a6098,Does Explainable Machine Learning Uncover the Black Box in Vision Applications?,http://arxiv.org/abs/2112.09898,2021-12-01,seed
+2,57,1904.11578,fcdee7026cbaa2c4c26f7aad81649c2192b9e101,"Asynchronous ""Events"" are Better For Motion Estimation",http://arxiv.org/abs/1904.11578,2019-04-24,seed
+3,33,2505.11282,c0ba0c175aa380b8e2ba89d6721e8c9c62e0a0ee,Mtevent: a Multi-Task Event Camera Dataset for 6D Pose Estimation and Moving Object Detection,http://arxiv.org/abs/2505.11282,2025-05-16,seed
+4,29,2504.10984,d4fc577e3a4c5442ba401eebd9ed02469aaf1922,Seeing like a Cephalopod: Colour Vision with a Monochrome Event Camera,http://arxiv.org/abs/2504.10984,2025-04-15,seed
+5,55,2209.08597,e25e2fbfec243e66e020533499bedff1b607a613,ASAP: Adaptive Scheme for Asynchronous Processing of Event-based Vision Algorithms,http://arxiv.org/abs/2209.08597,2022-09-18,seed
+6,26,0806.1100,f5f52067988085e1cf6ea62684498910b91617ae,Design Patterns for Complex Event Processing,http://arxiv.org/abs/0806.1100,2008-06-06,seed
+7,45,2003.09148,8e2177ce972b2ec27a16b4d53c76c72375c2cf6c,Event-based Asynchronous Sparse Convolutional Networks,http://arxiv.org/abs/2003.09148,2020-03-20,seed
+8,39,1906.08850,9719a721e4bf4dd06d0485896d53f58ec164de16,Pushing the Limits of Importance Sampling through Iterative Moment Matching,http://arxiv.org/abs/1906.08850,2019-06-20,seed
+9,56,2504.09960,8375e076c154499825947e7b1f7aa4639ccc5aa9,Dual-Path Enhancements in Event-Based Eye Tracking: Augmented Robustness and Adaptive Temporal Modeling,http://arxiv.org/abs/2504.09960,2025-04-14,seed
+10,53,1904.08298,a23fbf6e7c224e696662b948163cb27e52188356,Events-To-Video: Bringing Modern Computer Vision to Event Cameras,http://arxiv.org/abs/1904.08298,2019-04-17,seed
+11,68,2006.07722,7378e4cfd219518789980059b5aaeb0442484a18,V2E: From video frames to realistic DVS event camera streams,http://arxiv.org/abs/2006.07722,2020-06-13,seed
+12,73,2301.06617,c6c872176d6808a62f3d6549a2c2a45532b08ccd,ClassBases at the CASE-2022 Multilingual Protest Event Detection Task: Multilingual Protest News Detection and Automatically Replicating Manually Created Event Datasets,http://arxiv.org/abs/2301.06617,2023-01-16,seed
+13,4,2504.12515,6642603581fca8e457930a521d82ccff26629ad1,Event Quality Score (EQS): Assessing the Realism of Simulated Event Camera Streams via Distances in Latent Space,http://arxiv.org/abs/2504.12515,2025-04-16,seed
+14,48,1709.02091,c246dfa3d91102c1cb86907c37a540c952dc5528,Asynchronous COMID: the theoretic basis for transmitted data sparsification tricks on Parameter Server,http://arxiv.org/abs/1709.02091,2017-09-07,seed
+15,67,2503.23725,71fc9f936aed69b476a6645dea2a4171bd364c1e,Exploring Temporal Dynamics in Event-Based Eye Tracker,http://arxiv.org/abs/2503.23725,2025-03-31,seed
+16,64,2310.19731,70a49c4785c7a0b93ed06f6e93f4e8463758b4f7,ViR: Towards Efficient Vision Retention Backbones,http://arxiv.org/abs/2310.19731,2023-10-30,seed
+17,74,2306.10354,454850fcb311faf1de3f4028a312cfeb781857b4,LLMVA-GEBC: Large Language Model with Video Adapter for Generic Event Boundary Captioning,http://arxiv.org/abs/2306.10354,2023-06-17,seed

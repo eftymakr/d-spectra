@@ -1,0 +1,27 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,60,2505.10518,bc8f65e37416af8bbbf87d6af88b1267d4c7321f,Multi-Token Prediction Needs Registers,http://arxiv.org/abs/2505.10518,2025-05-15,seed
+2,51,2405.00888,46b8e95c97d04ac3ddb782cf9a6421a45470fd59,DynaMo: Accelerating Language Model Inference with Dynamic Multi-Token Sampling,http://arxiv.org/abs/2405.00888,2024-05-01,seed
+3,29,2003.04960,e102cd42c402026a3862d2e60a75eed7c78860a2,Curriculum Learning for Reinforcement Learning Domains: A Framework and Survey,http://arxiv.org/abs/2003.04960,2020-03-10,seed
+4,19,2204.14146,fd7c3c8fbe8cf88bd967ead02738b43081e306a7,Training Language Models with Language Feedback,http://arxiv.org/abs/2204.14146,2022-04-29,seed
+5,44,2402.15010,ad9f223ce6ee93ec5042492583ae9ab913ff020c,How Important Is Tokenization in French Medical Masked Language Models?,http://arxiv.org/abs/2402.15010,2024-02-22,seed
+6,4,2410.12096,c6430bc50f8cc2d0a29d18d72f408a93ec53452f,Bridging Large Language Models and Graph Structure Learning Models for Robust Representation Learning,http://arxiv.org/abs/2410.12096,2024-10-15,seed
+7,0,2311.04589,59d716b442ab760a78f58de6748c0fa1d507bfc1,TEAL: Tokenize and Embed ALL for Multi-modal Large Language Models,http://arxiv.org/abs/2311.04589,2023-11-08,seed
+8,33,1806.03256,cd25d830ec3b7b31231e61607ee4c760f22c20c7,Incorporating Features Learned by an Enhanced Deep Knowledge Tracing Model for STEM/Non-STEM Job Prediction,http://arxiv.org/abs/1806.03256,2018-06-06,seed
+9,50,2409.06857,e79981c91c1ac40d747377b4af7409793d8e7350,What is the Role of Small Models in the LLM Era: A Survey,http://arxiv.org/abs/2409.06857,2024-09-10,seed
+10,34,2408.14964,570cd544049580503d704baadc097ccd34c1b32f,Cross-Modal Learning for Chemistry Property Prediction: Large Language Models Meet Graph Machine Learning,http://arxiv.org/abs/2408.14964,2024-08-27,seed
+11,49,2008.11869,59c0076b3d814588e320820b95563965733d1875,AMBERT: A Pre-trained Language Model with Multi-Grained Tokenization,http://arxiv.org/abs/2008.11869,2020-08-27,seed
+12,41,2410.18160,3307a0abe669692a717aa91c68b8d68494e02c35,Future Token Prediction - Causal Language Modelling with Per-Token Semantic State Vector for Multi-Token Prediction,http://arxiv.org/abs/2410.18160,2024-10-23,seed
+13,11,2404.19737,b9c289f141c54ab465a885fb7be7936d98e8c853,Better & Faster Large Language Models via Multi-token Prediction,http://arxiv.org/abs/2404.19737,2024-04-30,seed
+14,38,2505.08588,374c3a93ddaba59015a521d04c9f9827844cb157,Small but Significant: On the Promise of Small Language Models for Accessible AIED,http://arxiv.org/abs/2505.08588,2025-05-13,seed
+15,2,2402.05808,7d6168fbd3ed72f9098573007f4b8c2ec9e576b9,Training Large Language Models for Reasoning through Reverse Curriculum Reinforcement Learning,http://arxiv.org/abs/2402.05808,2024-02-08,seed
+16,54,2408.13040,c62ec2d7020f1028c5eefde3d27e2fff0722a600,SpeechPrompt: Prompting Speech Language Models for Speech Processing Tasks,http://arxiv.org/abs/2408.13040,2024-08-23,seed
+17,14,1901.11478,1e658c39cf8695c3363457903f5bc898231611dd,An Optimization Framework for Task Sequencing in Curriculum Learning,http://arxiv.org/abs/1901.11478,2019-01-31,seed
+18,37,2412.11553,bddfbe42681d37a1101b5b59651ba3b596048143,Training Strategies for Isolated Sign Language Recognition,http://arxiv.org/abs/2412.11553,2024-12-16,seed
+19,26,2304.12877,8f160848f3c296a8c106512fb6f534bbeea5dd5b,Proximal Curriculum for Reinforcement Learning Agents,http://arxiv.org/abs/2304.12877,2023-04-25,seed
+20,61,2408.00690,5f3b5ea06487f1936724b82a1c671adc82aeb9fa,Improving Text Embeddings for Smaller Language Models Using Contrastive Fine-tuning,http://arxiv.org/abs/2408.00690,2024-08-01,seed
+21,17,1807.08135,e75a281a0ea21fe18a44fa74c567d48e2723f59f,Integrating Feature and Image Pyramid: A Lung Nodule Detector Learned in Curriculum Fashion,http://arxiv.org/abs/1807.08135,2018-07-21,seed
+22,70,2402.14679,a33064a26f736fbc568fa4d9b8c88e95fd97a731,Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality,http://arxiv.org/abs/2402.14679,2024-02-22,seed
+23,25,2412.16117,24ef9c055b8d86cb2ea61d8404929f08ddf4c610,PruneVid: Visual Token Pruning for Efficient Video Large Language Models,http://arxiv.org/abs/2412.16117,2024-12-20,seed
+24,67,1501.03191,0c24c9daa4770ddd164fc62b9241c3188fd21207,Annotating Cognates and Etymological Origin in Turkic Languages,http://arxiv.org/abs/1501.03191,2012-05-01,seed
+25,16,2007.01135,8326683ff03071aa044d2367015bb085769fad2b,Student-Teacher Curriculum Learning via Reinforcement Learning: Predicting Hospital Inpatient Admission Location,http://arxiv.org/abs/2007.01135,2020-07-01,seed
+26,47,2312.05434,63b1b40781faf00a0d948bba653e0be02895e587,Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models,http://arxiv.org/abs/2312.05434,2023-12-09,seed

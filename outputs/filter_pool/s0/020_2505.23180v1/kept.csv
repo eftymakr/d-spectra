@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,32,2107.11007,b25a0fb5bebcca7e42ea5fdca07f4baa6fc7c581,Dynamic proximal unrolling network for compressive imaging,http://arxiv.org/abs/2107.11007,2021-07-23,seed
+2,46,2310.16869,fbba0348c363f99c9e64fdef1b4516df671260a6,Single-pixel imaging based on deep learning,http://arxiv.org/abs/2310.16869,2023-10-25,seed
+3,50,2502.11749,26a4459f57078385649f52737634c28486085edd,JotlasNet: Joint Tensor Low-Rank and Attention-based Sparse Unrolling Network for Accelerating Dynamic MRI,http://arxiv.org/abs/2502.11749,2025-01-01,seed
+4,107,2201.11945,b518ff4bf3de8093641f325831c342e1feff5f77,Learning Proximal Operators to Discover Multiple Optima,http://arxiv.org/abs/2201.11945,2022-01-28,seed
+5,41,2207.00698,1f70e4e0a784a3451ea019e97bda6395323783c2,Uncertainty Quantification for Deep Unrolling-Based Computational Imaging,http://arxiv.org/abs/2207.00698,2022-07-02,seed
+6,7,2211.16881,ba9fd2bb2f3e33e842dcd554099142a25c926e53,Generalized Deep Learning-based Proximal Gradient Descent for MR Reconstruction,http://arxiv.org/abs/2211.16881,2022-11-30,seed
+7,44,2402.12872,54c165d9977a67c917954a7fa2f394b18a3061b9,"Deep, Convergent, Unrolled Half-Quadratic Splitting for Image Deconvolution",http://arxiv.org/abs/2402.12872,2024-02-20,seed
+8,45,1706.08383,a6659dc4addf42753193cd04737b72776129860b,Hadamard single-pixel imaging versus Fourier single-pixel imaging.,http://arxiv.org/abs/1706.08383,2017-06-26,seed
+9,76,2206.00775,5cb6f4dc2bd534dce1f993c61214388a7c55e19f,Adaptive Local Neighborhood-Based Neural Networks for MR Image Reconstruction From Undersampled Data,http://arxiv.org/abs/2206.00775,2022-06-01,seed
+10,67,2109.14025,94f2d22e738ea96140ac2a98919597641f687f09,"Deep Unrolled Recovery in Sparse Biological Imaging: Achieving fast, accurate results",http://arxiv.org/abs/2109.14025,2021-09-28,seed
+11,19,1711.07653,5473018954a8ded2f22675f37fb0d82e0ffae9b0,Proximal Alternating Direction Network: A Globally Converged Deep Unrolling Framework,http://arxiv.org/abs/1711.07653,2017-11-21,seed
+12,24,2203.11156,6b05a45fdd0a52a70db3a657c5baac9864256f73,Operator Sketching for Deep Unrolling Networks,http://arxiv.org/abs/2203.11156,2022-03-21,seed
+13,72,1912.10557,4f71dc75896529d8653d8ef0ccc72bcce2c80e18,"Algorithm Unrolling: Interpretable, Efficient Deep Learning for Signal and Image Processing",http://arxiv.org/abs/1912.10557,2019-12-22,seed
+14,54,2410.02423,48c3394e0d7cbdd1e66d07d41ea6f89cc2b7b315,PnP-Flow: Plug-and-Play Image Restoration with Flow Matching,http://arxiv.org/abs/2410.02423,2024-10-03,seed
+15,5,2402.12971,541b946fb557358f273cb6229e06c89421f3a6a5,Differentiability in Unrolled Training of Neural Physics Simulators on Transient Dynamics,http://arxiv.org/abs/2402.12971,2024-02-20,seed
+16,114,1210.0184,0433d686bae7b58f7c1e67a547461b96c683c837,Signature and spectral flow of $J$-unitary $S^1$-Fredholm operators,http://arxiv.org/abs/1210.0184,2012-09-30,seed
+17,57,1703.02928,c96d61831e5f2e5ecf7160fe539ec83c871779c8,Preface: Focus on imaging methods in granular physics.,http://arxiv.org/abs/1703.02928,2017-03-07,seed
+18,96,1804.08934,f0a36cbe6860442ab8ae5ca56bbb4892d56ba006,A Toeplitz-like operator with rational symbol having poles on the unit circle I: Fredholm properties,http://arxiv.org/abs/1804.08934,2018-04-24,seed
+19,89,1912.03905,b29a82bf55fcb451c148eb6e0dadf4e3569c4f8f,ChainerRL: A Deep Reinforcement Learning Library,http://arxiv.org/abs/1912.03905,2019-12-09,seed
+20,56,2108.01666,6f917107a20692a5d9a8315c2e355dd154fc6871,Complementary Fourier Single-Pixel Imaging,http://arxiv.org/abs/2108.01666,2021-08-02,seed
+21,14,2011.03712,6ddd6b363bfece7a508c3751a0f012592bd04bdb,DeepCFL: Deep Contextual Features Learning from a Single Image,http://arxiv.org/abs/2011.03712,2020-11-07,seed
+22,53,1710.08317,00e3f3761bd30be22359dbdd21409c7793a1119b,Mask Responses for Single-Pixel Terahertz Imaging,http://arxiv.org/abs/1710.08317,2017-10-23,seed
+23,49,1312.4291,08c0bb6ce0ff9a80dec1f5168ac7a845c3e615f1,Bin mode estimation methods for Compton camera imaging,http://arxiv.org/abs/1312.4291,2013-12-16,seed
+24,28,1412.2200,2aab97592210c40433fc043cbdc6fbc9fb86b01a,"Response to ""Comment on ""Ultra-low-energy non-volatile straintronic computing using single multiferroic composites"""" [Appl. Phys. Lett. 103, 173110 (2013)]",http://arxiv.org/abs/1412.2200,2014-12-06,seed
+25,34,1811.04657,241d29e69b1cf49f958568481782acc4cf8fd651,The Birth of a Genius. 1905,http://arxiv.org/abs/1811.04657,2018-11-12,seed
+26,80,1510.08231,59cebd0fd733078c3b664f891ccc1a72f6046301,Operator-valued Kernels for Learning from Functional Response Data,http://arxiv.org/abs/1510.08231,2015-10-28,seed
+27,0,2107.09957,57e40b71dd64b98330eeebfaf8ec9c06b495a13f,Memorization in Deep Neural Networks: Does the Loss Function Matter?,http://arxiv.org/abs/2107.09957,2021-07-21,seed
+28,68,1803.08691,c4d6c1489833466e9c28c0678ae42a98ae8a786f,Deep learning and its application to medical image segmentation,http://arxiv.org/abs/1803.08691,2018-03-23,seed
+29,115,2201.09196,38ed26280d2732d7c3cfa113aa0eab42a26dc513,Learning to Predict Gradients for Semi-Supervised Continual Learning,http://arxiv.org/abs/2201.09196,2022-01-23,seed
+30,93,1110.6594,68ffa49922df411bd38a5268e93ec5da722eb233,Around Operator Monotone Functions,http://arxiv.org/abs/1110.6594,2011-10-30,seed

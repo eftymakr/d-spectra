@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,38,2412.10492,d234ad066058bc801f2ad1a5c6d860391d822113,QSM-RimDS: A detection and segmentation tool for paramagnetic rim lesions in multiple sclerosis,http://arxiv.org/abs/2412.10492,2024-12-13,seed
+2,3,2312.16835,4d0348271bcb56208537db269b786471f2cb7003,RimSet: Quantitatively Identifying and Characterizing Chronic Active Multiple Sclerosis Lesion on Quantitative Susceptibility Maps,http://arxiv.org/abs/2312.16835,2023-12-28,seed
+3,89,1803.05627,017f5829d659624f9ff17fc73c3e62d6be3e35ad,Quantitative susceptibility mapping using deep neural network: QSMnet,http://arxiv.org/abs/1803.05627,2018-03-15,seed
+4,28,1702.04869,714d4502529ef6433c9f5f58ce2337cbac1dbb6f,Improving automated multiple sclerosis lesion segmentation with a cascaded 3D convolutional neural network approach,http://arxiv.org/abs/1702.04869,2017-02-16,seed
+5,52,2104.11797,ebfa2827fc65c69b9dbfcb8aed861785b7cbb69a,Ensembles of GANs for synthetic training data generation,http://arxiv.org/abs/2104.11797,2021-04-23,seed
+6,95,2211.04764,0072cc737aa107498cef65638c53f8637f6f5ea2,Quantitative Susceptibility Mapping in Cognitive Decline: A Review of Technical Aspects and Applications,http://arxiv.org/abs/2211.04764,2022-11-09,seed
+7,67,2008.05524,560fbf371c1364b5595aa720dc5834b0eceaa8c5,Mitigating Dataset Imbalance via Joint Generation and Classification,http://arxiv.org/abs/2008.05524,2020-08-12,seed
+8,98,2407.16477,0751e2914b5d067b8d2c27edb215deb56ffa12f1,qMRI Diffuser: Quantitative T1 Mapping of the Brain Using a Denoising Diffusion Probabilistic Model,http://arxiv.org/abs/2407.16477,2024-07-23,seed
+9,497,2304.10790,,Boosting multiple sclerosis lesion segmentation through attention mechanism,http://arxiv.org/abs/2304.10790,2023-04-21,seed
+10,84,1905.03356,c601b5b73dda6cb5d10d471da8abb821a0f9886f,QSMGAN: Improved Quantitative Susceptibility Mapping using 3D Generative Adversarial Networks with Increased Receptive Field,http://arxiv.org/abs/1905.03356,2019-05-08,seed
+11,90,1611.05644,559a52d27ff8e3ae0cdf1e7948c137ff566285c8,Inverting the Generator of a Generative Adversarial Network,http://arxiv.org/abs/1611.05644,2016-11-17,seed
+12,32,2312.01460,a68d8decb0468cd9d44bb665c393d0cea34c3b5e,Towards an Accurate and Generalizable Multiple Sclerosis Lesion Segmentation Model Using Self-Ensembled Lesion Fusion,http://arxiv.org/abs/2312.01460,2023-12-03,seed
+13,29,2005.05135,c05997556e97cfea44465dd076fd68e4d3ab7b4a,A contrast-adaptive method for simultaneous whole-brain and lesion segmentation in multiple sclerosis,http://arxiv.org/abs/2005.05135,2020-05-11,seed
+14,25,2412.10946,06cbaf9c3cd04e2777cfad343111af03ebe70ecf,SegHeD+: Segmentation of Heterogeneous Data for Multiple Sclerosis Lesions with Anatomical Constraints and Lesion-aware Augmentation,http://arxiv.org/abs/2412.10946,2024-12-14,seed
+15,22,2009.13755,3d81614c1ce657c1e1684d4bdf981fdcf2d8d888,Geometric Loss For Deep Multiple Sclerosis Lesion Segmentation,http://arxiv.org/abs/2009.13755,2020-09-29,seed
+16,74,2102.10365,eb314fb0de2600153a20b904ba4b08130ed0f418,Analyzing Overfitting Under Class Imbalance in Neural Networks for Image Segmentation,http://arxiv.org/abs/2102.10365,2020-12-22,seed
+17,117,2008.05024,981b87d127306533e8bfd8aeebf901c8ce925fef,Learned Proximal Networks for Quantitative Susceptibility Mapping,http://arxiv.org/abs/2008.05024,2020-08-11,seed
+18,18,2410.19623,c22a4376ac71bba38ef7978eef6224163187faaa,Toward Generalizable Multiple Sclerosis Lesion Segmentation Models,http://arxiv.org/abs/2410.19623,2024-10-25,seed
+19,4,2208.13113,640af2ba19e8d1b9d9386ba667f96adbbdcb3023,Accurate and Robust Lesion RECIST Diameter Prediction and Segmentation with Transformers,http://arxiv.org/abs/2208.13113,2022-08-28,seed
+20,69,2504.05591,da9c19458aedf9d0b2f89968b1e6ff886d183906,Class Imbalance Correction for Improved Universal Lesion Detection and Tagging in CT,http://arxiv.org/abs/2504.05591,2025-04-08,seed
+21,62,2409.05215,6b0bfcf1057fa5c715e9ef8bbda78b86cfd20790,Synthetic Tabular Data Generation for Class Imbalance and Fairness: A Comparative Study,http://arxiv.org/abs/2409.05215,2024-09-08,seed
+22,2,1809.03185,8ceb4f3240631588f2c71f4edcf89dc3b05ae9c6,Shallow vs deep learning architectures for white matter lesion segmentation in the early stages of multiple sclerosis,http://arxiv.org/abs/1809.03185,2018-09-10,seed
+23,44,2009.04251,28ce48c57ad62d742208051a098c3e4a602de383,Probabilistic dipole inversion for adaptive quantitative susceptibility mapping,http://arxiv.org/abs/2009.04251,2020-09-07,seed
+24,50,2411.15497,a2dd68eec0951db71fbf9a4b211e05578e3c2a1c,AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation,http://arxiv.org/abs/2411.15497,2024-11-23,seed
+25,1,2104.09630,b3862fc58045d51b6e3444e7510ee01414d217fc,Quaternion Generative Adversarial Networks,http://arxiv.org/abs/2104.09630,2021-04-19,seed
+26,23,2004.09216,b4eb3fd18d7650acf504732bbce731f6498ee960,4D Deep Learning for Multiple Sclerosis Lesion Activity Segmentation,http://arxiv.org/abs/2004.09216,2020-01-25,seed
+27,107,1008.5038,684e7517919dc8af534c89c5055b4ae1db4f389c,"Rapid Simultaneous Mapping of Total and Myelin Water Content, T1 and T2* in Multiple Sclerosis",http://arxiv.org/abs/1008.5038,2010-08-30,seed
+28,79,2103.05535,0d5c404212d633c0d7f2994d4be7f078be566b24,A Probabilistic Bayesian Approach to Recover R2∗ map and Phase Images for Quantitative Susceptibility Mapping,http://arxiv.org/abs/2103.05535,2021-03-09,seed
+29,12,2012.08317,f2457450ab9fb3fc7ab323b0383bf186495d9375,Multiple Sclerosis Lesion Segmentation - A Survey of Supervised CNN-Based Methods,http://arxiv.org/abs/2012.08317,2020-12-12,seed
+30,31,1407.8406,6545d8408f3ebc1169d777bc9d8db47e921d0c80,ANALYSIS OF MULTIPLE SCLEROSIS LESIONS VIA SPATIALLY VARYING COEFFICIENTS,http://arxiv.org/abs/1407.8406,2014-07-31,seed

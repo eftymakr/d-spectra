@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,304,2311.03057,fd3f976c47ea4c51fc0d3e159912d22fc751db99,GLEN: Generative Retrieval via Lexical Index Learning,http://arxiv.org/abs/2311.03057,2023-11-06,ref
+2,167,2402.01176,878032e7d2728c88f304db1f04d7e8a203c966f8,CorpusLM: Towards a Unified Language Model on Corpus for Knowledge-Intensive Tasks,http://arxiv.org/abs/2402.01176,2024-02-02,ref
+3,1,2408.02152,15ac4551a6fc199e247c2ff6bd63ff2014c61f07,Generative Retrieval with Few-shot Indexing,http://arxiv.org/abs/2408.02152,2024-08-04,seed
+4,439,,4dab23e582b0bda4f23e453423859cf81c8779db,MoM: Continual Generative Retrieval via Mixture of Memories,https://www.semanticscholar.org/paper/4dab23e582b0bda4f23e453423859cf81c8779db,2025-04-18,citer
+5,337,2411.18814,d34df5d9d9e84c3525c0c4023289eb43bd49f13c,Unifying Generative and Dense Retrieval for Sequential Recommendation,http://arxiv.org/abs/2411.18814,2024-11-27,citer
+6,25,2304.04171,d66fe1ade1f2548bdcebd58005cf5fe7153ad9ca,Learning to Tokenize for Generative Retrieval,http://arxiv.org/abs/2304.04171,2023-04-09,seed
+7,101,2311.09134,8a2c9d1d1fa54d33a638743b6fcc3c4383fc4f43,Scalable and Effective Generative Information Retrieval,http://arxiv.org/abs/2311.09134,2023-11-15,ref
+8,165,2404.14851,4fdf88a4b0677360c333d122699547d8485090f4,From Matching to Generation: A Survey on Generative Information Retrieval,http://arxiv.org/abs/2404.14851,2024-04-23,ref
+9,341,2404.04044,35a8d6d9188e60c515aa3184e7125307e57c61f4,A Comparison of Methods for Evaluating Generative IR,http://arxiv.org/abs/2404.04044,2024-04-05,citer
+10,274,2407.11504,45ba4e19c99be063ba009d94a4c59dbc44c7acde,Bootstrapped Pre-training with Dynamic Identifier Prediction for Generative Retrieval,http://arxiv.org/abs/2407.11504,2024-07-16,ref
+11,364,,f116b88cebbe99db95a07f75e65212a595cfccfd,An end-to-end pseudo relevance feedback framework for neural document retrieval,https://www.semanticscholar.org/paper/f116b88cebbe99db95a07f75e65212a595cfccfd,2020-03-01,citer
+12,120,2112.09118,4f4a409f701f7552d45c46a5b0fea69dca6f8e84,Unsupervised Dense Information Retrieval with Contrastive Learning,http://arxiv.org/abs/2112.09118,2021-12-16,ref
+13,275,,a5fdc24058ea68bb3e2df684e2784712e0eb9ffb,ROGER: Ranking-Oriented Generative Retrieval,https://www.semanticscholar.org/paper/a5fdc24058ea68bb3e2df684e2784712e0eb9ffb,2024-06-03,ref
+14,15,2305.13859,66356ab8b2ee57667c7bd73cea862e0ccc098866,Generative Retrieval via Term Set Generation,http://arxiv.org/abs/2305.13859,2023-05-23,seed
+15,299,,ced090617c0cd46d4c3880f9e9c7c012acefc451,Descriptive and Discriminative Document Identifiers for Generative Retrieval,https://www.semanticscholar.org/paper/ced090617c0cd46d4c3880f9e9c7c012acefc451,2025-04-11,ref
+16,380,2407.08223,160924af0791331ec8fa5a3d526ea125355f3b8b,Speculative RAG: Enhancing Retrieval Augmented Generation through Drafting,http://arxiv.org/abs/2407.08223,2024-07-11,citer
+17,447,2312.10466,ed795e4913449e29ed57fdf92ccd8c7d109e1cfb,RIGHT: Retrieval-augmented Generation for Mainstream Hashtag Recommendation,http://arxiv.org/abs/2312.10466,2023-12-16,citer
+18,395,,678bafacd7c467d565c1d63d711e09b0fa390b02,Dynamic Information Retrieval Modeling,https://www.semanticscholar.org/paper/678bafacd7c467d565c1d63d711e09b0fa390b02,2015-02-02,citer
+19,399,2308.00762,62441f7e8aa23299400d2e79d67dbcafea538387,Self-supervised Contrastive BERT Fine-tuning for Fusion-Based Reviewed-Item Retrieval,http://arxiv.org/abs/2308.00762,2023-08-01,citer
+20,348,2108.05018,de8ad480c0e98b5e37586e1e2370a188d3c369b8,Are Neural Ranking Models Robust?,http://arxiv.org/abs/2108.05018,2021-08-11,ref
+21,0,2504.05181,ea9f2b40e15cf26943e16dcc3982b6168a31ec0b,Lightweight and Direct Document Relevance Optimization for Generative Information Retrieval,http://arxiv.org/abs/2504.05181,2025-04-07,seed
+22,127,2306.15222,70bc71200aabbab55bf0a3c749e324645c642940,Learning to Rank in Generative Retrieval,http://arxiv.org/abs/2306.15222,2023-06-27,ref
+23,152,2409.18409,a0df462ee5d0973a33ba6259a172e0017ae87dd5,Generative Retrieval Meets Multi-Graded Relevance,http://arxiv.org/abs/2409.18409,2024-09-27,ref
+24,280,2305.16675,f9ac37be6c924cb35f08a002f6bfab289c0f1ebf,Multiview Identifiers Enhanced Generative Retrieval,http://arxiv.org/abs/2305.16675,2023-05-26,ref
+25,126,,6682a3679a17d090830635f1c420126d20eae54a,NOVO: Learnable and Interpretable Document Identifiers for Model-Based IR,https://www.semanticscholar.org/paper/6682a3679a17d090830635f1c420126d20eae54a,2023-10-21,ref
+26,346,2311.08593,4b4d16c72ebc5c69b16f3c92c1ef8ad1735efef6,Summarization-Based Document IDs for Generative Retrieval with Language Models,http://arxiv.org/abs/2311.08593,2023-11-14,citer
+27,168,,fbb832181ebcdd45d7527502b860b7e421a65a1c,InPars: Unsupervised Dataset Generation for Information Retrieval,https://www.semanticscholar.org/paper/fbb832181ebcdd45d7527502b860b7e421a65a1c,2022-07-06,ref
+28,179,1811.08008,5f486a757893e7761482294227ff91808f15432c,End-to-End Retrieval in Continuous Space,http://arxiv.org/abs/1811.08008,2018-11-19,ref
+29,307,2305.10923,bee70c17c0c239d70fad6df2be648f4334a43908,Query Performance Prediction: From Ad-hoc to Conversational Search,http://arxiv.org/abs/2305.10923,2023-05-18,ref
+30,166,2402.16767,68225b8e23762d03c65aa8a942edbc67d45a2e33,CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks,http://arxiv.org/abs/2402.16767,2024-02-26,ref

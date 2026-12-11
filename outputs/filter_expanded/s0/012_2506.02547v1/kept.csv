@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,280,2212.05598,8a1c7387d7130394c7947b14ebd49d0cba007cc5,Recurrent Vision Transformers for Object Detection with Event Cameras,http://arxiv.org/abs/2212.05598,2022-12-11,ref
+2,220,1803.04427,79797c328ce7c96d77bfc85314dd282b7443a4ee,Particle-in-cell simulations of pair discharges in a starved magnetosphere of a Kerr black hole,http://arxiv.org/abs/1803.04427,2018-03-12,ref
+3,409,,b603bf5563b22674838d8f9a1680620ee2138c61,Observational signatures of shadows in GUP-corrected Kerr black holes and constraints from EHT data,https://www.semanticscholar.org/paper/b603bf5563b22674838d8f9a1680620ee2138c61,2025-05-01,citer
+4,59,2407.16636,c9b40f4064d97ea59afaefc36215c49ede51f869,Velocity Driven Vision: Asynchronous Sensor Fusion Birds Eye View Models for Autonomous Vehicles,http://arxiv.org/abs/2407.16636,2024-07-23,seed
+5,429,,78a7586c16461134a3f06d440e98654aea4c44e3,Observational appearance of the spherically symmetric black hole in PFDM,https://www.semanticscholar.org/paper/78a7586c16461134a3f06d440e98654aea4c44e3,2024-03-01,citer
+6,108,1803.04523,4d05394e096ce203524d3085c296b17eb0a74b6a,Event-Based Moving Object Detection and Tracking,http://arxiv.org/abs/1803.04523,2018-03-12,ref
+7,78,1904.08405,dd971c07879e1ce12b06991319528c06280eeb9b,Event-Based Vision: A Survey,http://arxiv.org/abs/1904.08405,2019-04-17,ref
+8,87,1802.06898,769ee0718f473e826f243812006011cf837a29db,EV-FlowNet: Self-Supervised Optical Flow Estimation for Event-based Cameras,http://arxiv.org/abs/1802.06898,2018-02-19,ref
+9,190,1711.01458,e9496ccf44f6ebca4f01c31a012bdab7cac4a65c,DDD17: End-To-End DAVIS Driving Dataset,http://arxiv.org/abs/1711.01458,2017-06-06,ref
+10,45,2003.09148,8e2177ce972b2ec27a16b4d53c76c72375c2cf6c,Event-based Asynchronous Sparse Convolutional Networks,http://arxiv.org/abs/2003.09148,2020-03-20,seed
+11,187,1912.03095,8272b46b7af02c1f0f4eb80a24cc5f71f6246499,Video to Events: Recycling Video Datasets for Event Cameras,http://arxiv.org/abs/1912.03095,2019-12-06,ref
+12,99,1610.08336,8da267f7dec1cedc59f9c9aa7c4e1f88e3dcc62b,"The event-camera dataset and simulator: Event-based data for pose estimation, visual odometry, and SLAM",http://arxiv.org/abs/1610.08336,2016-10-26,ref
+13,288,2108.10552,49cc433d754e0c1bbc00e6d4bb11a1e894210482,E-RAFT: Dense Optical Flow from Event Cameras,http://arxiv.org/abs/2108.10552,2021-08-24,ref
+14,140,2009.13436,0cbb35268ef16ff76de79a1bfd93477e2ca0fcbe,Learning to Detect Objects with a 1 Megapixel Event Camera,http://arxiv.org/abs/2009.13436,2020-09-28,ref
+15,181,,5339f1ab6666abdedcec3d138f12d05b16e08770,A 128$\times$ 128 120 dB 15 $\mu$s Latency Asynchronous Temporal Contrast Vision Sensor,https://www.semanticscholar.org/paper/5339f1ab6666abdedcec3d138f12d05b16e08770,2008-01-31,ref
+16,431,,30acf9eb72d3ee23b981300d1da893eab3a96ded,Strong deflection gravitational lensing by the marginally unstable photon spheres of a wormhole,https://www.semanticscholar.org/paper/30acf9eb72d3ee23b981300d1da893eab3a96ded,2024-02-20,citer
+17,124,,59e08c602bdbe1cfa3db59863fc45a04da846c9e,Event Horizon Telescope imaging of the archetypal blazar 3C 279 at an extreme 20 microarcsecond resolution,https://www.semanticscholar.org/paper/59e08c602bdbe1cfa3db59863fc45a04da846c9e,,ref
+18,29,2504.10984,d4fc577e3a4c5442ba401eebd9ed02469aaf1922,Seeing like a Cephalopod: Colour Vision with a Monochrome Event Camera,http://arxiv.org/abs/2504.10984,2025-04-15,seed
+19,111,,1e5f6ff1971072530a8bc50036d7de5fc3e80f67,"A Low Power, Fully Event-Based Gesture Recognition System",https://www.semanticscholar.org/paper/1e5f6ff1971072530a8bc50036d7de5fc3e80f67,2017-07-25,ref
+20,12,1906.11239,f480ba9f0baf716f4954bacdc345ec3fc163c856,First M87 Event Horizon Telescope Results. II. Array and Instrumentation,http://arxiv.org/abs/1906.11239,2019-06-26,seed
+21,281,2112.01041,231a013defe6ad8b6d6039ed477989670a3dc3f5,"N-ImageNet: Towards Robust, Fine-Grained Object Recognition with Event Cameras",http://arxiv.org/abs/2112.01041,2021-10-01,ref
+22,57,1904.11578,fcdee7026cbaa2c4c26f7aad81649c2192b9e101,"Asynchronous ""Events"" are Better For Motion Estimation",http://arxiv.org/abs/1904.11578,2019-04-24,seed
+23,184,,cae8ffdd6e7adba915f7a001d9be56d543ace90e,"5.10 A 1280×720 Back-Illuminated Stacked Temporal Contrast Event-Based Vision Sensor with 4.86µm Pixels, 1.066GEPS Readout, Programmable Event-Rate Controller and Compressive Data-Formatting Pipeline",https://www.semanticscholar.org/paper/cae8ffdd6e7adba915f7a001d9be56d543ace90e,2020-02-01,ref
+24,180,1807.09713,7aeb6b4a558da31c212794425b8f86e6846308f0,EKLT: Asynchronous Photometric Feature Tracking Using Events and Frames,http://arxiv.org/abs/1807.09713,2018-07-25,ref
+25,109,2103.06011,ceab4559736c6ba710191b12ed7f6123b2f85131,DSEC: A Stereo Event Camera Dataset for Driving Scenarios,http://arxiv.org/abs/2103.06011,2021-03-10,ref
+26,83,1804.01310,332ed1143ec551827f188c951f49f5b1823381fc,Event-Based Vision Meets Deep Learning on Steering Prediction for Self-Driving Cars,http://arxiv.org/abs/1804.01310,2018-04-04,ref
+27,279,2408.13627,841a9d21bf8491424c56c1809aa932afefa67958,Recent Event Camera Innovations: A Survey,http://arxiv.org/abs/2408.13627,2024-08-24,ref
+28,67,2503.23725,71fc9f936aed69b476a6645dea2a4171bd364c1e,Exploring Temporal Dynamics in Event-Based Eye Tracker,http://arxiv.org/abs/2503.23725,2025-03-31,seed
+29,249,2103.00020,6f870f7f02a8c59c3e23f407f3ef00dd1dcf8fc4,Learning Transferable Visual Models From Natural Language Supervision,http://arxiv.org/abs/2103.00020,2021-02-26,ref
+30,178,1607.03468,287f2ed4e37a634c955b3afb05905403bf830811,"Event-Based, 6-DOF Camera Tracking from Photometric Depth Maps",http://arxiv.org/abs/1607.03468,2016-07-12,ref

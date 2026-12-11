@@ -1,0 +1,29 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,29,2403.14088,2516bb58657965236cab56e71a98b9fa7ffc886d,Protein Conformation Generation via Force-Guided SE(3) Diffusion Models,http://arxiv.org/abs/2403.14088,2024-03-21,seed
+2,49,2304.02198,968c770bc84420a5faed239e6c04bf1c6331c0bb,EigenFold: Generative Protein Structure Prediction with Diffusion Models,http://arxiv.org/abs/2304.02198,2023-04-05,seed
+3,91,2501.02680,dfda68400467d6f44f3c7a8bab88e1e1d08e6d40,From thermodynamics to protein design: Diffusion models for biomolecule generation towards autonomous protein engineering,http://arxiv.org/abs/2501.02680,2025-01-05,seed
+4,25,2505.17478,8854d51b01a85685fab9e2fde036d53badcbdfee,Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression,http://arxiv.org/abs/2505.17478,2025-05-23,seed
+5,31,2410.18403,86637c5e96d397b6e81211027712167c7cfbf04f,Structure Language Models for Protein Conformation Generation,http://arxiv.org/abs/2410.18403,2024-10-24,seed
+6,16,2402.10433,a1625eaec70f1efce37a4d0c251e8e5df4cfadeb,Fusing Neural and Physical: Augment Protein Conformation Sampling with Tractable Simulations,http://arxiv.org/abs/2402.10433,2024-02-16,seed
+7,65,2312.03397,0be575420bedbadd4f915fd8f05ac507457a2011,Generalized Contrastive Divergence: Joint Training of Energy-Based Model and Diffusion Model through Inverse Reinforcement Learning,http://arxiv.org/abs/2312.03397,2023-12-06,seed
+8,4,2004.13167,248b58b3d024158607002ef483df7a8701b5a8fb,Energy-based models for atomic-resolution protein conformations,http://arxiv.org/abs/2004.13167,2020-04-27,seed
+9,8,2306.03117,122a1743b8481874cbab7238ccd6fd7bbea6ebc0,Str2Str: A Score-based Framework for Zero-shot Protein Conformation Sampling,http://arxiv.org/abs/2306.03117,2023-06-05,seed
+10,3,1409.2584,2042803af7ae25eaba8bfa45af72988c4a2aea28,Conformational selection in protein binding and function,http://arxiv.org/abs/1409.2584,2014-09-09,seed
+11,5,2411.08154,5b65b23d2fa7d53e3aa3d763578bac1a92bdd2f1,Fast sampling of protein conformational dynamics,http://arxiv.org/abs/2411.08154,2024-11-12,seed
+12,35,2412.04400,32da7ce8d996bd4f0ef20f1c5d6caf5611f3e0c5,Enhanced Sampling of Protein Conformational Changes via True Reaction Coordinates from Energy Relaxation,http://arxiv.org/abs/2412.04400,2024-12-05,seed
+13,40,1207.7317,fa0fa79712cd89c75d90eda52e77e2ecdbd9d150,Lattice model of protein conformations,http://arxiv.org/abs/1207.7317,2012-07-31,seed
+14,82,2310.02391,c22344d86794d63c90c20e9c61e4cd97c8cf81c9,SE(3)-Stochastic Flow Matching for Protein Backbone Generation,http://arxiv.org/abs/2310.02391,2023-10-03,seed
+15,11,2102.04509,ed7626fc08b9a3157abbbff1c9d50a6f83c83533,Oops I Took A Gradient: Scalable Sampling for Discrete Distributions,http://arxiv.org/abs/2102.04509,2021-02-08,seed
+16,73,1708.06008,3f17c041a4ce0db816565ae179949710a546c390,Boltzmann machines and energy-based models,http://arxiv.org/abs/1708.06008,2017-08-20,seed
+17,37,1010.2975,503473e04d941a43dbe8c5d30369a6b3b82ad4e6,Side-Chain Conformational Changes upon Protein-Protein Association,http://arxiv.org/abs/1010.2975,2010-10-14,seed
+18,46,1008.4006,8f232432ad9d12a58005606f1a6475f8c265f046,"Potentials of Mean Force for Protein Structure Prediction Vindicated, Formalized and Generalized",http://arxiv.org/abs/1008.4006,2010-08-24,seed
+19,72,1908.11739,ab07b65afb21d4729b5e381f4cb7fcf6e8c649e5,A Continuous Effective Model of the Protein Dynamics.,http://arxiv.org/abs/1908.11739,2019-08-30,seed
+20,44,2104.09369,6bb9ca3cdd69dc02c7a8a9349c56df390f7e82cb,Adversarial Diffusion Attacks on Graph-Based Traffic Prediction Models,http://arxiv.org/abs/2104.09369,2021-04-19,seed
+21,75,1607.06113,3e80d89b94df7330e29b1733bf7f302a25e5c9dd,Guided macro-mutation in a graded energy based genetic algorithm for protein structure prediction,http://arxiv.org/abs/1607.06113,2016-03-07,seed
+22,20,2001.01161,05473027a435e9c9bf30239a71e36f1968e59cd0,Using physical features of protein core packing to distinguish real proteins from decoys,http://arxiv.org/abs/2001.01161,2020-01-05,seed
+23,83,2401.06151,c710a721b239445c1ca1f5af62782fc2ed733c35,Towards Joint Sequence-Structure Generation of Nucleic Acid and Protein Complexes with SE(3)-Discrete Diffusion,http://arxiv.org/abs/2401.06151,2023-12-21,seed
+24,66,2404.03313,4f549fed62b9611f809fa8d13034f61e75ab1d55,Spatio-Spectral Structure Tensor Total Variation for Hyperspectral Image Denoising and Destriping,http://arxiv.org/abs/2404.03313,2024-04-04,seed
+25,34,2405.07983,d715c4c83e26ce7933d4adcdd061c8d363e6c327,Identifying the minimal sets of distance restraints for FRET-assisted protein structural modeling,http://arxiv.org/abs/2405.07983,2024-05-13,seed
+26,47,2402.03701,c675873dad31073ae1f4135e349d89dd2a36af17,Unified Discrete Diffusion for Categorical Data,http://arxiv.org/abs/2402.03701,2024-02-06,seed
+27,43,1511.08097,94c33627ed356e08412082863cee85372910494f,One-Dimensional Structural Properties of Proteins in the Coarse-Grained CABS Model.,http://arxiv.org/abs/1511.08097,2015-11-25,seed
+28,67,2311.16052,a3a57fe37f7ebf6bae242dba2affb2c765bacb35,Exploring Attribute Variations in Style-based GANs using Diffusion Models,http://arxiv.org/abs/2311.16052,2023-11-27,seed

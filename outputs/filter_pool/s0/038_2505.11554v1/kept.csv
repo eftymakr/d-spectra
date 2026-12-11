@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,27,1903.00999,12200ab41b3bcb829b314256f04a5dce456d4c70,RT-Gang: Real-Time Gang Scheduling Framework for Safety-Critical Systems,http://arxiv.org/abs/1903.00999,2019-03-03,seed
+2,45,1704.08876,3d8d4e304ff2870effa8a489267835fd73aa2b1d,Mixed-Criticality Scheduling with Dynamic Redistribution of Shared Cache,http://arxiv.org/abs/1704.08876,2017-04-28,seed
+3,79,1812.02215,cf101f232c1e1db4d7a9541435ac6d6ed935c6f9,Consistency for 0-1 Programming,http://arxiv.org/abs/1812.02215,2018-12-05,seed
+4,28,2501.08484,581238ab1d2651107455407e152989099f083ece,CORD: Co-design of Resource Allocation and Deadline Decomposition with Generative Profiling,http://arxiv.org/abs/2501.08484,2025-01-14,seed
+5,117,1903.04966,25b311f73c758841a9842be1440ff3420b9f8353,Iterated two-phase local search for the Set-Union Knapsack Problem,http://arxiv.org/abs/1903.04966,2019-03-12,seed
+6,71,2302.11236,071558391c4c8681180e9ac937cbe30af1a92ea5,Multi-objective optimization of energy consumption and execution time in a single level cache memory for embedded systems,http://arxiv.org/abs/2302.11236,2023-02-22,seed
+7,30,1810.08342,182694846316a7e84fc842482567a0c15213d08d,Flow Network Models for Online Scheduling Real-Time Tasks on Multiprocessors,http://arxiv.org/abs/1810.08342,2018-10-19,seed
+8,69,1705.10174,9491c460ba6bac65a522bc92cb5997ee26792914,Heuristic Rectangle Splitting: Leveraging Single-Objective Heuristics to Efficiently Solve Multi-Objective Problems,http://arxiv.org/abs/1705.10174,2017-05-29,seed
+9,63,1210.4053,b79a5d5617b2eab568961e6b21321fb8c7805b47,Joint Cache Partition and Job Assignment on Multi-core Processors,http://arxiv.org/abs/1210.4053,2012-10-15,seed
+10,87,2401.09277,e057fe978ace72ca455acdad37bb0edab5d65c51,Certifying MIP-Based Presolve Reductions for 0-1 Integer Linear Programs,http://arxiv.org/abs/2401.09277,2024-01-17,seed
+11,2,2401.11620,af4e1b53b35cfff7bd97694bf57d4dcac3f953f2,Real-Time Systems Optimization with Black-box Constraints and Hybrid Variables,http://arxiv.org/abs/2401.11620,2024-01-21,seed
+12,134,2503.09983,85dd92a93d997234515b7f35d113f841825dc02e,On tropical knapsack-type problems,http://arxiv.org/abs/2503.09983,2025-03-13,seed
+13,83,1405.6851,9737273d9aa56d2d719a6b79440b0fe92f959508,Exact Algorithms for 0-1 Integer Programs with Linear Equality Constraints,http://arxiv.org/abs/1405.6851,2014-05-27,seed
+14,536,1204.4829,,Improved Balas and Mazzola Linearization for Quadratic 0-1 Programs with Application in a New Cutting Plane Algorithm,http://arxiv.org/abs/1204.4829,2012-04-21,seed
+15,147,1404.3520,44c01802b3ab6c03f1d81e113ef1663ea4cf7363,A theoretical assessment of solution quality in evolutionary algorithms for the knapsack problem,http://arxiv.org/abs/1404.3520,2014-04-14,seed
+16,76,2212.04268,7756d6ba2a65bbc6a623223a1a3d72966cbb5596,Nonnegative partial s-goodness for the equivalence of a 0-1 linear program to weighted linear programming,http://arxiv.org/abs/2212.04268,2022-12-08,seed
+17,119,2503.22325,5a68f950292714b5c374370e7f6d9b4bf4c534dc,A Quantum Search Method for Quadratic and Multidimensional Knapsack Problems,http://arxiv.org/abs/2503.22325,2025-03-28,seed
+18,6,2009.00466,574496c6f3ffd035d015240eb672002c06d6142e,toki: A Build- and Test-Platform for Prototyping and Evaluating Operating System Concepts in Real-Time Environments,http://arxiv.org/abs/2009.00466,2020-09-01,seed
+19,101,1404.6218,390e8c4327b7c16b83987b993c86d7c1acece253,A Parallel Task-Based Approach to Linear Algebra,http://arxiv.org/abs/1404.6218,2014-04-24,seed
+20,120,2207.00749,8ec97c5862a461f79a92516a1a8668457a292811,Efficient and Effective Local Search for the Set-Union Knapsack Problem and Budgeted Maximum Coverage Problem,http://arxiv.org/abs/2207.00749,2022-07-02,seed
+21,1,1802.00625,a53e75365a93654e448419207518556cebc58f8e,Real-Time-Data Analytics in Raw Materials Handling,http://arxiv.org/abs/1802.00625,2017-12-01,seed
+22,132,0910.0777,a919838212c1010cbd6d37340a47383e9d88bd9b,The knapsack problem with neighbour constraints,http://arxiv.org/abs/0910.0777,2009-10-05,seed
+23,105,1404.3965,bf897441594b96b3f0f7479facf4313262b46753,Projective Splitting Algorithms for Integer Linear Programming Part 1: Pure Integer Programs,http://arxiv.org/abs/1404.3965,2014-04-15,seed
+24,142,2010.04187,76e8e5ab6cf89d90a7018997172f62c113140940,A new upper bound for the multiple knapsack problem,http://arxiv.org/abs/2010.04187,2020-10-08,seed
+25,48,2009.04695,67918da307cbb51764857716bc1c5656eb4dcf57,Momentum-based Gradient Methods in Multi-Objective Recommendation,http://arxiv.org/abs/2009.04695,2020-09-10,seed
+26,82,1905.04612,24e8f3acb1e0ec94da61a650171aa2e7c79f7c07,Continuous-Time Systems for Solving 0-1 Integer Linear Programming Feasibility Problems,http://arxiv.org/abs/1905.04612,2019-05-12,seed
+27,75,1401.5512,c0d44b7ae5c6d004a3d3d9696ca1f5577080c1d8,0-1 Integer Linear Programming with a Linear Number of Constraints,http://arxiv.org/abs/1401.5512,2014-01-21,seed
+28,19,1312.4509,336d0a67128b7db3560f2134d0e0613d78f14d7a,Cache-aware static scheduling for hard real-time multicore systems based on communication affinities,http://arxiv.org/abs/1312.4509,2013-12-04,seed
+29,39,2201.08780,eb4a83c95cd3a1c3e52aac07ab6d7933a15ab020,Real-Time Seizure Detection using EEG: A Comprehensive Comparison of Recent Approaches under a Realistic Setting,http://arxiv.org/abs/2201.08780,2022-01-21,seed
+30,137,1903.03494,e45a4eecc1bbd19920243d67eac971400b675867,Genetic Algorithm for a class of Knapsack Problems,http://arxiv.org/abs/1903.03494,2019-02-15,seed

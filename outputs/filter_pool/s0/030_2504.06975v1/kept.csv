@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,74,2206.14602,03071a70a522f5c17d8cf33f0f13436585f7be5b,Coo: Consistency Check for Transactional Databases,http://arxiv.org/abs/2206.14602,2022-06-29,seed
+2,9,2103.02830,6b320293e4d837f71e267cfe27285ded4c612594,MonkeyDB: Effectively Testing Correctness against Weak Isolation Levels,http://arxiv.org/abs/2103.02830,2021-03-04,seed
+3,76,2303.12606,f6be508aaeeeb1f79c404457d6fc0eaeccd4f771,Dynamic Partial Order Reduction for Checking Correctness against Transaction Isolation Levels,http://arxiv.org/abs/2303.12606,2023-03-22,seed
+4,32,2504.02344,6ef65daf447b323af5cffe3ac99c229a1cbce063,Boosting End-to-End Database Isolation Checking via Mini-Transactions,http://arxiv.org/abs/2504.02344,2025-04-03,seed
+5,87,2501.14421,247333bde4393391b074ae1e44b538f4f900e56d,Reasoning about Weak Isolation Levels in Separation Logic,http://arxiv.org/abs/2501.14421,2025-01-24,seed
+6,71,2504.01477,870f521aed330ecf5c9c704ad63785bce0c0915e,Online Timestamp-Based Transactional Isolation Checking of Database Systems,http://arxiv.org/abs/2504.01477,2025-04-02,seed
+7,65,1608.02451,d0ccfec886008c149c2609e35f8619ff8f4bdb4b,An Õ(n) Queries Adaptive Tester for Unateness,http://arxiv.org/abs/1608.02451,2016-08-08,seed
+8,62,2206.03719,df5d85df5397cc0b89f4bc6da8ec26d6e883a456,Low-power option Greeks: Efficiency-driven market risk analysis using FPGAs,http://arxiv.org/abs/2206.03719,2022-06-08,seed
+9,52,1811.00620,ee29a75a5ec2d8849b6f2fd54117583860faa15b,Efficient Online Hyperparameter Optimization for Kernel Ridge Regression with Applications to Traffic Time Series Prediction,http://arxiv.org/abs/1811.00620,2018-11-01,seed
+10,93,2410.16603,9994b19c7a99ddeabda6cc455a31d02f01e0009f,Efficient and Effective Algorithms for A Family of Influence Maximization Problems with A Matroid Constraint,http://arxiv.org/abs/2410.16603,2024-10-01,seed
+11,105,1202.4527,6130849d66b7095c9a0597c6fc7ddbbfbd4811fc,Study Paper on Test Case generation for GUI Based Testing,http://arxiv.org/abs/1202.4527,2012-01-31,seed
+12,45,2001.10881,0318140c2e48ddb1619aada880990a03b17f60dc,Provably Secure Isolation for Interruptible Enclaved Execution on Small Microprocessors,http://arxiv.org/abs/2001.10881,2020-01-29,seed
+13,20,1808.09571,943dbf1f4276c977ae4b3da1d7342e36e76fa079,Full Speed Ahead: 3D Spatial Database Acceleration with GPUs,http://arxiv.org/abs/1808.09571,2018-08-28,seed
+14,12,2204.08348,04e9b207e34031babe1309ad5ca4b688b78e2a1d,Automated test generation for REST APIs: no time to rest yet,http://arxiv.org/abs/2204.08348,2022-04-18,seed
+15,1,1112.2155,ee6a5541346e8399106b9831f6cadf0fcb57652c,A Concurrency Control Method Based on Commitment Ordering in Mobile Databases,http://arxiv.org/abs/1112.2155,2011-11-30,seed
+16,4,1304.7094,cdf0598f07007f0c400bff1612ea2ef0215e0ffa,A new Watermarking Technique for Secure Database,http://arxiv.org/abs/1304.7094,2013-04-26,seed
+17,39,1110.1658,d09e46b3989e5fe0a91a74c8ab4dd26e4e6728af,Algorithm that Solves 3-SAT in Polynomial Time,http://arxiv.org/abs/1110.1658,2011-10-05,seed
+18,21,1606.02442,8f38d146fdfa1b86334d5c58daa80190d810395a,An Approach for Isolated Testing of Self-Organization Algorithms,http://arxiv.org/abs/1606.02442,2016-06-08,seed
+19,86,2010.05473,28a32ec1690bfc27ffa9fa9477771e2931647fe1,The Impact of Isolation Kernel on Agglomerative Hierarchical Clustering Algorithms,http://arxiv.org/abs/2010.05473,2020-10-12,seed
+20,82,1209.4560,a6a184139333e0c570fd8408391bdf51f4253bcb,Distributing an Exact Algorithm for Maximum Clique: maximising the costup,http://arxiv.org/abs/1209.4560,2012-07-19,seed
+21,79,2305.08470,426b47d918db527a54a71cd04716f1a0a6781040,A Sweep-plane Algorithm for Calculating the Isolation of Mountains,http://arxiv.org/abs/2305.08470,2023-05-15,seed
+22,40,1610.01804,c3949318a5758d2b7cb0e8dc77ae071defea5c50,"Guaranteed, Locally Space-Time Efficient, and Polynomial-Degree Robust a Posteriori Error Estimates for High-Order Discretizations of Parabolic Problems",http://arxiv.org/abs/1610.01804,2016-10-06,seed
+23,64,2410.00399,80535a387db0f5a1802444a845559008f5d314e7,The HOMFLY Polynomial of a Forest Quiver,http://arxiv.org/abs/2410.00399,2024-10-01,seed
+24,55,1410.4866,e1f04f8065b86e26df69beb232b470afee61127e,A polynomial distribution applied to income and wealth distribution,http://arxiv.org/abs/1410.4866,2014-10-17,seed
+25,104,2109.07960,44cce7f081cb556993fc623ca8f0f8e17f1b9d52,Efficient and Effective Generation of Test Cases for Pedestrian Detection - Search-based Software Testing of Baidu Apollo in SVL,http://arxiv.org/abs/2109.07960,2021-08-01,seed
+26,8,2106.07186,161c55704cbd96cc121bbd7d945e77860e8fbe84,Sejong Face Database: A Multi-Modal Disguise Face Database,http://arxiv.org/abs/2106.07186,2021-06-14,seed
+27,30,2302.03287,c1014f86c8d801c93b37eed58311da5f9c9da2e4,ChatGPT and Software Testing Education: Promises & Perils,http://arxiv.org/abs/2302.03287,2023-02-07,seed
+28,0,2202.12139,63a535c8dae9e5be8f3e4545176c3a8bf0ab5dd5,Testing Deep Learning Models: A First Comparative Study of Multiple Testing Techniques,http://arxiv.org/abs/2202.12139,2022-02-24,seed
+29,7,1709.09951,fca6c5e232d1d6bb490411e03c37e9e12081840b,Asymptotically tight worst case complexity bounds for initial-value problems with nonadaptive information,http://arxiv.org/abs/1709.09951,2017-09-28,seed
+30,83,1008.0201,b90b9ac842546a6256265a4dc7d4af8e4786b10a,Novel modifications of parallel Jacobi algorithms,http://arxiv.org/abs/1008.0201,2010-08-01,seed

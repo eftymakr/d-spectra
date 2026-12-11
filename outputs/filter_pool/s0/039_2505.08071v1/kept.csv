@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,49,1310.1653,60189d194903e6ea162af5eb021d8bfb142f1cf4,Theoretical Bounds on Mate-Pair Information for Accurate Genome Assembly,http://arxiv.org/abs/1310.1653,2013-10-07,seed
+2,37,1512.01801,676fe85da757abb8320a527efc737543f78ddafa,Minimap and miniasm: fast mapping and de novo assembly for noisy long sequences,http://arxiv.org/abs/1512.01801,2015-12-06,seed
+3,69,1301.5406,db386cdd1c0b99b29081be401406a689bb36a35d,Assemblathon 2: evaluating de novo methods of genome assembly in three vertebrate species,http://arxiv.org/abs/1301.5406,2013-01-23,seed
+4,60,2206.00668,d96c3d2138c5bade52618cdcb19901c8279b8bf9,Learning to Untangle Genome Assembly with Graph Convolutional Networks,http://arxiv.org/abs/2206.00668,2022-06-01,seed
+5,14,2008.01237,e0ca3d7cc59bd2350a40d9e6aba5aeb24d228b60,Haplotype-resolved de novo assembly with phased assembly graphs,http://arxiv.org/abs/2008.01237,2020-08-03,seed
+6,22,1506.05538,8e0a07375d36c4131b2b5f17e1385349afbcfeab,Bermuda: Bidirectional de novo assembly of transcripts with new insights for handling uneven coverage,http://arxiv.org/abs/1506.05538,2015-06-18,seed
+7,97,1210.7427,8c8e1236b56dbcd22eef6171385149f8153349d8,Chunks and Tasks: A programming model for parallelization of dynamic algorithms,http://arxiv.org/abs/1210.7427,2012-10-28,seed
+8,5,2102.02649,07b257a395d7ad65dd0a66000e6817be2c9efb09,A step toward a reinforcement learning de novo genome assembler,http://arxiv.org/abs/2102.02649,2021-02-02,seed
+9,4,2010.10055,91be0826ab09225bbe11d7958fe1d8691bf3cef4,Parallel String Graph Construction and Transitive Reduction for De Novo Genome Assembly,http://arxiv.org/abs/2010.10055,2020-10-20,seed
+10,16,2111.01916,ea6fa81df014ca1aa849241edd35250863fad7a3,Accelerating Genome Sequence Analysis via Efficient Hardware/Algorithm Co-Design,http://arxiv.org/abs/2111.01916,2021-11-02,seed
+11,25,2308.03532,3a58c8aa785da9619226ce71f56113eb93a9b610,Quantum algorithm for de novo DNA sequence assembly based on quantum walks on graphs,http://arxiv.org/abs/2308.03532,2023-08-07,seed
+12,92,2407.07718,093bcd6d9b647e2f92afca60c1647a014bf06ad0,High-Performance Sorting-Based K-mer Counting in Distributed Memory with Flexible Hybrid Parallelism,http://arxiv.org/abs/2407.07718,2024-07-10,seed
+13,30,1603.01187,13fec5228f8d8abe25c5a6c9960c1d2681a929cb,A Dynamic Overlay Supporting Just-In-Time Assembly to Construct Customized Hardware Accelerators,http://arxiv.org/abs/1603.01187,2016-03-03,seed
+14,50,2405.05734,f4db96845fffa83bf5274106efc55dbd68e5a162,On the Coverage Required for Diploid Genome Assembly,http://arxiv.org/abs/2405.05734,2024-05-09,seed
+15,34,2308.07877,678ed1871a81fed62d9128cb62968d9d17e6af26,Genome assembly in the telomere-to-telomere era,http://arxiv.org/abs/2308.07877,2023-08-15,seed
+16,88,1607.08220,08c09a27eeff5e90f117e0d5cc3e8fe38527636e,PANDA: Extreme Scale Parallel K-Nearest Neighbor on Distributed Architectures,http://arxiv.org/abs/1607.08220,2016-05-23,seed
+17,96,2107.00075,205ed33c58801479c62f4755048a22dad4a6642c,Parallel Graph Coloring Algorithms for Distributed GPU Environments,http://arxiv.org/abs/2107.00075,2021-06-30,seed
+18,61,2210.06865,5febca0c7f1fad7cd60facaadd7913d0cf226e33,Fast genomic optical map assembly algorithm using binary representation,http://arxiv.org/abs/2210.06865,2022-10-13,seed
+19,13,2301.08785,d4a1b85099f113a11d2caf464a003fbb251ae6a0,ntLink: A Toolkit for De Novo Genome Assembly Scaffolding and Mapping Using Long Reads,http://arxiv.org/abs/2301.08785,2023-01-20,seed
+20,48,1101.4898,d43096643a629709f932bf1fb7a13e08cbd8f92b,The Genomic HyperBrowser: inferential genomics at the sequence level,http://arxiv.org/abs/1101.4898,2010-12-23,seed
+21,47,2305.07942,7cd1ac840754a08ed7d83cae7d5672594f5cea4d,"Pursuing Extreme Descriptive Power and Generality in Chemical Bond Theories: A Method to Decipher ""Interatomic Genomes"" from Interatomic Electron Structures.",http://arxiv.org/abs/2305.07942,2023-05-13,seed
+22,10,2309.07270,8317f176b941033891dd4b7aa32c53d985ccf6e9,GPU Scheduler for De Novo Genome Assembly with Multiple MPI Processes,http://arxiv.org/abs/2309.07270,2023-09-13,seed
+23,27,1801.06027,04210d437f92e6146014f2bb8beb4cc7067b1b1c,In-RDBMS Hardware Acceleration of Advanced Analytics,http://arxiv.org/abs/1801.06027,2018-01-08,seed
+24,63,1505.04019,8201e6e9d9a40d40ef14ffd8ebd357e11dda7aaf,Linear-Time Superbubble Identification Algorithm,http://arxiv.org/abs/1505.04019,2015-05-15,seed
+25,1,1705.11147,dce5d1b6ef548d846bdd1977051051af2f628084,Extreme-Scale De Novo Genome Assembly,http://arxiv.org/abs/1705.11147,2017-05-31,seed
+26,116,2003.01216,a07d2f2236fb55d94321c325237b0843b50f30eb,High Performance Parallel Sort for Shared and Distributed Memory MIMD,http://arxiv.org/abs/2003.01216,2019-11-07,seed
+27,81,1812.08491,aa0464c5187511631e3503f5e59fd641fe461a6e,cuPC: CUDA-Based Parallel PC Algorithm for Causal Structure Learning on GPU,http://arxiv.org/abs/1812.08491,2018-12-20,seed
+28,0,1801.04453,026dfb97c7a0487e35fa2a8fecd72fbde92f2eb2,Scalable De Novo Genome Assembly Using Pregel,http://arxiv.org/abs/1801.04453,2018-01-13,seed
+29,41,2007.06722,74671a8e4e22497ef277e612f1cccff5920407d4,First results on ProtoDUNE-SP liquid argon time projection chamber performance from a beam test at the CERN Neutrino Platform,http://arxiv.org/abs/2007.06722,2020-07-13,seed
+30,31,2306.01683,4a1a8581d2095347e9de6b2f8e3e8844ab10e087,Balancing Exploration and Exploitation: Disentangled β-CVAE in De Novo Drug Design,http://arxiv.org/abs/2306.01683,2023-06-02,seed

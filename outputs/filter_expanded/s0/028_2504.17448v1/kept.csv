@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,362,2405.09839,0107b0a68076552d53dea1cb7bea88355e1b3305,Advances in Robust Federated Learning: A Survey With Heterogeneity Considerations,http://arxiv.org/abs/2405.09839,2024-05-16,citer
+2,132,2103.16257,748c4f1945b0d994ecef38c8aac01db1c6dc7029,Model-Contrastive Federated Learning,http://arxiv.org/abs/2103.16257,2021-03-30,ref
+3,11,2206.05507,14f6431b3a0561e04a37a579ac72c7de56fadbc8,Federated Learning with GAN-based Data Synthesis for Non-IID Clients,http://arxiv.org/abs/2206.05507,2022-06-11,seed
+4,358,2210.04505,e467ad57b7872a48b5210af756f5260dad8a5ab4,A Survey on Heterogeneous Federated Learning,http://arxiv.org/abs/2210.04505,2022-10-10,ref
+5,14,2311.13267,8e1dc8e7eec6210d3a4541b52c6e5224a462a33a,FedFN: Feature Normalization for Alleviating Data Heterogeneity Problem in Federated Learning,http://arxiv.org/abs/2311.13267,2023-11-22,seed
+6,468,,ceb26e7f8deee70b07fe906c04bd40d32f7b7627,"Federated mutual learning: a collaborative machine learning method for heterogeneous data, models, and objectives",https://www.semanticscholar.org/paper/ceb26e7f8deee70b07fe906c04bd40d32f7b7627,2023-08-05,citer
+7,38,2206.10032,dd9d0823d8dd7d8c89fa7094d320b676d19abeda,Communication-Efficient Federated Learning With Data and Client Heterogeneity,http://arxiv.org/abs/2206.10032,2022-06-20,seed
+8,456,2408.07966,44167d674c12ddf3cc1f1a62bb2a79e113971772,Addressing Skewed Heterogeneity via Federated Prototype Rectification With Personalization,http://arxiv.org/abs/2408.07966,2024-08-15,citer
+9,16,2411.01240,4ed1916cc7df6a49ecf45b765601427b7611a00f,Optimizing Federated Learning by Entropy-Based Client Selection,http://arxiv.org/abs/2411.01240,2024-11-02,seed
+10,236,2105.00243,6d3b39d2b08ad848ee94b26c6bf9aa9e424466a7,FedProto: Federated Prototype Learning across Heterogeneous Clients,http://arxiv.org/abs/2105.00243,2021-05-01,ref
+11,465,2402.07011,1e718f7aca54bdbfa6223b2c758b6cfc91234c97,FedImpro: Measuring and Improving Client Update in Federated Learning,http://arxiv.org/abs/2402.07011,2024-02-10,citer
+12,1,2504.11216,c8dec3ec5a0cc6e5b0e79d927eed8da2168630e4,FedDiverse: Tackling Data Heterogeneity in Federated Learning with Diversity-Driven Client Selection,http://arxiv.org/abs/2504.11216,2025-04-15,seed
+13,140,1910.01991,08bd705920792314e3ef806c28d0a7f40505634f,Clustered Federated Learning: Model-Agnostic Distributed Multitask Optimization Under Privacy Constraints,http://arxiv.org/abs/1910.01991,2019-10-04,ref
+14,31,2205.12493,123d1487e9ab94ba91748e50d2e3446a38a88e60,Federated Self-supervised Learning for Heterogeneous Clients,http://arxiv.org/abs/2205.12493,2022-05-25,seed
+15,33,2504.01921,2f39740b00a1b7c2dc946a0d0454e48a2ddd144d,Client Selection in Federated Learning with Data Heterogeneity and Network Latencies,http://arxiv.org/abs/2504.01921,2025-04-02,seed
+16,474,2207.09413,8bcc01784cfb5d5da4f467f4d70543c652728d32,SphereFed: Hyperspherical Federated Learning,http://arxiv.org/abs/2207.09413,2022-07-19,ref
+17,52,2311.15382,ec79da4ba6c57113d625203ca2922a7abf04c73f,Evaluating Multi-Global Server Architecture for Federated Learning,http://arxiv.org/abs/2311.15382,2023-11-26,seed
+18,381,2107.11954,52a5da59c2ebecc70afe019bcada5276dd4825b4,Aggregate or Not? Exploring Where to Privatize in DNN Based Federated Learning Under Different Non-IID Scenes,http://arxiv.org/abs/2107.11954,2021-07-26,citer
+19,139,2102.07078,ffd393dacee23e476bd8eb0802dec86f2296b36c,Exploiting Shared Representations for Personalized Federated Learning,http://arxiv.org/abs/2102.07078,2021-02-14,ref
+20,360,2301.01299,9d10eac7b7a9010c27c8e55d33694a94c678b2a4,Recent Advances on Federated Learning: A Systematic Survey,http://arxiv.org/abs/2301.01299,2023-01-03,citer
+21,312,2007.13137,c48f4b1df4a9a216f9c0d7dcf618a0b080ea5ff7,Fast-Convergent Federated Learning,http://arxiv.org/abs/2007.13137,2020-07-26,ref
+22,379,2304.07882,c175b0b8d99458d76fe0c33ab4e063de81f8959a,Federated Learning of Shareable Bases for Personalization-Friendly Image Classification,http://arxiv.org/abs/2304.07882,2023-04-16,citer
+23,117,2007.07481,4b6661347d5b58250130b89145dbd34ce310f2a0,Tackling the Objective Inconsistency Problem in Heterogeneous Federated Optimization,http://arxiv.org/abs/2007.07481,2020-07-15,ref
+24,376,,3d89ab85e80a3e8d4d55d650b1d5bf4d39138ad8,Benchmark for Personalized Federated Learning,https://www.semanticscholar.org/paper/3d89ab85e80a3e8d4d55d650b1d5bf4d39138ad8,,citer
+25,475,,c52dd99e0bc6643791b0299743ba45fcd5302848,Federated Learning for Non-IID Data via Unified Feature Learning and Optimization Objective Alignment,https://www.semanticscholar.org/paper/c52dd99e0bc6643791b0299743ba45fcd5302848,2021-10-01,citer
+26,237,,2f970d898fead11c2504ba8f19e2ac919510a56b,Addressing Class Imbalance in Federated Learning,https://www.semanticscholar.org/paper/2f970d898fead11c2504ba8f19e2ac919510a56b,2020-08-14,ref
+27,10,2308.00155,5832e9ea2e75039f58cac7ccc47ab1690d22181a,Federated Learning for Data and Model Heterogeneity in Medical Imaging,http://arxiv.org/abs/2308.00155,2023-07-31,seed
+28,407,,b587165627a09a90781ff0f816a2fc0b82a6b688,Federated Learning in Edge Computing: A Systematic Survey,https://www.semanticscholar.org/paper/b587165627a09a90781ff0f816a2fc0b82a6b688,2022-01-01,citer
+29,230,2102.02079,dd30a98f5274541f018a762fba46a0730519606a,Federated Learning on Non-IID Data Silos: An Experimental Study,http://arxiv.org/abs/2102.02079,2021-02-03,ref
+30,422,2208.09754,7a7a1823ced19885221d05cada2c198ec3574393,FLIS: Clustered Federated Learning Via Inference Similarity for Non-IID Data Distribution,http://arxiv.org/abs/2208.09754,2022-08-20,citer

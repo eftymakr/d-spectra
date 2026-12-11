@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,14,2311.13267,8e1dc8e7eec6210d3a4541b52c6e5224a462a33a,FedFN: Feature Normalization for Alleviating Data Heterogeneity Problem in Federated Learning,http://arxiv.org/abs/2311.13267,2023-11-22,seed
+2,10,2308.00155,5832e9ea2e75039f58cac7ccc47ab1690d22181a,Federated Learning for Data and Model Heterogeneity in Medical Imaging,http://arxiv.org/abs/2308.00155,2023-07-31,seed
+3,38,2206.10032,dd9d0823d8dd7d8c89fa7094d320b676d19abeda,Communication-Efficient Federated Learning With Data and Client Heterogeneity,http://arxiv.org/abs/2206.10032,2022-06-20,seed
+4,1,2504.11216,c8dec3ec5a0cc6e5b0e79d927eed8da2168630e4,FedDiverse: Tackling Data Heterogeneity in Federated Learning with Diversity-Driven Client Selection,http://arxiv.org/abs/2504.11216,2025-04-15,seed
+5,3,2007.04806,9c700657362c59b80f4acf6f8634b7ba3c7640ba,Client Adaptation improves Federated Learning with Simulated Non-IID Clients,http://arxiv.org/abs/2007.04806,2020-07-09,seed
+6,23,1910.07796,07d33ddaaa732dea067b73b8fa6025386e58b4a3,Overcoming Forgetting in Federated Learning on Non-IID Data,http://arxiv.org/abs/1910.07796,2019-10-17,seed
+7,56,2111.11066,3081133393339cfde2eb10c1720cd77271218cf6,FedCV: A Federated Learning Framework for Diverse Computer Vision Tasks,http://arxiv.org/abs/2111.11066,2021-11-22,seed
+8,24,2207.08187,8cea79a9b1e22659ede1521a703912fc27f972c8,Federated Self-Supervised Learning in Heterogeneous Settings: Limits of a Baseline Approach on HAR,http://arxiv.org/abs/2207.08187,2022-03-21,seed
+9,11,2206.05507,14f6431b3a0561e04a37a579ac72c7de56fadbc8,Federated Learning with GAN-based Data Synthesis for Non-IID Clients,http://arxiv.org/abs/2206.05507,2022-06-11,seed
+10,41,2406.02015,ffca4a7acf26cd4ae0b25d87f809d588a91449ad,Parameterizing Federated Continual Learning for Reproducible Research,http://arxiv.org/abs/2406.02015,2024-06-04,seed
+11,36,2103.13822,b3ab83574e71791e48f2e9ccbf6c93e6c5600c23,FedCor: Correlation-Based Active Client Selection Strategy for Heterogeneous Federated Learning,http://arxiv.org/abs/2103.13822,2021-03-24,seed
+12,28,2011.06393,b86809df6c4cca2649e2b658d750bac4185b7d61,Heterogeneous Data-Aware Federated Learning,http://arxiv.org/abs/2011.06393,2020-11-12,seed
+13,37,2110.06978,0064b639732f4329747a2898840c407558666292,WAFFLE: Weighted Averaging for Personalized Federated Learning,http://arxiv.org/abs/2110.06978,2021-10-13,seed
+14,33,2504.01921,2f39740b00a1b7c2dc946a0d0454e48a2ddd144d,Client Selection in Federated Learning with Data Heterogeneity and Network Latencies,http://arxiv.org/abs/2504.01921,2025-04-02,seed
+15,63,2302.08893,10a7f6463a6abe3e4723576a9c0ba03c1339cfbb,Active learning for data streams: a survey,http://arxiv.org/abs/2302.08893,2023-02-17,seed
+16,31,2205.12493,123d1487e9ab94ba91748e50d2e3446a38a88e60,Federated Self-supervised Learning for Heterogeneous Clients,http://arxiv.org/abs/2205.12493,2022-05-25,seed
+17,21,2408.09545,22ccc9a5bbf0a241ada0fec26c62bbe4c47d48f8,Seamless Integration: Sampling Strategies in Federated Learning Systems,http://arxiv.org/abs/2408.09545,2024-08-18,seed
+18,18,1910.03581,0a9945cc7ce7f98403358d0c74e9aa2da34e8089,FedMD: Heterogenous Federated Learning via Model Distillation,http://arxiv.org/abs/1910.03581,2019-10-08,seed
+19,51,2402.02230,c91ed1e692c20a781e757dd6f8d45bbfe783127c,Federated Learning with Differential Privacy,http://arxiv.org/abs/2402.02230,2024-02-03,seed
+20,49,1912.06733,92d0869629449b66b46738cd785997a10017ba11,Private Federated Learning with Domain Adaptation,http://arxiv.org/abs/1912.06733,2019-12-13,seed
+21,85,1204.3035,d96c8a6da047f2322c9114b3c5f6edf64b34727c,Target Identification Using Dictionary Matching of Generalized Polarization Tensors,http://arxiv.org/abs/1204.3035,2012-04-13,seed
+22,57,2001.01523,ce719f508401281c6472061910d5c5d4fdf8e176,"Think Locally, Act Globally: Federated Learning with Local and Global Representations",http://arxiv.org/abs/2001.01523,2020-01-06,seed
+23,22,1908.07782,df4fa94897ce02d2f394d8ae7304da639d3e7b5c,Decentralized Federated Learning: A Segmented Gossip Approach,http://arxiv.org/abs/1908.07782,2019-08-21,seed
+24,59,2404.11754,821dde415068bf8acdc4d8a63c071d19327773a9,Differentiated Aggregation to Improve Generalization in Federated Learning,http://arxiv.org/abs/2404.11754,2024-04-17,seed
+25,60,2011.06803,47c9274e46fa6660b6babde25e6ca8d6de31da8f,Federated Learning System without Model Sharing through Integration of Dimensional Reduced Data Representations,http://arxiv.org/abs/2011.06803,2020-11-13,seed
+26,79,2005.03737,4e7824b1e67a03b3fe56abc99cd738cd0483e69f,A brief note on the second fundamental form of the variation of Hodge structure of a smooth projective hypersurface,http://arxiv.org/abs/2005.03737,2020-05-07,seed
+27,9,1910.04956,a59a74e7e1274dd7761806f12aca7796ec623231,Central Server Free Federated Learning over Single-sided Trust Social Networks,http://arxiv.org/abs/1910.04956,2019-10-11,seed
+28,52,2311.15382,ec79da4ba6c57113d625203ca2922a7abf04c73f,Evaluating Multi-Global Server Architecture for Federated Learning,http://arxiv.org/abs/2311.15382,2023-11-26,seed
+29,12,2004.11794,e9096e3f3d9a9881005eacdd0cab8145902d5e0e,A Review of Privacy Preserving Federated Learning for Private IoT Analytics,http://arxiv.org/abs/2004.11794,2020-04-24,seed
+30,30,2305.11236,6af3e037bff823080531924dd2f6b559b199c971,Efficient Vertical Federated Learning with Secure Aggregation,http://arxiv.org/abs/2305.11236,2023-05-18,seed

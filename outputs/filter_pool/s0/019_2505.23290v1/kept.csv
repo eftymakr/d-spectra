@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,10,2301.02379,219125dcad6ffe7fa8d1b1bbd1900e8a42782b0c,CodeTalker: Speech-Driven 3D Facial Animation with Discrete Motion Prior,http://arxiv.org/abs/2301.02379,2023-01-06,seed
+2,28,2501.09921,84521d48478ae52874c993f074d8fe8f74d10b43,TalkingEyes: Pluralistic Speech-Driven 3D Eye Gaze Animation,http://arxiv.org/abs/2501.09921,2025-01-17,seed
+3,20,2311.04766,7abb4b40c0c2368d84129330a6ba275c584d5eb2,DualTalker: A Cross-Modal Dual Learning Approach for Speech-Driven 3D Facial Animation,http://arxiv.org/abs/2311.04766,2023-11-08,seed
+4,25,2303.11089,25689bc978d97f7e8e50d9614e2e1e3d42550b35,EmoTalk: Speech-Driven Emotional Disentanglement for 3D Face Animation,http://arxiv.org/abs/2303.11089,2023-03-20,seed
+5,13,2312.02781,0c62657ecd9d1fb6373fc0d1923bac5e60d07047,PMMTalk$:$ Speech-Driven 3D Facial Animation From Complementary Pseudo Multi-Modal Features,http://arxiv.org/abs/2312.02781,2023-12-05,seed
+6,95,2301.06059,69090359617749ca32b50c98cdf24b18561134b1,Learning Audio-Driven Viseme Dynamics for 3D Face Animation,http://arxiv.org/abs/2301.06059,2023-01-15,seed
+7,31,2310.11295,1d8cc458f1c1f0c5d11a39ce6188e96133ae9ea1,CorrTalk: Correlation Between Hierarchical Speech and Facial Activity Variances for 3D Animation,http://arxiv.org/abs/2310.11295,2023-10-17,seed
+8,6,2407.01034,18b46a7128f323a4885383b80ccce0a24f8c32c8,Enhancing Speech-Driven 3D Facial Animation with Audio-Visual Guidance from Lip Reading Expert,http://arxiv.org/abs/2407.01034,2024-07-01,seed
+9,1,2312.00870,71329a4c44c316fabc8388b3d8d10af7a778479c,3DiFACE: Diffusion-based Speech-driven 3D Facial Animation and Editing,http://arxiv.org/abs/2312.00870,2023-12-01,seed
+10,23,2303.05416,8903528c6ef7261888435abcad8c009e4e2fadc1,FaceXHuBERT: Text-less Speech-driven E(X)pressive 3D Facial Animation Synthesis Using Self-Supervised Speech Representation Learning,http://arxiv.org/abs/2303.05416,2023-03-09,seed
+11,29,1912.05833,c560ffde77196a5293a41c17b0e8d5394fc69813,Speech-Driven Facial Animation Using Polynomial Fusion of Features,http://arxiv.org/abs/1912.05833,2019-12-12,seed
+12,17,2112.05329,dd23991294bf53c6301ab79fa49752e6458d2eab,FaceFormer: Speech-Driven 3D Facial Animation with Transformers,http://arxiv.org/abs/2112.05329,2021-12-10,seed
+13,7,2301.00023,acb45890d6b46bbf327832e1a15fc9ecea80550a,Imitator: Personalized Speech-driven 3D Facial Animation,http://arxiv.org/abs/2301.00023,2022-12-30,seed
+14,22,2409.01113,6b69749b125e26ed014a6bee61c05503754d0efb,KMTalk: Speech-Driven 3D Facial Animation with Key Motion Embedding,http://arxiv.org/abs/2409.01113,2024-09-02,seed
+15,14,2409.07966,a7d23b7cb467881ff175635c3df47db9e8b76595,ProbTalk3D: Non-Deterministic Emotion Controllable Speech-Driven 3D Facial Animation Synthesis Using VQ-VAE,http://arxiv.org/abs/2409.07966,2024-09-12,seed
+16,24,1710.00920,446974157c1f94a1fc78dfd3254a7a075d4610f0,End-to-end Learning for 3D Facial Animation from Raw Waveforms of Speech,http://arxiv.org/abs/1710.00920,2017-10-02,seed
+17,2,2308.05428,4c02f3708df99f8fd9add161e4416f25391e8c53,Speech-Driven 3D Face Animation with Composite and Regional Facial Movements,http://arxiv.org/abs/2308.05428,2023-08-10,seed
+18,21,2402.05712,9baf86fd1d99ea58f19129e9ec5b21f5b115f22f,DiffSpeaker: Speech-Driven 3D Facial Animation with Diffusion Transformer,http://arxiv.org/abs/2402.05712,2024-02-08,seed
+19,12,2401.08655,9a25b85905aa80a91b04adfb82ef3ea43770c7fb,SAiD: Speech-driven Blendshape Facial Animation with Diffusion,http://arxiv.org/abs/2401.08655,2023-12-25,seed
+20,16,2301.02008,822bd8cf67089a41db0e5c48aafad7feef2cd0ed,Expressive Speech-Driven Facial Animation with Controllable Emotions,http://arxiv.org/abs/2301.02008,2023-01-05,seed
+21,18,1209.4982,64548edc4ad4e98739b867316c6ec07b4a42eeb5,Using multimodal speech production data to evaluate articulatory animation for audiovisual speech synthesis,http://arxiv.org/abs/1209.4982,2012-09-21,seed
+22,32,1805.09313,f722b0a7a9b7709d693b9d39195c779832a943fe,End-to-End Speech-Driven Facial Animation with Temporal GANs,http://arxiv.org/abs/1805.09313,2018-05-23,seed
+23,84,2409.10848,9c6178177653498a9c348a26ffcd0d1fc9970cde,3DFacePolicy: Audio-Driven 3D Facial Animation Based on Action Control,http://arxiv.org/abs/2409.10848,2024-09-17,seed
+24,33,2008.10004,26738278bfee3cc9e5b9b82d199ef3bf83e7e56e,Geometry-Guided Dense Perspective Network for Speech-Driven Facial Animation,http://arxiv.org/abs/2008.10004,2020-08-23,seed
+25,5,2312.10877,8956944d389a03650e3181ce607b5ba9ab209e89,Mimic: Speaking Style Disentanglement for Speech-Driven 3D Facial Animation,http://arxiv.org/abs/2312.10877,2023-12-18,seed
+26,83,2306.11541,467c06376f06632ccb9e6308b6670ad28bf21adb,Audio-Driven 3D Facial Animation from In-the-Wild Videos,http://arxiv.org/abs/2306.11541,2023-06-20,seed
+27,74,2408.07005,698b2c53cba26a9931b15ce671a4550789c51605,Content and Style Aware Audio-Driven Facial Animation,http://arxiv.org/abs/2408.07005,2024-08-13,seed
+28,0,2309.11306,01ea770eeb43965985c9f7cfc6557b300a9f78b1,FaceDiffuser: Speech-Driven 3D Facial Animation Synthesis Using Diffusion,http://arxiv.org/abs/2309.11306,2023-09-20,seed
+29,8,2112.02214,cd1c3f042c40e2bfe1e5f606d7fe14a16c0b6f6e,Joint Audio-Text Model for Expressive Speech-Driven 3D Facial Animation,http://arxiv.org/abs/2112.02214,2021-12-04,seed
+30,77,2203.13628,7113b75c9921b0696e8a0c09622d07071ec04ae2,DeLoRes: Decorrelating Latent Spaces for Low-Resource Audio Representation Learning,http://arxiv.org/abs/2203.13628,2022-03-25,seed

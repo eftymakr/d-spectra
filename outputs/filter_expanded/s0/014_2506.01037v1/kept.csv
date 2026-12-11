@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,381,2502.07381,d5190e0fc86b3d9ecc6e3ba91b3ca83610783a6b,Spatial Degradation-Aware and Temporal Consistent Diffusion Model for Compressed Video Super-Resolution,http://arxiv.org/abs/2502.07381,2025-02-11,citer
+2,382,2501.02976,50decddf7c33f74ced5109183fff1707b974b54e,Star: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolution,http://arxiv.org/abs/2501.02976,2025-01-06,citer
+3,379,2407.07667,0bd43220f7cee72715c227313bc5ceee2f031313,VEnhancer: Generative Space-Time Enhancement for Video Generation,http://arxiv.org/abs/2407.07667,2024-07-10,citer
+4,208,2302.05543,efbe97d20c4ffe356e8826c01dc550bacc405add,Adding Conditional Control to Text-to-Image Diffusion Models,http://arxiv.org/abs/2302.05543,2023-02-10,ref
+5,11,2201.07422,4b635a788d4ce3533bd575b140af32be03890490,Self-Supervised Deep Blind Video Super-Resolution,http://arxiv.org/abs/2201.07422,2022-01-19,seed
+6,190,2012.02181,084576d2b607dfe3796b2fd5db2de9eb541e9aa9,BasicVSR: The Search for Essential Components in Video Super-Resolution and Beyond,http://arxiv.org/abs/2012.02181,2020-12-03,ref
+7,405,2410.05799,6e331eac0cd422acb7a558ca54f574de11b95919,SeeClear: Semantic Distillation Enhances Pixel Condensation for Video Super-Resolution,http://arxiv.org/abs/2410.05799,2024-10-08,citer
+8,377,2404.12388,779c47d73b51da68966947f6e2be2e3e2939ec35,VideoGigaGAN: Towards Detail-rich Video Super-Resolution,http://arxiv.org/abs/2404.12388,2024-04-18,citer
+9,32,2312.06640,95a1305f252f53d5d7bed8cf9d9091d6dbdeb0ab,Upscale-A-Video: Temporal-Consistent Diffusion Model for Real-World Video Super-Resolution,http://arxiv.org/abs/2312.06640,2023-12-11,seed
+10,493,,437e15b62abf07c8bdd8ea5912dd9c83de5f5ce8,RVSRT: real-time video super resolution transformer,https://www.semanticscholar.org/paper/437e15b62abf07c8bdd8ea5912dd9c83de5f5ce8,2023-06-27,citer
+11,205,2007.11803,de01b47996936c810b49fc1919522eea34155070,MuCAN: Multi-Correspondence Aggregation Network for Video Super-Resolution,http://arxiv.org/abs/2007.11803,2020-07-23,ref
+12,400,2502.17863,2dd3aabbb615e6b99a8e3cf648e0914279d068fc,A Survey: Spatiotemporal Consistency in Video Generation,http://arxiv.org/abs/2502.17863,2025-02-25,citer
+13,463,2403.12002,03fb0f2fe9ad581f99dc87359655ddc280128ba0,DreamMotion: Space-Time Self-Similarity Score Distillation for Zero-Shot Video Editing,http://arxiv.org/abs/2403.12002,2024-03-18,ref
+14,481,2208.02470,6201bf500e92c58139a4c68131ac365ad106f53b,Online Video Super-Resolution With Convolutional Kernel Bypass Grafts,http://arxiv.org/abs/2208.02470,2022-08-04,citer
+15,477,2407.16965,681dd2e37690fd21e7b6103abcf0cc7c636c6f92,3DAttGAN: A 3D Attention-Based Generative Adversarial Network for Joint Space-Time Video Super-Resolution,http://arxiv.org/abs/2407.16965,2024-07-24,citer
+16,179,2304.08818,f5a0c57f90c6abe31482e9f320ccac5ee789b135,Align Your Latents: High-Resolution Video Synthesis with Latent Diffusion Models,http://arxiv.org/abs/2304.08818,2023-04-18,ref
+17,39,2103.10081,01293ff1653ab12277cb2e85eecb72bc2840b0ae,Self-Supervised Adaptation for Video Super-Resolution,http://arxiv.org/abs/2103.10081,2021-03-18,seed
+18,483,2202.01731,ed43361f2deb192496a8a3112d9226c421a9d3fc,Fast Online Video Super-Resolution with Deformable Attention Pyramid,http://arxiv.org/abs/2202.01731,2022-02-03,ref
+19,277,2106.06847,9c58396db51421f7cce02be03e48702ec61a090d,Video Super-Resolution Transformer,http://arxiv.org/abs/2106.06847,2021-06-12,ref
+20,257,2306.07954,1e09b83fe064826a9a1ac61a7bdc00f26be41aee,Rerender A Video: Zero-Shot Text-Guided Video-to-Video Translation,http://arxiv.org/abs/2306.07954,2023-06-13,ref
+21,108,2407.01960,e38465adb9cc82285872779ffb28ca9048bf658f,Zero-shot Video Restoration and Enhancement Using Pre-Trained Image Diffusion Model,http://arxiv.org/abs/2407.01960,2024-07-02,seed
+22,345,2006.04139,c209d9c0d49b2377860acad2acbcc13523a40b7f,Learning Texture Transformer Network for Image Super-Resolution,http://arxiv.org/abs/2006.04139,2020-06-01,ref
+23,314,2107.00630,94bcd712aed610b8eaeccc57136d65ec988356f2,Variational Diffusion Models,http://arxiv.org/abs/2107.00630,2021-07-01,ref
+24,403,2503.04665,eca1752840206b1e0dd5e374a993d8669807b2ab,Implicit Neural Representation for Video and Image Super-Resolution,http://arxiv.org/abs/2503.04665,2025-03-06,citer
+25,1,2212.11187,e191db42e846991f340acdea9d27e45d235055ad,Similarity contrastive estimation for image and video soft contrastive self-supervised learning,http://arxiv.org/abs/2212.11187,2022-12-21,seed
+26,93,2205.10195,8818a3548c4264dfd4f4542907b30f163b93a88b,Unsupervised Flow-Aligned Sequence-to-Sequence Learning for Video Restoration,http://arxiv.org/abs/2205.10195,2022-05-20,seed
+27,222,1611.05250,0584f25256c83f10349d6108fde1bccd82908d8f,Real-Time Video Super-Resolution with Spatio-Temporal Networks and Motion Compensation,http://arxiv.org/abs/1611.05250,2016-11-16,ref
+28,94,1905.02716,28b3833743ab00904da1f4a30cd6c771cc164c0d,EDVR: Video Restoration With Enhanced Deformable Convolutional Networks,http://arxiv.org/abs/1905.02716,2019-05-07,seed
+29,415,2404.04745,0c82739c04baa437e3a59cfc574db3ac27b748c3,Collaborative Feedback Discriminative Propagation for Video Super-Resolution,http://arxiv.org/abs/2404.04745,2024-04-06,citer
+30,206,1903.10128,bcba77a81a59dcf0798e538e513d8b15b229634f,Recurrent Back-Projection Network for Video Super-Resolution,http://arxiv.org/abs/1903.10128,2019-03-25,ref

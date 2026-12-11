@@ -1,0 +1,19 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,0,2203.16942,2d7dca71ebe1f438ee2fb2d0fa1907c1612da355,Sequential Recommendation with User Evolving Preference Decomposition,http://arxiv.org/abs/2203.16942,2022-03-31,seed
+2,6,2501.14269,ae57f38c1c62e2b0a143c0c862f94bb4c11f4fab,Hierarchical Time-Aware Mixture of Experts for Multi-Modal Sequential Recommendation,http://arxiv.org/abs/2501.14269,2025-01-24,seed
+3,19,2009.06327,07ec1c39228042f8b7c0f7cafc57088680f06ee8,Double-Wing Mixture of Experts for Streaming Recommendations,http://arxiv.org/abs/2009.06327,2020-09-14,seed
+4,50,2012.03323,008a8147bc729ff5b824a27fcba939c98544c61a,KATRec: Knowledge Aware aTtentive Sequential Recommendations,http://arxiv.org/abs/2012.03323,2020-12-06,seed
+5,1,2002.00741,41e2874e8ee0abe309724494ad635d9f9f9a74fa,Déjà vu: A Contextualized Temporal Attention Mechanism for Sequential Recommendation,http://arxiv.org/abs/2002.00741,2020-01-29,seed
+6,14,2404.13878,d800591af6aa82f8c302898fe3366551759ae08d,Multi-Level Sequence Denoising with Cross-Signal Contrastive Learning for Sequential Recommendation,http://arxiv.org/abs/2404.13878,2024-04-22,seed
+7,41,2006.15772,cab2bc3ec9df2354e763d0ae2b03a0897173dc7f,Multi-sided Exposure Bias in Recommendation,http://arxiv.org/abs/2006.15772,2020-06-29,seed
+8,57,2210.08435,28c0c9c4039134769712efee44c2b008300f12a9,On the User Behavior Leakage from Recommender System Exposure,http://arxiv.org/abs/2210.08435,2022-10-16,seed
+9,18,2503.03213,a7cb011e1b000cdd01cdd5fe4f978cbb6b4197a2,Convergence Rates for Softmax Gating Mixture of Experts,http://arxiv.org/abs/2503.03213,2025-03-05,seed
+10,20,2210.01942,3b5fbf2d026ad199e9fee885f97b2cc30b6a5dc6,IGNiteR: News Recommendation in Microblogging Applications,http://arxiv.org/abs/2210.01942,2022-10-04,seed
+11,7,1806.08200,eb3be81d7c1c08266e448624d5f08b78cd8ba5b7,Mixtures of Experts Models,http://arxiv.org/abs/1806.08200,2018-06-21,seed
+12,48,2411.07569,64cabe9ac16f0a59e88cb98df9326600cf55cd08,Towards Automated Model Design on Recommender Systems,http://arxiv.org/abs/2411.07569,2024-11-12,seed
+13,9,2102.06950,62d84f0a6e87699d0225662371527e638a4c950a,"Sequential Recommendation in Online Games with Multiple Sequences, Tasks and User Levels",http://arxiv.org/abs/2102.06950,2021-02-13,seed
+14,441,,,A Connection-Centric Survey of Recommender Systems Research,,2002-05-22,seed
+15,23,1707.08913,920c028be2ef1f44d4daf34557b179bd4d683bec,Multi-Stakeholder Recommendation: Applications and Challenges,http://arxiv.org/abs/1707.08913,2017-07-27,seed
+16,31,1609.02451,c1ccd53af9cc0ee1fcfe9f56150af28d59b963fe,A Flexible Recommendation System for Cable TV,http://arxiv.org/abs/1609.02451,2016-09-08,seed
+17,33,2109.11059,df1bb57201e69ecc98697443b9bb4199b3c95c32,Exploring Heterogeneous Metadata for Video Recommendation with Two-tower Model,http://arxiv.org/abs/2109.11059,2021-09-22,seed
+18,44,2001.00846,8b73b509eaa2ab9fddd562d02d6643298d72c3c5,Multi-Gradient Descent for Multi-Objective Recommender Systems,http://arxiv.org/abs/2001.00846,2019-12-10,seed

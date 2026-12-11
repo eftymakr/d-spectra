@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,33,2208.09011,f352fe55fe7c795c2d904ebdd06bf91bf2593268,Interactive Proofs For Differentially Private Counting,http://arxiv.org/abs/2208.09011,2022-08-18,seed
+2,398,2402.06137,843fbf43f0fdf1378d423542239f3f2ef0d471e0,On the Privacy of Selection Mechanisms with Gaussian Noise,http://arxiv.org/abs/2402.06137,2024-02-09,citer
+3,125,1909.09630,44b2ad3cfaefa25ad37d3062eb033b3e2e2b4648,Manipulation Attacks in Local Differential Privacy,http://arxiv.org/abs/1909.09630,2019-09-20,ref
+4,387,,9511dc818ff91d5c3069546b71e9385f1b505628,RoD: Evaluating the Risk of Data Disclosure Using Noise Estimation for Differential Privacy,https://www.semanticscholar.org/paper/9511dc818ff91d5c3069546b71e9385f1b505628,2019-05-14,citer
+5,173,2201.09186,f2a7dc399f1d4fe9ec1feccdeca3782b764ae00d,pvCNN: Privacy-Preserving and Verifiable Convolutional Neural Network Testing,http://arxiv.org/abs/2201.09186,2022-01-23,ref
+6,49,2502.18535,d1bc1ebaf08519f6456686f1e4317adcf978524d,A survey of zero-knowledge proof based verifiable machine learning,http://arxiv.org/abs/2502.18535,2025-02-25,seed
+7,385,,375e25dfc061ec12c2c870a2177d7c2abaa5f36e,Efficient Defenses Against Output Poisoning Attacks on Local Differential Privacy,https://www.semanticscholar.org/paper/375e25dfc061ec12c2c870a2177d7c2abaa5f36e,,citer
+8,47,1709.05361,3f9a733ff17f080a15eab97dd26697652363d933,Synthesizing coupling proofs of differential privacy,http://arxiv.org/abs/1709.05361,2017-09-15,seed
+9,58,2104.06569,66804930897dc88a1893364bc925d038d3acb670,Preventing Manipulation Attack in Local Differential Privacy using Verifiable Randomization Mechanism,http://arxiv.org/abs/2104.06569,2021-04-14,seed
+10,13,2409.10667,afc93ef72f3af66a05f844d21700217f6ebdae9f,Benchmarking Secure Sampling Protocols for Differential Privacy,http://arxiv.org/abs/2409.10667,2024-09-16,seed
+11,344,2409.09558,7905de103b48d57be9953f45f2ecf5adb776765b,"A Statistical Viewpoint on Differential Privacy: Hypothesis Testing, Representation and Blackwell's Theorem",http://arxiv.org/abs/2409.09558,2024-09-14,citer
+12,201,2004.03002,da8bbcc7c1ec3606f6d0704074bf238ba7b479f5,Can Two Walk Together: Privacy Enhancing Methods and Preventing Tracking of Users,http://arxiv.org/abs/2004.03002,2020-04-01,ref
+13,365,2404.15686,ba26f6f48f593f3e4bc72070ec33ef9811b74ff7,Noise Variance Optimization in Differential Privacy: A Game-Theoretic Approach Through Per-Instance Differential Privacy,http://arxiv.org/abs/2404.15686,2024-04-24,citer
+14,21,2406.18940,973c096fbf8e383d97d3cf65baa45f8821527a7b,Efficient Verifiable Differential Privacy with Input Authenticity in the Local and Shuffle Model,http://arxiv.org/abs/2406.18940,2024-06-27,seed
+15,321,,7d157dfa1a9c4487d15c635d90fba12bd7a6ef65,SoK: Computational and Distributed Differential Privacy for MPC,https://www.semanticscholar.org/paper/7d157dfa1a9c4487d15c635d90fba12bd7a6ef65,2025-01-01,citer
+16,48,2504.12217,1e1397c202097b2ea908c800ff4b203f4118d822,zkVC: Fast Zero-Knowledge Proof for Private and Verifiable Computing,http://arxiv.org/abs/2504.12217,2025-04-16,seed
+17,38,1812.02890,f54eb7340972c2095af057b237b959c9c0f3ac73,Three Tools for Practical Differential Privacy,http://arxiv.org/abs/1812.02890,2018-12-07,seed
+18,151,,9ea64cdebc83666505a972e54ba73b23ab085c3e,Secure Multi-party Computation of Differentially Private Heavy Hitters,https://www.semanticscholar.org/paper/9ea64cdebc83666505a972e54ba73b23ab085c3e,2021-11-12,ref
+19,213,1702.00535,04aed47b71fd3a07a9a9d04ec9c9429a242299a6,Composing Differential Privacy and Secure Computation: A Case Study on Scaling Private Record Linkage,http://arxiv.org/abs/1702.00535,2017-02-02,ref
+20,245,,763afb9dc8650101be06053e2eb612d9e3a1ce18,Signal Processing and Machine Learning with Differential Privacy,https://www.semanticscholar.org/paper/763afb9dc8650101be06053e2eb612d9e3a1ce18,2013-08-19,ref
+21,53,2202.10209,ab0027c98c798ac0eda524dfafa43c4685ce39dc,Degree-Preserving Randomized Response for Graph Neural Networks under Local Differential Privacy,http://arxiv.org/abs/2202.10209,2022-02-21,seed
+22,424,2203.05481,8348a814012f4ac78375440887e9d0ace8ddecfa,Fully Adaptive Composition in Differential Privacy,http://arxiv.org/abs/2203.05481,2022-03-10,ref
+23,190,,90ee83e0dffc5589d79ed6af0b13176b9bfed734,On the Difficulties of Disclosure Prevention in Statistical Databases or The Case for Differential Privacy,https://www.semanticscholar.org/paper/90ee83e0dffc5589d79ed6af0b13176b9bfed734,2010-09-01,ref
+24,331,,1db36469a857567eca82578cd56a50c42132d58e,SoK: Differentially Private Publication of Trajectory Data,https://www.semanticscholar.org/paper/1db36469a857567eca82578cd56a50c42132d58e,2023-04-01,citer
+25,94,0811.2501,0821371dea070b0affe57547a2d04ee509bd7c0a,A Statistical Framework for Differential Privacy,http://arxiv.org/abs/0811.2501,2008-11-16,ref
+26,300,,ac8be9c934d6ff9ae095ebde81c8d3a57f7b918d,Cryptϵ: Crypto-Assisted Differential Privacy on Untrusted Servers,https://www.semanticscholar.org/paper/ac8be9c934d6ff9ae095ebde81c8d3a57f7b918d,2019-02-20,ref
+27,349,2304.12681,d34dcef32eda345aee02f65f9495abf385a9dbdb,Differential Privacy via Distributionally Robust Optimization,http://arxiv.org/abs/2304.12681,2023-04-25,citer
+28,214,1608.03677,8bb7cb628311ef07796c6d67ba1956dc087a81a5,Differential Privacy as a Mutual Information Constraint,http://arxiv.org/abs/1608.03677,2016-08-12,ref
+29,368,2101.10569,a5c15750a42213e95c79cacbbf81cbd6202ff321,"Differential Privacy for Industrial Internet of Things: Opportunities, Applications, and Challenges",http://arxiv.org/abs/2101.10569,2021-01-26,citer
+30,249,2107.11839,776b64acedb6e11d25a090c692434197f3306b60,Differential Privacy in the Shuffle Model: A Survey of Separations,http://arxiv.org/abs/2107.11839,2021-07-25,ref

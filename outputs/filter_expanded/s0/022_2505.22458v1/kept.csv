@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,212,,a2e433da83c6e1eb4f4486c900fdfbf1951c4d30,Universal Domain Adaptation,https://www.semanticscholar.org/paper/a2e433da83c6e1eb4f4486c900fdfbf1951c4d30,2019-06-01,ref
+2,335,,d291f7ce81164a2c5a0b9f71ef9227617fbe100c,Domain Consensus Clustering for Universal Domain Adaptation,https://www.semanticscholar.org/paper/d291f7ce81164a2c5a0b9f71ef9227617fbe100c,2021-06-01,ref
+3,28,1910.13049,7ff4f7701fa4afc9ac20415350efc2087e6776a2,Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/1910.13049,2019-10-29,seed
+4,397,,7d7884a21a85a524b3ec49b210fcf2d2a7d9eb36,Prototypical Bidirectional Adaptation and Learning for Cross-Domain Semantic Segmentation,https://www.semanticscholar.org/paper/7d7884a21a85a524b3ec49b210fcf2d2a7d9eb36,,citer
+5,159,2007.08702,277950d4c7f046f2961729ea88bd04fd1b66e7ee,DACS: Domain Adaptation via Cross-domain Mixed Sampling,http://arxiv.org/abs/2007.08702,2020-07-17,ref
+6,254,1812.02849,ef32ff21c276f1c77545a800fb07e42fab01e0a5,A Survey of Unsupervised Deep Domain Adaptation,http://arxiv.org/abs/1812.02849,2018-12-06,ref
+7,116,1809.09478,89ff54a10869113aa1d5c6754ac4928e64b54292,Taking a Closer Look at Domain Shift: Category-Level Adversaries for Semantics Consistent Domain Adaptation,http://arxiv.org/abs/1809.09478,2018-09-25,ref
+8,462,,155d3e33beb07c9f59c4884e65c782e7f3c00578,Bat: Bi-Alignment Based On Transformation in Multi-Target Domain Adaptation for Semantic Segmentation,https://www.semanticscholar.org/paper/155d3e33beb07c9f59c4884e65c782e7f3c00578,2023-06-04,citer
+9,260,1812.05418,cbe1a8b4712654f382192dc1ccaf00ddfc12f57b,DLOW: Domain Flow for Adaptation and Generalization,http://arxiv.org/abs/1812.05418,2018-12-13,ref
+10,363,2212.04227,2fac026dc7193c416cca2a7aefec470c78af4abc,Self-training via Metric Learning for Source-Free Domain Adaptation of Semantic Segmentation,http://arxiv.org/abs/2212.04227,2022-12-08,citer
+11,221,1903.06864,7ce7941ffe5220383d4e614ebcf2397e30cb27a7,Domain Generalization by Solving Jigsaw Puzzles,http://arxiv.org/abs/1903.06864,2019-03-16,ref
+12,341,1912.01805,78fd36163d6fc32dce1ad7d5b8c1203e6b212fcf,Adversarial Domain Adaptation with Domain Mixup,http://arxiv.org/abs/1912.01805,2019-12-04,ref
+13,180,1602.04433,b4929ef46d86b92753362bdd1aa7b6e3e03e6214,Unsupervised Domain Adaptation with Residual Transfer Networks,http://arxiv.org/abs/1602.04433,2016-02-14,ref
+14,344,,787b9f2a81412a05cb26269a1e2740c746192f04,ACDC: The Adverse Conditions Dataset with Correspondences for Semantic Driving Scene Understanding,https://www.semanticscholar.org/paper/787b9f2a81412a05cb26269a1e2740c746192f04,2021-10-01,ref
+15,160,2502.19316,68b2725071b7d37cefd9cacd4e65eccc34ec5066,Model Adaptation: Unsupervised Domain Adaptation Without Source Data,http://arxiv.org/abs/2502.19316,2020-06-01,ref
+16,16,1909.02620,f39efee440c8f0e3b86f010f44570a1492d9b36d,Multi-layer Domain Adaptation for Deep Convolutional Networks,http://arxiv.org/abs/1909.02620,2019-09-05,seed
+17,197,1906.03950,ae0a728d10e4c61a66021bc02b01e7bdd13030b9,Domain-Specific Batch Normalization for Unsupervised Domain Adaptation,http://arxiv.org/abs/1906.03950,2019-05-27,ref
+18,273,1812.05040,07c704709448988b6247032277b04e9190d16008,Learning Semantic Segmentation From Synthetic Data: A Geometrically Guided Input-Output Adaptation Approach,http://arxiv.org/abs/1812.05040,2018-12-12,ref
+19,264,1904.06487,afb8f92870b4856646183625771f164ef3d94f06,Semi-Supervised Domain Adaptation via Minimax Entropy,http://arxiv.org/abs/1904.06487,2019-04-13,ref
+20,380,,6ddcddb56d4825a605c70daf6157192b2b4b6173,The Eyes of the Gods: A Survey of Unsupervised Domain Adaptation Methods Based on Remote Sensing Data,https://www.semanticscholar.org/paper/6ddcddb56d4825a605c70daf6157192b2b4b6173,2022-09-03,citer
+21,272,1912.08954,3e394388b21b5f981ca272972719ecdb327a720d,An Adversarial Perturbation Oriented Domain Adaptation Approach for Semantic Segmentation,http://arxiv.org/abs/1912.08954,2019-12-18,ref
+22,150,1802.03601,e78e6cb26f4e15101a7f97522b8b20ce9e4f31d5,Deep Visual Domain Adaptation: A Survey,http://arxiv.org/abs/1802.03601,2018-02-10,ref
+23,77,2208.10716,16635757791dc58e97e014b5b1a9d232fe5669ba,Threshold-Adaptive Unsupervised Focal Loss for Domain Adaptation of Semantic Segmentation,http://arxiv.org/abs/2208.10716,2022-08-23,seed
+24,209,2003.03773,7e92c50e680819486365949ee7ef2adce7d0704b,Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation,http://arxiv.org/abs/2003.03773,2020-03-08,ref
+25,30,2302.06378,097368d420604dc33de6361c9353f62d607a967e,Semantic Image Segmentation: Two Decades of Research,http://arxiv.org/abs/2302.06378,2023-02-13,seed
+26,76,2110.11062,a66890f0fca45d6353a41baa262626136ed84e9f,Transfer Beyond the Field of View: Dense Panoramic Semantic Segmentation via Unsupervised Domain Adaptation,http://arxiv.org/abs/2110.11062,2021-10-21,seed
+27,370,,5f9ce93f82dcd9b0f9ffe4274b81682f40d86253,Source Data-free Unsupervised Domain Adaptation for Semantic Segmentation,https://www.semanticscholar.org/paper/5f9ce93f82dcd9b0f9ffe4274b81682f40d86253,2021-10-17,citer
+28,389,2204.08399,1ac47f0841d8227f258f763201daaeb6084f3fe5,Unsupervised Contrastive Domain Adaptation for Semantic Segmentation,http://arxiv.org/abs/2204.08399,2022-04-18,citer
+29,20,2405.06502,f0dce48c94bb6f91931e950b6af8eec7812ea1a6,Multi-Target Unsupervised Domain Adaptation for Semantic Segmentation without External Data,http://arxiv.org/abs/2405.06502,2024-05-10,seed
+30,81,2108.06383,5760f4882763af84ab29334ed3e10bd7e1d2289f,DensePASS: Dense Panoramic Semantic Segmentation via Unsupervised Domain Adaptation with Attention-Augmented Context Exchange,http://arxiv.org/abs/2108.06383,2021-08-13,seed

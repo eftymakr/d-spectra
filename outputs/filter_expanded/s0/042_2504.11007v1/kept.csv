@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,356,,2ce38cfb0bf3be6e875f5feb8c4b5e140587bb10,A Review of AI-Driven Techniques for Cost Optimization in Kubernetes Environments,https://www.semanticscholar.org/paper/2ce38cfb0bf3be6e875f5feb8c4b5e140587bb10,2025-04-03,citer
+2,15,2405.12311,8a11d977305ef819ce6e51889c30b72a1cbfba39,SpotKube: Cost-Optimal Microservices Deployment with Cluster Autoscaling and Spot Pricing,http://arxiv.org/abs/2405.12311,2024-05-20,seed
+3,47,2501.14753,4a021ea07653cf16a6232d7b4b0ff363a36db177,ABACUS: A FinOps Service for Cloud Cost Optimization,http://arxiv.org/abs/2501.14753,2024-12-22,seed
+4,455,2112.12595,957fb70144212c6f38e678b454003329e47a5b46,KGSecConfig: A Knowledge Graph Based Approach for Secured Container Orchestrator Configuration,http://arxiv.org/abs/2112.12595,2021-12-21,citer
+5,436,,8e853411a33651b57251f5f2bac46b774a180607,"Helm Charts for Kubernetes Applications: Evolution, Outdatedness and Security Risks",https://www.semanticscholar.org/paper/8e853411a33651b57251f5f2bac46b774a180607,2023-05-01,citer
+6,405,,8c04aa290c7474ffe068deb1bcfb2b69e197dafa,PerfSPEC: Performance Profiling-Based Proactive Security Policy Enforcement for Containers,https://www.semanticscholar.org/paper/8c04aa290c7474ffe068deb1bcfb2b69e197dafa,2025-03-01,citer
+7,433,,ed844a40fe55aa46ce954faa9385c6a309dd62b9,Digital Twinning for Microservice Architectures,https://www.semanticscholar.org/paper/ed844a40fe55aa46ce954faa9385c6a309dd62b9,2023-05-28,citer
+8,397,,f6c9c9e2a9cb987e1c533c24fdede7de37b7b184,Research and Implementation of Container Based Application Orchestration Service Technology,https://www.semanticscholar.org/paper/f6c9c9e2a9cb987e1c533c24fdede7de37b7b184,2024-03-01,citer
+9,440,,4cb78da23ad10b8c967b4f2b88d661eef251e538,Hybrid Deep Learning Approach for Automatic Dos/Ddos Attacks Detection in Software Defined Networks,https://www.semanticscholar.org/paper/4cb78da23ad10b8c967b4f2b88d661eef251e538,2023-03-16,citer
+10,216,2010.10350,01b0fa40b9f64af8ba171dec445cfed90b7476f0,Resource Management Schemes for Cloud-Native Platforms with Computing Containers of Docker and Kubernetes,http://arxiv.org/abs/2010.10350,2020-10-20,ref
+11,0,2207.01222,64c07170aa613cd16a1ae0a8dd17cf9aa277f3ff,KubeAdaptor: A Docking Framework for Workflow Containerization on Kubernetes,http://arxiv.org/abs/2207.01222,2022-07-04,seed
+12,105,2408.02269,8ef1ad734154b03ad922a6deb028475d9a7671ce,Nonlinear Perturbation-Based Non-Convex Optimization Over Time-Varying Networks,http://arxiv.org/abs/2408.02269,2024-08-05,seed
+13,416,,e188f0529f0e049c3dfaa4d8f961b4df96ccc0f2,"Availability, Scalability, and Security in the Migration from Container-Based to Cloud-Native Applications",https://www.semanticscholar.org/paper/e188f0529f0e049c3dfaa4d8f961b4df96ccc0f2,2024-08-09,citer
+14,415,2409.04647,63585421a7fd8d31d51f8cdfa869386da6d3471d,The Kubernetes Security Landscape: AI-Driven Insights from Developer Discussions,http://arxiv.org/abs/2409.04647,2024-09-06,citer
+15,460,,3c2ac07d840d148085dc50dfa5bb9aebd33fabc9,‘Under-reported’ Security Defects in Kubernetes Manifests,https://www.semanticscholar.org/paper/3c2ac07d840d148085dc50dfa5bb9aebd33fabc9,2021-06-01,citer
+16,84,2501.05323,565c3a1b4c2b2f5635a171ec2d481870d311c6f2,Distributed Learning and Inference Systems: A Networking Perspective,http://arxiv.org/abs/2501.05323,2025-01-09,seed
+17,417,2408.03714,72cabc44de45c9f5b2a3eb4088aed4e7e33e51ed,Centralized Defense: Logging and Mitigation of Kubernetes Misconfigurations with Open Source Tools,http://arxiv.org/abs/2408.03714,2024-08-07,citer
+18,357,2104.00181,b2389b8f52e567af01f5967d2df105908a7b36dc,Average-Cost Optimality Results for Borel-Space Markov Decision Processes with Universally Measurable Policies,http://arxiv.org/abs/2104.00181,2021-04-01,citer
+19,450,,57eca603f1cec894dee5e39fa02920cf4f6d4693,Proposta de análise de desempenho no uso de políticas segurança de rede nativas Kubernetes vs. SPIFFE,https://www.semanticscholar.org/paper/57eca603f1cec894dee5e39fa02920cf4f6d4693,2022-04-18,citer
+20,461,,33146c3c1039f1c3e64dd00516816227b5af7faf,Evaluating Service-Oriented and Microservice Architecture Patterns to Deploy eHealth Applications in Cloud Computing Environment,https://www.semanticscholar.org/paper/33146c3c1039f1c3e64dd00516816227b5af7faf,2021-05-11,citer
+21,454,,53cd4913e91c39d9f7d968093b8e7b217bd296ba,A secure cross‐organizational container deployment approach to enable ad hoc collaborations,https://www.semanticscholar.org/paper/53cd4913e91c39d9f7d968093b8e7b217bd296ba,2021-12-30,citer
+22,54,2410.21006,3707097edbb38ac7c2a54c4d621505d1d11fb9dc,A Review of Graph-Powered Data Quality Applications for IoT Monitoring Sensor Networks,http://arxiv.org/abs/2410.21006,2024-10-28,seed
+23,322,,b3f25de269cec4fb9786697342259994537766f2,Explicit Bounds for Some Functions of Prime Numbers,https://www.semanticscholar.org/paper/b3f25de269cec4fb9786697342259994537766f2,,ref
+24,259,,7177db24e5eb5cf5f71853000e992765afeae77b,Synthesizing Continuous Deployment Practices Used in Software Development,https://www.semanticscholar.org/paper/7177db24e5eb5cf5f71853000e992765afeae77b,2015-08-03,ref
+25,163,1003.1466,1ef9af44d1448bb9d6723889dc77f8afccfd9ddd,Firefly Algorithms for Multimodal Optimization,http://arxiv.org/abs/1003.1466,2009-10-26,ref
+26,138,,30ff83b4b50441b56612f538c18195213b055762,Average Cost Optimal Stationary Policies in Infinite State Markov Decision Processes with Unbounded Costs,https://www.semanticscholar.org/paper/30ff83b4b50441b56612f538c18195213b055762,1989-08-01,ref
+27,142,,320d1f87a6ef0bd1bfc0baa9281af80a1a7aba3d,General irreducible Markov chains and non-negative operators: Notes and comments,https://www.semanticscholar.org/paper/320d1f87a6ef0bd1bfc0baa9281af80a1a7aba3d,,ref
+28,124,,4f607f03272e4d62708f5b2441355f9e005cb452,Convex Optimization,https://www.semanticscholar.org/paper/4f607f03272e4d62708f5b2441355f9e005cb452,2004-03-01,ref
+29,119,,37ae0ead03605de4c72f6d77af19b9001c0937f9,An algorithm for quadratic programming,https://www.semanticscholar.org/paper/37ae0ead03605de4c72f6d77af19b9001c0937f9,1956-03-01,ref
+30,335,,d0060c6fb5a48fab94d3eddcdf5a162643197e51,Gradient-based selection of cross sections: a novel approach for optimal frame structure design,https://www.semanticscholar.org/paper/d0060c6fb5a48fab94d3eddcdf5a162643197e51,2017-09-05,ref

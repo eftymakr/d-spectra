@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,17,2104.08490,766e5e5a0d6ff061ccc3a83444e26096d359a84d,Dual Metric Learning for Effective and Efficient Cross-Domain Recommendations,http://arxiv.org/abs/2104.08490,2021-04-17,seed
+2,40,2405.17890,5f4364f7138f9525df291b16799d1128dd3b8fad,SLMRec: Distilling Large Language Models into Small for Sequential Recommendation,http://arxiv.org/abs/2405.17890,2024-05-28,seed
+3,21,2401.04971,97f8dd529cb2d4a71e818c126b189c6d8308f245,A Survey on Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2401.04971,2024-01-10,seed
+4,7,2304.03891,4ef2669f17aa5126561fa57f1e8be8739d925969,Contrastive Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2304.03891,2022-10-17,seed
+5,60,2406.11156,d4c8d6ca4f71934a45ed714720b515216ec50e3b,DELRec: Distilling Sequential Pattern to Enhance LLMs-Based Sequential Recommendation,http://arxiv.org/abs/2406.11156,2024-06-17,seed
+6,58,2309.09261,41c3745b834cb3147cc956d9d39e86028649b1e9,Leveraging Large Language Models for Sequential Recommendation,http://arxiv.org/abs/2309.09261,2023-09-14,seed
+7,48,2406.03085,ee44c5421131ce49987ed6208113ae4cc8efb963,Exploring User Retrieval Integration towards Large Language Models for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2406.03085,2024-06-05,seed
+8,8,2502.15694,dddd245b6b421b2a98c4ba0dec7275006f625c7f,Image Fusion for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2502.15694,2024-12-31,seed
+9,22,2311.04760,051362c83e2dd35fd08928748b8ebb38f2fd50c0,Towards Open-world Cross-Domain Sequential Recommendation: A Model-Agnostic Contrastive Denoising Approach,http://arxiv.org/abs/2311.04760,2023-11-08,seed
+10,6,2311.08272,7fcc1c7bc9d1f763022b7a46eb916d2d6c36af36,Mixed Attention Network for Cross-domain Sequential Recommendation,http://arxiv.org/abs/2311.08272,2023-11-14,seed
+11,19,2405.20710,2f4343d9c84f2106585e322795dd5548728d6341,i2VAE: Interest Information Augmentation with Variational Regularizers for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2405.20710,2024-05-31,seed
+12,25,2408.08209,bed6c75735cb1899a1e5d027cc0d27f6ea70bbff,Modeling Domain and Feedback Transitions for Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2408.08209,2024-08-15,seed
+13,0,2203.16942,2d7dca71ebe1f438ee2fb2d0fa1907c1612da355,Sequential Recommendation with User Evolving Preference Decomposition,http://arxiv.org/abs/2203.16942,2022-03-31,seed
+14,30,2206.08050,167481f48534486a21995dc966a49a355da65f2b,Time Interval-Enhanced Graph Neural Network for Shared-Account Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2206.08050,2022-06-16,seed
+15,24,2309.08420,099f4dde6a8a32d9310b854d90341af44d853562,FedDCSR: Federated Cross-domain Sequential Recommendation via Disentangled Representation Learning,http://arxiv.org/abs/2309.08420,2023-09-15,seed
+16,34,2409.14810,dbca5e8b29066f2393a90a93bcba893e42b2e78c,Pre-trained Language Model and Knowledge Distillation for Lightweight Sequential Recommendation,http://arxiv.org/abs/2409.14810,2024-09-23,seed
+17,12,2311.04590,34a42950498dddcc7ebc5ab7048cba2d0cb97274,Rethinking Cross-Domain Sequential Recommendation under Open-World Assumptions,http://arxiv.org/abs/2311.04590,2023-11-08,seed
+18,74,2211.11191,76258d71923ec46e2f24a043c1a53359e67fab30,Correlative Preference Transfer with Hierarchical Hypergraph Network for Multi-Domain Recommendation,http://arxiv.org/abs/2211.11191,2022-11-21,seed
+19,15,2206.08088,69a66c63c5bcce91bd4623f6c6e8b12859614e1e,Reinforcement Learning-Enhanced Shared-Account Cross-Domain Sequential Recommendation,http://arxiv.org/abs/2206.08088,2022-06-16,seed
+20,35,2409.16674,52a9002cb9d5e342d10326ed7b638dfe7ec118a3,A Prompting-Based Representation Learning Method for Recommendation with Large Language Models,http://arxiv.org/abs/2409.16674,2024-09-25,seed
+21,59,2408.14238,c15882f26916814b48230eedef314db8ba943819,Are LLM-based Recommenders Already the Best? Simple Scaled Cross-entropy Unleashes the Potential of Traditional Sequential Recommenders,http://arxiv.org/abs/2408.14238,2024-08-26,seed
+22,10,1803.01542,15a8327550516a29ae957e8cf18653c99ee377b5,Cross-domain novelty seeking trait mining for sequential recommendation,http://arxiv.org/abs/1803.01542,2018-03-05,seed
+23,47,2310.00905,72e05fac8cf01593f70c63e16385a7bf6fd0fe09,All Languages Matter: On the Multilingual Safety of Large Language Models,http://arxiv.org/abs/2310.00905,2023-10-02,seed
+24,46,2407.08029,0803ac7e525445c541bc0a14b77fc7cfe9cc700e,A Critical Review of Causal Reasoning Benchmarks for Large Language Models,http://arxiv.org/abs/2407.08029,2024-07-10,seed
+25,65,1905.13030,aba8be59329ce7c0bb8cad7cac01ffba6a4ea1ee,Deep Cross Networks with Aesthetic Preference for Cross-domain Recommendation,http://arxiv.org/abs/1905.13030,2019-05-29,seed
+26,28,2105.03300,c6b8b32a0e8a20bb454344b5706c777bf93b2de0,DA-GCN: A Domain-aware Attentive Graph Convolution Network for Shared-account Cross-domain Sequential Recommendation,http://arxiv.org/abs/2105.03300,2021-05-07,seed
+27,54,2305.03715,95fb44d8ddf3e62a7a0023a9ed6be7b3d840cda2,Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management,http://arxiv.org/abs/2305.03715,2023-05-05,seed
+28,42,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+29,51,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+30,44,2407.01505,5580ad685438d871923ded77e49b415316e6f101,Self-Cognition in Large Language Models: An Exploratory Study,http://arxiv.org/abs/2407.01505,2024-07-01,seed

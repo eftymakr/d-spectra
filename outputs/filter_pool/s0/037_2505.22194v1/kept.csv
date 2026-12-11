@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,37,2411.17847,2884ccb1da414651cb908959e5591cbb14e6bd08,SoftmAP: Software-Hardware Co-Design for Integer-Only Softmax on Associative Processors,http://arxiv.org/abs/2411.17847,2024-11-26,seed
+2,6,2205.15836,d0bc2b31b4e6afce9caf0f315e9a7d2c94ccd9fb,Surface Analysis with Vision Transformers,http://arxiv.org/abs/2205.15836,2022-05-31,seed
+3,40,2402.10930,cf766291d3c534c7ef972af0ae22e6ca68449faa,ConSmax: Hardware-Friendly Alternative Softmax with Learnable Parameters,http://arxiv.org/abs/2402.10930,2024-01-31,seed
+4,23,2302.09108,6bdafb965e94c5240db2c30f20c37c4b4dd0e451,ViTA: A Vision Transformer Inference Accelerator for Edge Applications,http://arxiv.org/abs/2302.09108,2023-02-17,seed
+5,24,2503.02891,03277a0133cdc7c1449980a8da40fab191796f88,Vision Transformers on the Edge: A Comprehensive Survey of Model Compression and Acceleration Strategies,http://arxiv.org/abs/2503.02891,2025-02-26,seed
+6,3,2410.12614,1690315122fa53973444832cbba20481fe136a8f,Mixed-precision finite element kernels and assembly: Rounding error analysis and hardware acceleration,http://arxiv.org/abs/2410.12614,2024-10-16,seed
+7,1,1801.06027,04210d437f92e6146014f2bb8beb4cc7067b1b1c,In-RDBMS Hardware Acceleration of Advanced Analytics,http://arxiv.org/abs/1801.06027,2018-01-08,seed
+8,36,2009.08605,b6451cfb71be72f8f9e0f5d2f529fea231adb382,Hardware Accelerator for Multi-Head Attention and Position-Wise Feed-Forward in the Transformer,http://arxiv.org/abs/2009.08605,2020-09-08,seed
+9,9,2211.08110,ec68079f15b620a8a7ad19b3477f895e2ecf193d,HeatViT: Hardware-Efficient Adaptive Token Pruning for Vision Transformers,http://arxiv.org/abs/2211.08110,2022-11-15,seed
+10,39,2402.10118,63f2bc19de0954f27261aaba00780eb8970b2fdd,Reusing Softmax Hardware Unit for GELU Computation in Transformers,http://arxiv.org/abs/2402.10118,2024-02-15,seed
+11,4,2405.00314,3b62644272dc3a8c3f4698e29aa5d55cbc19e660,Model Quantization and Hardware Acceleration for Vision Transformers: A Comprehensive Survey,http://arxiv.org/abs/2405.00314,2024-05-01,seed
+12,65,2505.14201,59ac68c4ac411cfdc678f67074f23c9a2a6615fe,FLASH-D: FlashAttention with Hidden Softmax Division,http://arxiv.org/abs/2505.14201,2025-05-20,seed
+13,2,2303.15105,af21d7b29a8b48967d0151a0b86f15d755eba02b,Vision Transformer With Quadrangle Attention,http://arxiv.org/abs/2303.15105,2023-03-27,seed
+14,44,2005.02372,e3439b384c5e5cf81d68968a9c523da968fd96a1,Community Detection Clustering via Gumbel Softmax,http://arxiv.org/abs/2005.02372,2020-05-05,seed
+15,38,1805.02867,ec1f582446aa24f3f0920123ee6f05feea0b5e0a,Online normalizer calculation for softmax,http://arxiv.org/abs/1805.02867,2018-05-08,seed
+16,0,2210.15722,6e61302b0c6d5c6323e8ec0bc04f866b05de7c6b,PatchRot: A Self-Supervised Technique for Training Vision Transformers,http://arxiv.org/abs/2210.15722,2022-10-27,seed
+17,74,2504.08729,11fe7b9236477c5ed162b0746d2083067c13f706,Steering CLIP's vision transformer with sparse autoencoders,http://arxiv.org/abs/2504.08729,2025-04-11,seed
+18,62,2305.13649,f434284ec0bb16e9c14060a569c66d2b71c1bbe3,Analog Implementation of the Softmax Function,http://arxiv.org/abs/2305.13649,2023-05-23,seed
+19,8,2103.13023,b9ce9fea4634d6bfed5af2f4de410822295b3630,Can Vision Transformers Learn without Natural Images?,http://arxiv.org/abs/2103.13023,2021-03-24,seed
+20,15,2209.07474,5aaf4a98958a63ec564d46edd6be9ad632d2f37a,On the Surprising Effectiveness of Transformers in Low-Labeled Video Recognition,http://arxiv.org/abs/2209.07474,2022-09-15,seed
+21,73,2402.05964,a74a20be53e5767648b5970e30b2d81a9ba8293f,A Survey on Transformer Compression,http://arxiv.org/abs/2402.05964,2024-02-05,seed
+22,63,2412.00214,954701e2192ebd4e30d50b79b690927513c6a273,C2HLSC: Leveraging Large Language Models to Bridge the Software-to-Hardware Design Gap,http://arxiv.org/abs/2412.00214,2024-11-29,seed
+23,35,2010.01177,becfb80d151aa691f69841f4db79569315a3316b,GAFL: Global adaptive filtering layer for computer vision,http://arxiv.org/abs/2010.01177,2020-10-02,seed
+24,17,2204.13791,7e530c962d8f0edbf06d01e76e2436d0148a6989,Depth Estimation with Simplified Transformer,http://arxiv.org/abs/2204.13791,2022-04-28,seed
+25,76,2201.00978,ab00d5e3183cd8d49f62b1424c2503fd1e6edaee,PyramidTNT: Improved Transformer-in-Transformer Baselines with Pyramid Architecture,http://arxiv.org/abs/2201.00978,2022-01-04,seed
+26,10,2104.02251,70e5b9bd2b2d402b6d2a903df17f3272a8a1c598,Being-ahead: Benchmarking and Exploring Accelerators for Hardware-Efficient AI Deployment,http://arxiv.org/abs/2104.02251,2021-04-06,seed
+27,11,2206.10552,6be32b4321f95b79bb2e37feeab0c3c7f902195e,Vicinity Vision Transformer,http://arxiv.org/abs/2206.10552,2022-06-21,seed
+28,16,1909.10225,d3bebb7c790fa4c033a30fab6b846a845c2d0487,WiCV 2019: The Sixth Women In Computer Vision Workshop,http://arxiv.org/abs/1909.10225,2019-06-01,seed
+29,26,2310.05572,982ade8f36baebd46be59682032a22f56d47d8ba,A Simple and Robust Framework for Cross-Modality Medical Image Segmentation applied to Vision Transformers,http://arxiv.org/abs/2310.05572,2023-10-02,seed
+30,19,1409.1484,d317bf369e62fca415d54b091d9025b9e0e63181,The Evolution of First Person Vision Methods: A Survey,http://arxiv.org/abs/1409.1484,2014-09-04,seed

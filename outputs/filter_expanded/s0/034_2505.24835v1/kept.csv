@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,60,2503.06928,7d4a6b0e88ae88608b589288de00f0dd60c18794,FinTSBridge: A New Evaluation Suite for Real-world Financial Prediction with Advanced Time Series Models,http://arxiv.org/abs/2503.06928,2025-03-10,seed
+2,435,2405.13810,ef564011ceac0666afdc0001cb58aae8437000f0,Leveraging 2D Information for Long-term Time Series Forecasting with Vanilla Transformers,http://arxiv.org/abs/2405.13810,2024-05-22,citer
+3,498,,,Combining domain knowledge and statistical models in time series analysis,,2007-02-27,seed
+4,192,2303.06053,59694c8dce4f13db2f486eb8102459a3f7c23da6,TSMixer: An all-MLP Architecture for Time Series Forecasting,http://arxiv.org/abs/2303.06053,2023-03-10,ref
+5,452,2308.11200,9ea883e5ec2806f60f3126958444026f67cdcd92,SegRNN: Segment Recurrent Neural Network for Long-Term Time-Series Forecasting,http://arxiv.org/abs/2308.11200,2023-08-22,citer
+6,447,2311.18780,45764b63afd54d1ea67dada26addc5fd804b37c7,MultiResFormer: Transformer with Adaptive Multi-Resolution Modeling for General Time Series Forecasting,http://arxiv.org/abs/2311.18780,2023-11-30,citer
+7,369,,720f489203d352b77bc371b0b5f8cb9299cb1d72,A Study of Foundation Models for Large-scale Time-series Forecasting,https://www.semanticscholar.org/paper/720f489203d352b77bc371b0b5f8cb9299cb1d72,2024-12-15,citer
+8,401,,6cf145b7a156034a4c8957c16cedabbd22be7136,A comprehensive survey of deep learning for time series forecasting: architectural diversity and open challenges,https://www.semanticscholar.org/paper/6cf145b7a156034a4c8957c16cedabbd22be7136,2025-04-23,citer
+9,413,,6500e0a48452ee1d5a2cc4de47512e553f6a88a5,Deep learning-based time series forecasting,https://www.semanticscholar.org/paper/6500e0a48452ee1d5a2cc4de47512e553f6a88a5,2024-11-25,citer
+10,12,2107.03743,d51e574afe057309dc7aa785d77224aed2ab2f38,Probabilistic Time Series Forecasting with Implicit Quantile Networks,http://arxiv.org/abs/2107.03743,2021-07-08,seed
+11,262,1905.12417,6a5f817fd8be2d89b492a3592b9f4e69d818b537,Deep Factors for Forecasting,http://arxiv.org/abs/1905.12417,2019-05-24,ref
+12,238,1807.00263,6f55f2234a002c69001df8ef9108cb86f1dfa506,Accurate Uncertainties for Deep Learning Using Calibrated Regression,http://arxiv.org/abs/1807.00263,2018-07-01,ref
+13,241,2002.06103,be2a43bfd092781058e2a1597335061d3dc5d5ce,Multi-variate Probabilistic Time Series Forecasting via Conditioned Normalizing Flows,http://arxiv.org/abs/2002.06103,2020-02-14,ref
+14,482,2410.13253,c1ee1d42a8fce8574f885fcb0810936e5e20b42c,Conditional Denoising Meets Polynomial Modeling: A Flexible Decoupled Framework for Time Series Forecasting,http://arxiv.org/abs/2410.13253,2024-10-17,citer
+15,404,2504.07654,cfa51c4e9975850a452be2440d8148ddb15cd847,ms-Mamba: Multi-scale Mamba for Time-Series Forecasting,http://arxiv.org/abs/2504.07654,2025-04-10,citer
+16,119,1704.04110,4eebe0d12aefeedf3ca85256bc8aa3b4292d47d9,DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks,http://arxiv.org/abs/1704.04110,2017-04-13,ref
+17,278,2402.02592,4a111f7a3b56d0468f13104999844885157ef17d,Unified Training of Universal Time Series Forecasting Transformers,http://arxiv.org/abs/2402.02592,2024-02-04,ref
+18,112,2502.18410,2e3f796b7c9675e9878d4f41556339c138400bb3,TSKANMixer: Kolmogorov-Arnold Networks with MLP-Mixer Model for Time Series Forecasting,http://arxiv.org/abs/2502.18410,2025-02-25,seed
+19,30,2410.19025,13c105ed0efb051a2969d4394a8edf73c228c0c4,Large Language Models for Financial Aid in Financial Time-series Forecasting,http://arxiv.org/abs/2410.19025,2024-10-24,seed
+20,106,2407.02641,7d4b412399f89c9cd66cffc4ab811b74172dcc63,Learning Graph Structures and Uncertainty for Accurate and Calibrated Time-series Forecasting,http://arxiv.org/abs/2407.02641,2024-07-02,seed
+21,53,2005.12496,431f6c6fbce87e643c40e366252dbd7ea35ebce1,Improving Regression Uncertainty Estimates with an Empirical Prior,http://arxiv.org/abs/2005.12496,2020-05-26,seed
+22,453,,151942b084ece11084dec2970598fd5d495e1bbc,Deterministic to Probabilistic Time Series Forecasting by Recurrent Neural Network with Variational Residual Boosting,https://www.semanticscholar.org/paper/151942b084ece11084dec2970598fd5d495e1bbc,2023-08-18,citer
+23,383,2410.17159,7871420ed5b3abdc8d7aed30ab3ca518e9f85987,LiNo: Advancing Recursive Residual Decomposition of Linear and Nonlinear Patterns for Robust Time Series Forecasting,http://arxiv.org/abs/2410.17159,2024-10-22,citer
+24,438,2405.00946,896c83e6dbd42621cb5c084bfc477802ed198b14,SparseTSF: Modeling Long-term Time Series Forecasting with 1k Parameters,http://arxiv.org/abs/2405.00946,2024-05-02,citer
+25,54,2304.04912,3dd06f96577016d923d3d8da0e283286fa237c13,Financial Time Series Forecasting using CNN and Transformer,http://arxiv.org/abs/2304.04912,2023-04-11,seed
+26,29,2407.06390,b21605b67376e0377590d3cdfb99e3c43495b865,JANET: Joint Adaptive predictioN-region Estimation for Time-series,http://arxiv.org/abs/2407.06390,2024-07-08,seed
+27,201,2304.08424,2ced138789c8a1c39f0f57c8fbb18b94e6ed8034,Long-term Forecasting with TiDE: Time-series Dense Encoder,http://arxiv.org/abs/2304.08424,2023-04-17,ref
+28,292,,0600a8982abb5ce087efd6ded007c19e4bfcad5d,Deep Learning for Time Series Forecasting: A Survey,https://www.semanticscholar.org/paper/0600a8982abb5ce087efd6ded007c19e4bfcad5d,2020-12-03,ref
+29,47,1801.08007,a9e80c8a37d7e4cbd1d4f9b2bf42cfcd4c83e611,Financial density forecasts: A comprehensive comparison of risk-neutral and historical schemes,http://arxiv.org/abs/1801.08007,2018-01-24,seed
+30,138,1409.3215,cea967b59209c6be22829699f05b8b1ac4dc092d,Sequence to Sequence Learning with Neural Networks,http://arxiv.org/abs/1409.3215,2014-09-10,ref

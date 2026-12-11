@@ -1,6 +1,8 @@
 # D-SPECTRA: what we did and what we found
 
-*Eftychia Makri and Mateo Bastidas · state as of Nov 6, 2026. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, section 4); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both halves of the project: Eftychia's side (directed SPECTRA, citation graphs, selection experiments) and Mateo's side (DeepScholar-base reproduction, frozen candidate pools). Every number in a table is generated directly from the result files listed in [section 6](#6-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
+*Eftychia Makri and Mateo Bastidas · state as of Nov 29, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, section 4); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both halves of the project: Eftychia's side (directed SPECTRA, citation graphs, selection experiments) and Mateo's side (DeepScholar-base reproduction, frozen candidate pools). Every number in a table is generated directly from the result files listed in [section 6](#6-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
+
+> **Correction (Nov 24–29; bug 5, section 4).** Every report our writer produced on Nov 2–6 was cut at 512 generated tokens per model call. The judged numbers in summary items 19–20, sections 3.20–3.21 and section 5 item 4 therefore come from truncated reports; they are kept below as run and marked. The corrected rerun for search seed 0 is section 3.25: the nugget-coverage tie between our methods and the baseline holds, the oracle now separates from the baseline after Holm, and the statement that the judge is the limit is withdrawn. Nothing on recall (sections 3.1–3.19 and 3.22–3.24) is affected.
 
 ## Contents
 
@@ -47,12 +49,14 @@
 | E20 | Rank caps 64 and 128 on the frontier | All 63 graphs, cv fits | Does held-out link prediction keep improving above the rank cap (SPECTRA's regime criterion)? |
 | E21 | An inductive citing role for the query | All 63 graphs; 1,260 pseudo-queries, then the 43 real held-out queries | Can the query be placed in the fitted citing-role space from its text, instead of averaging anchors? |
 | E22 | The sparsification frontier | All 63 graphs, the cv fits refitted with 50%, 25% and 10% of the citations | At what citation density would capacity control have mattered, and where do the benchmark's graphs sit relative to it? |
+| E23 | Selection on the half-density graphs | All 63 graphs with half of the citations, three random thinnings, refitted | Does the capacity control that helps prediction at half density (E22) also help selection there? |
 | **Judged** | **The writer and judge on every frozen list** | **Seed 0, 63 queries, 9 systems through the same writer and the same local judge; then seeds 1 and 2, 8 systems each** | **The endpoint the proxy stood in for: judged nugget coverage against DeepScholar-base's own picks, at a third of the tokens** |
 | E18 | The fitted modes as the report's taxonomy | The three graph lists, same writer and judge | Does organising the report by the spectral modes help? (null by construction, 3.21) |
+| Judged, corrected | The writer rerun without the 512-token cap (bug 5) | Seed 0, the 43 held-out queries, 8 systems, same writer and judge | Do the judged conclusions survive complete reports? |
 
 **Main results:**
 
-Items 1–18 and 21–23 are on the proxy metric: recall of the references the human authors cited in the related-work section (E21 also uses the graph's own citations as ground truth; E22 is held-out citation prediction only). Items 19–20 are the judged evaluation: every frozen list through the same writer and the same local judge (sections 3.20–3.21).
+Items 1–18 and 21–24 are on the proxy metric: recall of the references the human authors cited in the related-work section (E21 also uses the graph's own citations as ground truth; E22 is held-out citation prediction only). Items 19–20 are the judged evaluation: every frozen list through the same writer and the same local judge (sections 3.20–3.21). **Items 19–20 were computed on reports cut short by bug 5; item 25 is the corrected rerun.**
 
 1. **Main result (E6, 43 held-out queries, matched budget B = kept, about 21 papers).** D-SPECTRA recovers **0.120** of the human-cited references. DeepScholar-base's own picks recover **0.047** (+0.073, better on 29 queries and worse on 5, p < 0.001). Fixed-k gets **0.059** (p < 0.001), and relevance-only selection over the same expanded graph, the main ablation in its α = 1 reading, gets **0.090** (+0.030, 22 vs 5 queries, p = 0.006). D-SPECTRA also beats Vendi, semantic modes and symmetrized SPECTRA (p ≤ 0.038). Averaged over Mateo's three search seeds with a Holm correction over 16 comparisons (E12), D-SPECTRA (0.115) still beats relevance only (0.090, Holm p = 0.030), fixed-k and DeepScholar-base's picks (0.044).
 2. **But it is not the best method.** It ties most-cited (0.096, p = 0.19). Plain spectral baselines do as well or better: USVT 0.138 (D-SPECTRA −0.018, p = 0.066; USVT ahead at B = 20, 30 and 45, p ≤ 0.036) and raw SVD 0.134 (−0.014, p = 0.087). Seed-averaged: D-SPECTRA vs USVT −0.020, Holm p = 0.28.
@@ -96,6 +100,8 @@ Items 1–18 and 21–23 are on the proxy metric: recall of the references the h
 21. **E20: rank cap 32 is binding by SPECTRA's criterion, by 0.002 AUC.** Held-out link prediction at η = 0 improves from 0.9585 to 0.9607 at cap 64 (59 wins / 4 losses) and 0.9611 at cap 128 (Holm p < 0.001 both), and is flat between 64 and 128, where d_ev stops at 44–46. E9 had shown recall unchanged at those caps; the extra modes improve the citation model by an amount selection cannot feel.
 22. **E21: giving the query its own fitted citing role is the best selector against graph ground truth and changes nothing against the human one.** On 1,260 pseudo-queries (pool papers removed from their graph, their in-graph references as the target) a ridge map from text to the fitted citing factors recovers 0.303 at B = 15 (mixed with relevance) against 0.281 for SPECTRA co-citation and 0.244 for USVT co-citation + relevance, winning on 31–42 of 43 held-out graphs (Holm p < 0.001). On the 43 real queries, with the human-cited references as the target, it gets 0.165 against 0.175 and 0.168 (Holm p ≥ 0.64). By the rule written beforehand, the gap that remains is in the human reference lists, not in the predictor.
 23. **E22: capacity control starts to matter at half the citations, and the benchmark's graphs sit just above that density.** Refitting the η grid with half of each graph's citations (2,370 instead of 4,704), the smallest model on the grid (d_ev ≈ 4) beats η = 0 (d_ev ≈ 30) on 52 of 63 graphs, by +0.011 held-out AUC (Holm p < 0.001 against the full graphs' −0.001), and the best η is −0.1 on 47 of 63 graphs. At a quarter and a tenth of the citations the frontier turns U-shaped: η = 0 is best again, the intermediate capacities are 0.02–0.13 AUC worse, and the smallest model loses outright at a tenth (−0.083, 59 of 63 graphs). The density at which SPECTRA's η would have changed our fits is a factor of two below DeepScholar-Bench's graphs, and only there; thinner graphs are not helped by the penalty either.
+24. **E23: at half density, the smaller model that predicts better selects worse.** On three random thinnings to half the citations, choosing η by held-out links (d_ev 7.4 instead of 30.3) lowers D-SPECTRA's held-out recall from 0.128 to 0.099 (7 wins / 25 losses, Holm p = 0.004); d_ev = 8 and the query link are not significantly different from η = 0. The model-based link scores lose less from thinning than the count-based ones (SPECTRA co-citation 0.168 → 0.154, USVT co-citation 0.175 → 0.148) and become nominally the best, not significantly (+0.008, Holm p = 0.23). E22's capacity benefit is confined to prediction.
+25. **Judged, corrected (bug 5): the tie between the methods holds on complete reports, and the oracle separates.** With the cap removed (introductions of 520–569 words instead of 385–406), seed 0, 43 held-out queries: nugget coverage is 0.052 for the baseline, 0.048–0.071 for our six methods (every Holm p = 1.0; D-SPECTRA −0.001, 5 wins / 5 losses) and 0.144 for the oracle (+0.091, 15 / 2, Holm p = 0.005; on the truncated reports +0.046, Holm 0.087). Reference coverage is above the baseline for every graph method (+0.074 to +0.103, uncorrected p ≤ 0.007) and coverage relevance by +0.19 to +0.25. Item 19's tie stands for the methods; its explanation does not: this writer and judge do resolve a retrieval difference as large as the oracle's once the reports are complete. Seeds 1–2 are not rerun, and Mateo's GPT-4.1 rejudge of the corrected reports is pending.
 
 ---
 
@@ -109,7 +115,7 @@ For each query, D-SPECTRA builds a local **directed citation graph** (the search
 | 2. Per-query graphs, fit directed SPECTRA and raw SVD; gate: d_ev must correlate with judged coverage | **Done; the gate fails.** Graphs and fits for all 63 queries × 3 search seeds. On recall, higher d_ev(S) goes with lower recall; on the judge's nugget coverage of DeepScholar-base's reports, d_ev(S) does not track it (ρ = −0.07 and −0.03). It tracks claim coverage weakly (E12) | Eftychia |
 | 3. Selection-only D-SPECTRA with core ablations | **Done on the proxy** (E6, E8–E17) **and judged on seed 0** (3.20): the judge does not separate D-SPECTRA from the baseline or from any other method. Selection lists for every frozen method and the oracle are exported for all three seeds (E12) | Eftychia |
 | 4. Closed-loop acquisition and stopping | Not started; the "coverage lost by stopping early" diagnostic is therefore not done either | — |
-| 5. Full runs, seeds, significance, judge spot-checks | **Partly.** Three search seeds and three fit seeds, Holm-corrected paired tests on recall (E12); writer and judge on every frozen list for seed 0 with Holm-corrected paired tests and the cost–coverage frontier (3.20). Not done: seeds 1–2 through the writer and judge, blinded judge spot-checks, a second backbone, the public release | — |
+| 5. Full runs, seeds, significance, judge spot-checks | **Partly.** Three search seeds and three fit seeds, Holm-corrected paired tests on recall (E12); writer and judge on every frozen list for seed 0 with Holm-corrected paired tests and the cost–coverage frontier (3.20). Seeds 1–2 were judged on Nov 5–6, on truncated reports (bug 5); the corrected rerun covers seed 0 (3.25). Not done: blinded judge spot-checks, a second backbone, the public release | — |
 
 ---
 
@@ -334,6 +340,14 @@ E19 and E20 found the held-out capacity frontier flat: every d_ev from 4 to 45 p
 - **Rules, written before any run** (`scratchpad/sparse_rules.md`). The 63 depth-1 graphs with all nodes kept and a random fraction keep ∈ {0.5, 0.25, 0.1} of the citations (one generator seed per graph, the same at every level); the cv fit as in E8 (`fit_variants.py --fits cv --edge_keep`: the 7-η grid from −0.1 to 0.06, rank 32, 6,000 epochs, β_max = 5, 10% of the remaining citations held out plus as many non-citations); keep = 1.0 is E8's cv fit. Per graph: gain = best held-out AUC on the grid − AUC at η = 0; low = AUC at η = −0.1 (d_ev ≈ 4) − AUC at η = 0; d_ev at η = 0 and at the best η. Primary: gain at each level against gain at 1.0, paired Wilcoxon over the 63 graphs, Holm over the three levels; secondary: low the same way; descriptive: the mean frontier per level. Predictions: (1) gain grows as keep falls and is significant at 0.1; (2) the best η moves negative; (3) at 0.1, low > 0; (4) if 1–3 hold, the benchmark's graphs are saturated by a factor of four or more. No selection reruns: the question is about the frontier.
 - **Code:** `scripts/sparse_frontier.sh` (the fits, GPU 1, six workers, two hours per level) → `results/sparse_k{50,25,10}/operators/`; `scripts/sparse_frontier.py` → `results/sparse/` (`stats.csv`, `tests.csv`, `summary.md`, `frontier_sparse.png`).
 
+### E23. Selection on the half-density graphs
+
+E22 found one density, half the benchmark's citations, at which the smaller model predicts held-out citations better, and its rule excluded selection reruns. E23 runs them: is the model that capacity control chooses also the better selector there?
+
+- **Rules, written before the run** (`rules/e23_sparse_selection_rules.md`, Nov 18). The 63 seed-0 graphs with half of the citations kept, three random thinnings (edge seeds 0–2); fits at d_ev = 8, η = 0 and η by held-out links (the E8 grid), rank 32, 6,000 epochs; every selector, including the model-free ones, sees only the thinned graph; recall of the human-cited references at B = kept, averaged over the thinnings; 43 held-out queries, paired Wilcoxon, Holm over six comparisons: P1 D-SPECTRA with η by held-out links against η = 0; P2 d_ev = 8 against η = 0; P3 query link + relevance on the held-out-links fit against the η = 0 fit; P4 SPECTRA co-citation on the held-out-links fit against USVT co-citation; P5 the query link on that fit against USVT co-citation; P6 D-SPECTRA on that fit against USVT. Predictions: the rule picks a negative η on most graphs; P1–P3 are null (within ±0.01); the model-based selectors lose less from thinning than the USVT-based ones. No other density or thinning scheme is tried, whatever the outcome.
+- **Script check:** the same script at full density reproduces the seed-0 held-out recalls of 3.13 (D-SPECTRA 0.115, USVT 0.132, query link + relevance 0.168, USVT co-citation + relevance 0.175; `results/e23_check/`).
+- **Code:** `scripts/e23_sparse_select.sh` (the fits, GPU 1) → `results/e23_k50_e{0,1,2}/operators/`; `scripts/sparse_select_e23.py` → `results/e23/` (`rows.csv`, `tests.csv`, `summary.md`, `reading.md`).
+
 ### The judged evaluation: every frozen list through the same writer and judge
 
 The endpoint the recall proxy stood in for. Search seed 0, all 63 queries.
@@ -349,6 +363,14 @@ The one place the spectral modes could help the *report* rather than the *list*:
 
 - **Rule, written before any result** (`judge/e18_chain.sh`): paired per query, mode taxonomy vs the writer's own on the same list, 63 queries, Wilcoxon; primary metrics organization and nugget coverage, Holm over 3 lists × 2 metrics; the rest without a claim.
 - **Design flaw, found when the scores came back identical:** DeepScholar-Bench's parser for this system scores `intro.md`, the report up to its "Research papers" section, and the writer generates that introduction *before* it builds the taxonomy. The taxonomy only shapes the paper listing the judge never reads. So the judged input is byte-identical between the two taxonomies on 188 of 189 reports, and E18 is a null by construction (3.21).
+
+### The corrected writer rerun (bug 5)
+
+- **What was rerun:** `judge/run_writer.py` with every stage model passed explicitly (max_tokens 10,000, asserted), on the seed-0 lists of the eight systems that were judged on all three seeds (SPECTRA co-citation and E18's mode-taxonomy runs are not rerun), all 63 queries: `judge/writer_fix/s0/`, in the repository as `judge/inputs_fix/s0/`. Two design queries failed (the baseline's query 4 on the context window, the query link's query 19 on a timeout); the 43 held-out queries are complete for all eight systems.
+- **Judge:** the same local Llama-3.1-70B and patch, on the held-out queries only (rows 20–62): nugget coverage, reference coverage, citation precision, claim coverage, coverage relevance. Organization is not rerun (0.5 on every report with this judge). Document importance is not available: the free OpenAlex key allows about 1,000 title lookups a day and the eight systems need over 3,000, and the runs that hit the limit are discarded by the rule written beforehand (`rules/docimp_rules.md`).
+- **Rules:** those of the first judged run (`scratchpad/judged_rules.md`), unchanged: nugget coverage primary; each system against the baseline rerun, Holm over the seven; USVT co-citation + relevance against D-SPECTRA and against relevance only, Holm over 2; the other metrics without a claim.
+- **Two judge-server failures on the way**, neither touching a score: my chain script waited on the server process and stalled for 23 hours (Nov 26–27), and one long report's claim-coverage request grew past 8,192 tokens and crashed vLLM 0.6.3 (fixed with `--max-seq-len-to-capture 12288`; the two affected metrics of two systems were rerun).
+- **Code:** `judge/judge_fix_chain.sh`, `judge_fix_chain2.sh`, `judge_fix_chain3.sh` → `judge/results/writerfix_s0/`; `scripts/judged_fix_eval.py` → `results/judged_fix/` (`rows.csv`, `tests.csv`).
 
 ### Decisions and settings
 
@@ -2394,6 +2416,8 @@ Means over the 63 graphs; d_ev is the realized dimension of the cv fit (10% of c
 
 ### 3.20 The judged evaluation of the selection lists
 
+> **These numbers come from truncated reports (bug 5, section 4).** They are kept as run. The corrected seed-0 rerun is 3.25; seeds 1 and 2 are not rerun.
+
 Nine systems, search seed 0, the same writer and the same local judge for all (rules and set-up in section 2). The baseline is DeepScholar-base's own kept lists rerun through that writer, not Mateo's judged reports (3.11).
 
 **Judged scores, held-out 43 queries (seed 0, same writer and judge)**
@@ -2680,11 +2704,127 @@ gain = best held-out AUC on the eta grid minus AUC at eta = 0; low = AUC at eta 
 - **The frontier is not monotone below half density.** At a quarter and a tenth of the citations the mean AUC along the grid is U-shaped: 0.843 (d_ev 3) → 0.824 (6) → 0.804 (12) → 0.847 (η = 0, d_ev 31.5) at a quarter, and 0.709 → 0.697 → 0.662 → 0.791 at a tenth. The intermediate capacities are the worst, and η = 0, where the realized dimension sits at the rank cap, is the best. So below half density the penalty is not a clean capacity knob: it does not only remove modes, it concentrates the fit's full β on the surviving ones, and on 100–500 training citations those overfit faster than the diffuse η = 0 fit does. An interpretation, not a tested claim.
 - **Prediction 4, the placement.** Items 1–3 do not all hold, so the rule's "saturated by a factor of four or more" is not the reading. The reading is narrower: SPECTRA's capacity control would have changed our fits, and changed them for the better, at about half the benchmark's citation density, and nowhere else on the grid. DeepScholar-Bench's graphs, at 4,700 citations, are about a factor of two above that window; the absolute citation model also degrades steadily as citations are removed (AUC at η = 0 0.959 → 0.906 → 0.847 → 0.791). Whether a +0.011 AUC gain at half density would have changed a selection was not tested (the rule excluded selection reruns), and E19–E20 suggest it would not: selection could not feel a 0.002 gain at cap 64, and the gap between the fit and USVT (0.11 AUC) never reached the selections either.
 
+### 3.24 E23: selection on the half-density graphs
+
+**E23 recall at B = kept on the full graphs and with half of the citations (mean over 3 thinnings, then over queries)**
+
+|  | held-out 43, all citations | held-out 43, half | change | design 20, half |
+|:--|:--|:--|:--|:--|
+| SPECTRA co-citation + relevance, eta by held-out links | 0.160 | 0.155 | -0.005 | 0.207 |
+| SPECTRA co-citation + relevance, eta = 0 | 0.168 | 0.154 | -0.014 | 0.207 |
+| query link + relevance, eta = 0 | 0.168 | 0.153 | -0.015 | 0.202 |
+| USVT co-citation + relevance | 0.175 | 0.148 | -0.028 | 0.186 |
+| query link + relevance, eta by held-out links | 0.155 | 0.146 | -0.009 | 0.203 |
+| co-citation + relevance | 0.164 | 0.141 | -0.023 | 0.179 |
+| USVT | 0.132 | 0.132 | +0.000 | 0.181 |
+| raw SVD | 0.128 | 0.132 | +0.003 | 0.183 |
+| D-SPECTRA, eta = 0 | 0.116 | 0.128 | +0.011 | 0.173 |
+| D-SPECTRA (d_ev = 8) | 0.115 | 0.116 | +0.001 | 0.114 |
+| D-SPECTRA, eta by held-out links | 0.106 | 0.099 | -0.007 | 0.099 |
+| most-cited | 0.091 | 0.091 | -0.000 | 0.153 |
+| relevance only | 0.086 | 0.086 | +0.000 | 0.064 |
+| fixed-k | 0.057 | 0.057 | +0.000 | 0.035 |
+
+Half: 2,360 citations per graph (mean), three random thinnings per graph; every method sees only the thinned graph. The held-out-link rule picks eta < 0 on 91% of the 189 fits (median -0.10); mean d_ev 7.4 against 30.3 at eta = 0. The all-citations column is the same script on E8's fits (results/e23_check).
+
+**E23 the pre-registered comparisons at half density (held-out 43, paired Wilcoxon, Holm over 6)**
+
+|  | comparison | difference | wins / losses | p | Holm p (6) |
+|:--|:--|:--|:--|:--|:--|
+| P1 | D-SPECTRA, eta by held-out links minus D-SPECTRA, eta = 0 | -0.029 | 7 / 25 | <0.001 | 0.004 |
+| P2 | D-SPECTRA (d_ev = 8) minus D-SPECTRA, eta = 0 | -0.011 | 10 / 14 | 0.047 | 0.188 |
+| P3 | query link + relevance, eta by held-out links minus query link + relevance, eta = 0 | -0.007 | 9 / 19 | 0.165 | 0.330 |
+| P4 | SPECTRA co-citation + relevance, eta by held-out links minus USVT co-citation + relevance | +0.008 | 21 / 12 | 0.075 | 0.226 |
+| P5 | query link + relevance, eta by held-out links minus USVT co-citation + relevance | -0.001 | 18 / 14 | 0.647 | 0.647 |
+| P6 | D-SPECTRA, eta by held-out links minus USVT | -0.033 | 9 / 26 | 0.003 | 0.013 |
+
+**Takeaways (E23), scored against the rules.**
+
+- **Prediction 1 (the rule picks a negative η) holds.** On 91% of the 189 fits, median η = −0.10; the chosen model has d_ev 7.4 against 30.3 at η = 0. This is E22's result again: at half density the small model is the better citation model.
+- **Prediction 2 (no effect on selection) fails for D-SPECTRA, against the method.** Selecting with the model the rule chooses lowers D-SPECTRA's held-out recall from 0.128 to 0.099 (7 wins / 25 losses, Holm p = 0.004). Fixing d_ev = 8 costs 0.011 (Holm p = 0.19) and the query link loses 0.007 on the chosen fit (Holm p = 0.33). Per fit, the held-out AUC the chosen model gains over η = 0 does not predict the recall difference (ρ = −0.11, p = 0.12, n = 189).
+- **Prediction 3 (the model-based selectors lose less from thinning) holds in direction, not in significance.** Losing half the citations costs USVT co-citation + relevance 0.028 and plain co-citation 0.023, against 0.014–0.015 for the SPECTRA link scores at η = 0, which become nominally the best selectors. SPECTRA co-citation on the chosen fit is +0.008 above USVT co-citation (21 / 12, p = 0.075, Holm 0.23). D-SPECTRA on the chosen fit is below USVT's mode coverage (−0.033, Holm p = 0.013).
+- **Decision, by the rule.** No comparison in favour of capacity control is positive, so E22's benefit is confined to prediction: in the one regime where the smaller model predicts better, using it for selection costs recall. Better prediction and better selection come apart here as they did at full density (E13, E19), now with the sign reversed. No other density or thinning scheme was tried.
+
+### 3.25 The judged evaluation on the corrected reports (bug 5)
+
+Search seed 0, the 43 held-out queries, eight systems; the same writer without the 512-token cap, the same judge, and the rules of 3.20 (set-up in section 2).
+
+**Scores on the corrected reports, held-out 43 queries (seed 0)**
+
+|  | n judged | papers | tokens / query | words | nugget coverage | reference coverage | citation precision | claim coverage | coverage relevance (0-2) |
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| DeepScholar-base's own picks (rerun) | 43 | 21.3 | 289k | 546 | 0.052 | 0.114 | 0.430 | 0.608 | 1.53 |
+| fixed-k | 43 | 21.1 | 89k | 543 | 0.060 | 0.157 | 0.477 | 0.606 | 1.66 |
+| relevance only | 43 | 21.1 | 89k | 521 | 0.071 | 0.139 | 0.427 | 0.569 | 1.85 |
+| D-SPECTRA (d_ev = 8) | 43 | 21.1 | 89k | 534 | 0.051 | 0.188 | 0.440 | 0.563 | 1.72 |
+| co-citation + relevance | 43 | 21.1 | 89k | 569 | 0.061 | 0.189 | 0.440 | 0.557 | 1.75 |
+| USVT co-citation + relevance | 43 | 21.1 | 89k | 546 | 0.048 | 0.213 | 0.420 | 0.527 | 1.76 |
+| query link + relevance | 43 | 21.1 | 89k | 520 | 0.071 | 0.217 | 0.489 | 0.598 | 1.78 |
+| oracle (human-cited refs) | 42 | 17.7 | 83k | 543 | 0.144 | 0.798 | 0.468 | 0.575 | 1.92 |
+
+Search seed 0, held-out queries (rows 20-62), the same Qwen3-8B writer with the 512-token cap removed and the same local Llama-3.1-70B judge. Words = length of the judged introduction. The oracle has 42 reports (query 42: the writer linked no papers). Organization is not rerun (0.5 on every report with this judge) and document importance is not available (OpenAlex's daily lookup budget).
+
+**Each method vs DeepScholar-base's own picks on nugget coverage, corrected reports (held-out 43, paired Wilcoxon, Holm over 7)**
+
+|  | n | method | DS-base rerun | diff | wins / losses | p | Holm p (7) | truncated reports: diff (Holm over 7) |
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| fixed-k | 43 | 0.060 | 0.052 | +0.008 | 7 / 4 | 0.722 | 1.000 | +0.022 (Holm 1.000) |
+| relevance only | 43 | 0.071 | 0.052 | +0.020 | 7 / 5 | 0.182 | 1.000 | +0.018 (Holm 0.549) |
+| D-SPECTRA (d_ev = 8) | 43 | 0.051 | 0.052 | -0.001 | 5 / 5 | 0.878 | 1.000 | +0.005 (Holm 1.000) |
+| co-citation + relevance | 43 | 0.061 | 0.052 | +0.009 | 8 / 7 | 0.733 | 1.000 | +0.009 (Holm 1.000) |
+| USVT co-citation + relevance | 43 | 0.048 | 0.052 | -0.003 | 4 / 7 | 0.424 | 1.000 | -0.007 (Holm 1.000) |
+| query link + relevance | 43 | 0.071 | 0.052 | +0.019 | 8 / 7 | 0.426 | 1.000 | +0.027 (Holm 1.000) |
+| oracle (human-cited refs) | 42 | 0.144 | 0.053 | +0.091 | 15 / 2 | <0.001 | 0.005 | +0.046 (Holm 0.087) |
+
+The last column is the same test on the truncated reports of Nov 2-6, restricted to the same seven systems (3.20 corrected over eight).
+
+**USVT co-citation + relevance vs D-SPECTRA and vs relevance only on nugget coverage, corrected reports (held-out 43, Holm over 2)**
+
+|  | n | USVT co-citation + relevance | other | diff | wins / losses | p | Holm p (2) |
+|:--|:--|:--|:--|:--|:--|:--|:--|
+| D-SPECTRA (d_ev = 8) | 43 | 0.048 | 0.051 | -0.003 | 6 / 6 | 0.480 | 0.480 |
+| relevance only | 43 | 0.048 | 0.071 | -0.023 | 3 / 11 | 0.048 | 0.096 |
+
+**Every metric vs DeepScholar-base's own picks, corrected reports (held-out 43; difference and uncorrected p, no claim)**
+
+|  | nugget coverage | reference coverage | citation precision | claim coverage | coverage relevance (0-2) |
+|:--|:--|:--|:--|:--|:--|
+| fixed-k | +0.008 (0.722) | +0.042 (0.045) | +0.046 (0.433) | -0.002 (0.967) | +0.131 (0.026) |
+| relevance only | +0.020 (0.182) | +0.025 (0.543) | -0.003 (0.797) | -0.040 (0.442) | +0.324 (<0.001) |
+| D-SPECTRA (d_ev = 8) | -0.001 (0.878) | +0.074 (0.007) | +0.010 (0.769) | -0.046 (0.311) | +0.194 (0.004) |
+| co-citation + relevance | +0.009 (0.733) | +0.075 (0.001) | +0.009 (0.910) | -0.052 (0.169) | +0.216 (0.002) |
+| USVT co-citation + relevance | -0.003 (0.424) | +0.099 (<0.001) | -0.010 (0.984) | -0.081 (0.055) | +0.228 (<0.001) |
+| query link + relevance | +0.019 (0.426) | +0.103 (<0.001) | +0.059 (0.156) | -0.011 (0.970) | +0.248 (0.001) |
+| oracle (human-cited refs) | +0.091 (<0.001) | +0.681 (<0.001) | +0.036 (0.339) | -0.037 (0.563) | +0.376 (<0.001) |
+
+**The same lists before and after the fix (held-out, truncated → corrected; wins/losses over queries, uncorrected p)**
+
+|  | words in the introduction | nugget coverage | reference coverage | claim coverage |
+|:--|:--|:--|:--|:--|
+| DeepScholar-base's own picks (rerun) | 406 → 546 | 0.043 → 0.052 (4/1, p=0.225) | 0.113 → 0.114 (1/0, p=0.317) | 0.609 → 0.608 (20/21, p=0.831) |
+| fixed-k | 386 → 543 | 0.065 → 0.060 (5/4, p=1.000) | 0.149 → 0.157 (4/2, p=0.600) | 0.581 → 0.606 (23/19, p=0.255) |
+| relevance only | 388 → 521 | 0.061 → 0.071 (6/2, p=0.091) | 0.131 → 0.139 (5/2, p=0.091) | 0.577 → 0.569 (21/20, p=0.741) |
+| D-SPECTRA (d_ev = 8) | 385 → 534 | 0.048 → 0.051 (4/2, p=0.528) | 0.172 → 0.188 (6/0, p=0.028) | 0.558 → 0.563 (21/19, p=0.572) |
+| co-citation + relevance | 390 → 569 | 0.051 → 0.061 (5/2, p=0.310) | 0.161 → 0.189 (10/2, p=0.041) | 0.580 → 0.557 (23/20, p=0.461) |
+| USVT co-citation + relevance | 390 → 546 | 0.036 → 0.048 (5/2, p=0.063) | 0.177 → 0.213 (7/2, p=0.110) | 0.537 → 0.527 (21/21, p=0.896) |
+| query link + relevance | 390 → 520 | 0.070 → 0.071 (5/3, p=1.000) | 0.201 → 0.217 (9/2, p=0.155) | 0.576 → 0.598 (23/17, p=0.317) |
+| oracle (human-cited refs) | 385 → 543 | 0.089 → 0.144 (14/1, p=0.003) | 0.702 → 0.798 (17/3, p=0.002) | 0.589 → 0.575 (23/18, p=0.882) |
+
+Descriptive: the writer samples differently once the cap is gone, so this is not a controlled comparison of length alone.
+
+**Takeaways (corrected reports).**
+
+- **The tie between the methods and the baseline holds.** Nugget coverage is 0.052 for the baseline and 0.048–0.071 for the six methods; every difference is within +0.020 and every Holm p is 1.0. D-SPECTRA is at −0.001 (5 wins / 5 losses). The ordering is as before: query link + relevance and relevance only nominally highest, USVT co-citation + relevance nominally lowest and below relevance only (−0.023, Holm 0.096).
+- **The oracle separates.** 0.144 against 0.053 on its 42 queries (+0.091, 15 wins / 2 losses, Holm p = 0.005). On the truncated reports the same test gave +0.046 and Holm 0.087. The oracle's reports gained the most from the restored text (0.089 → 0.144, 14 queries up and 1 down); the other lists moved by at most +0.012.
+- **What this changes in 3.20's reading.** "A metric averaging 0.04–0.09 cannot resolve these differences" was half right. With complete reports this writer and judge do resolve a retrieval difference of the oracle's size, so the instrument is not blind. The differences between our methods and the baseline are not there on nugget coverage, at a sample that detects +0.09 and has no power for ±0.02.
+- **Reference coverage and coverage relevance keep their direction and grow.** Every graph method is above the baseline on reference coverage (+0.074 to +0.103, uncorrected p ≤ 0.007; on the truncated reports +0.047 to +0.088) and on coverage relevance (+0.19 to +0.25). Claim coverage is 0.01–0.08 lower for the graph lists and citation precision within ±0.06, none significant.
+- **Limits.** One search seed (seeds 1 and 2 are not rerun, so 3.20's three-seed tables remain truncated-report results); one writer and one local judge; document importance and organization unavailable. Mateo's GPT-4.1 rejudge (branch `pools-pilot`, `judge/gpt_rejudge/`, reported in the second progress report) judged the truncated Qwen reports in its Qwen column, so its comparison of the Qwen writer with GPT-4.1-mini mixes model strength with truncation; the corrected reports are in `judge/inputs_fix/s0/` for him to rejudge.
+
 ---
 
 ## 4. Bugs found and fixed
 
-Bugs 1–3 were in my graph builders, found by the review checks (E7); old outputs are kept in `data/_backup/`. Bug 4 was in the model's optimizer, found by an audit of the code against the SPECTRA paper and engine on Oct 29; old results are kept in `results/pre_qrfix/` and the old selection lists in `selections/pre_qrfix/`.
+Bugs 1–3 were in my graph builders, found by the review checks (E7); old outputs are kept in `data/_backup/`. Bug 4 was in the model's optimizer, found by an audit of the code against the SPECTRA paper and engine on Oct 29; old results are kept in `results/pre_qrfix/` and the old selection lists in `selections/pre_qrfix/`. Bug 5 was in my writer script (`judge/run_writer.py`), found on Nov 24 while replicating DeepScholar-base's filter stage; the truncated reports and their scores are kept in `judge/writer/` and `judge/results/writer_s{0,1,2}/`.
 
 | # | Bug | Effect | Fix | Results affected |
 |---|---|---|---|---|
@@ -2692,6 +2832,7 @@ Bugs 1–3 were in my graph builders, found by the review checks (E7); old outpu
 | 2 | In the pilot-pool graphs, papers without an arXiv ID inherited one pool row's abstract | 1,274 of 9,763 nodes (13%) had a wrong abstract, so wrong relevance scores | Only use pool abstracts for pool papers | Appendix A (graphs rebuilt, embeddings and evaluations redone) |
 | 3 | Mateo's arXiv IDs were read as numbers | IDs ending in 0 lost the zero (2411.16260 → 2411.1626), so 1,033 of 8,821 pool rows (11.7%) were looked up wrongly and dropped | Read IDs as text; keep pool papers Semantic Scholar does not know as candidates without links | E5 and Appendix A (not rerun; replaced by E6, which has the fix) |
 | 4 | **Sign flips in the QR orthonormalisation.** U and V are each orthonormalised by a Householder QR. When a pivot crosses zero, one column of Q flips sign. SPECTRA's symmetric kernel Q S² Qᵀ is blind to that; our directed kernel U S Vᵀ is not: a flip in U but not in V negates mode k in a single step | Checked on three graphs at η = 0: 907–1,296 of 3,000 epochs had an unpaired flip; the loss jumped by up to +0.34 to +0.84 at those steps against at most +0.006 elsewhere; the final training NLL was 29–68% higher than with the fix; η = 0 fits stopped at d_ev 8–9 instead of 27–30; d_ev drifted 4–12% over the last 1,000 epochs instead of about 0%. This is the "instability" E2 saw and the learning-rate schedule (E10) could not cure | Multiply each column of Q by the sign of the corresponding diagonal entry of R (`dspectra/model.py`, `_orthonormal`) | **Every fitted result**: E1, E2, E6, E8–E13 were refitted and re-evaluated on Oct 29–30, and E14 was run on the fixed code. Not rerun: E3 and Appendix A (superseded pilots). The undirected (symmetrized) fits are unaffected and were copied for the 62 unchanged graphs; query 2506.00832 was refitted |
+| 5 | **The writer capped every LLM call at 512 tokens.** DeepScholar-base's `Configs(lm=...)` derives its stage models after dropping the token limit, so each falls back to a 512-token default: the upstream bug Mateo's wrapper fixes (3.5), reintroduced by my writer script | Every Qwen-written report of Nov 2–6 (all systems, three seeds) ends mid-sentence: held-out introductions of 385–406 words against 520–569 once fixed, with 280–360 truncation warnings per system log | Pass every stage model explicitly with max_tokens 10,000 and assert it | **Every judged number on our writer's reports**: 3.20, 3.21, summary items 19–20, and the Qwen-writer column of Mateo's GPT-4.1 rejudge. Rerun and rejudged for seed 0 (3.25); seeds 1–2 not rerun. Nothing on recall is affected |
 
 **What bug 4 changed.** Numbers moved by about 0.01 and a few borderline tests crossed 0.05 in either direction; no headline conclusion changed.
 
@@ -2712,6 +2853,8 @@ Bugs 1–3 were in my graph builders, found by the review checks (E7); old outpu
 | within-query rho, recall vs |S|                                | +0.54    | +0.55   |
 
 Before the fix, held-out AUC was flat in η and the chosen η spread over the grid; after it, the same. Before, E13's 4–32 modes were flat; after, 2–8 modes are worse. Before, the design queries showed target 8 ahead of η = 0; after, η = 0 is ahead there (and the two tie held out, as before).
+
+**What bug 5 changed.** For the lists compared with the baseline, nothing in the conclusion: the tie on nugget coverage and the gains on reference coverage and coverage relevance are the same on complete reports (3.25). For the oracle, the conclusion: its margin over the baseline doubled (+0.046 → +0.091) and now survives Holm, so the statements in 3.20 and section 5 that this judge cannot resolve retrieval differences are withdrawn. The baseline rerun's own scores barely moved (claim coverage 0.609 → 0.608), so the bug does not explain 3.11's gap between Mateo's reports and our rerun of the same lists.
 
 **Leakage check after the fixes:** in the E3 graphs, three other title look-alikes (similarity 0.81–0.89) are genuinely different papers. In the E6 graphs, the closest look-alikes (similarity 0.81–0.89, in 3 graphs) are also different papers on the same topic, for example "FDA: Fourier Domain Adaptation for Semantic Segmentation" in the graph for "Universal Domain Adaptation for Semantic Segmentation". A single node citing most of a query's answers is common (median 64–71% of reachable references in E3, 74% in E6) and legitimate: surveys and closely related earlier work.
 
@@ -2764,10 +2907,12 @@ In 8 E6 graphs, one paper cites *all* of the query's reachable references. That 
    - **The model-side levers are exhausted.** Capacity (targets 4 to 30, η = 0), SPECTRA's own η rule, η by three held-out criteria, spectral prefixes, rank caps 8–128, early-stopped probes, restarts, the learning-rate schedule, the β bound, mode weights anchored on the pool or on the query, coverage on top of the link score, and feedback from the model's own picks: none moves D-SPECTRA's held-out recall above 0.133, and none moves the query-anchored scores at all. The input-side lever is exhausted too: a second hop of citations (E17) raises reachability from 37% to 52% and lowers every graph method's recall. What is left to test is the endpoint (the writer and judge).
    - **E19 says why the model levers were inert.** The held-out capacity frontier is flat: every realized dimension from 4 to 30 predicts held-out citations equally well (AUC 0.958 ± 0.001), so the d_ev targets, η rules and criteria were choosing among models the data cannot distinguish. E20 adds that the rank cap of 32 is binding by SPECTRA's own criterion, but by 0.002 AUC, saturating at cap 64; the modes above 32 are real and useless for selection.
    - **E22 says where the flatness ends.** With half of each graph's citations removed, the smallest model on the η grid beats η = 0 by 0.011 AUC on 52 of 63 graphs, so the penalty is a real capacity control at that density; the benchmark's graphs are a factor of two above it. Below a quarter of the citations the penalised fits are worse than η = 0, not better. The regime in which SPECTRA's η would have mattered is a window around half the benchmark's density, not everything below it.
+   - **E23 closes it for selection.** At that half density, the model the capacity rule chooses is the worse selector (D-SPECTRA 0.128 → 0.099, Holm p = 0.004). On this kind of data the penalty is a capacity control for prediction, not for selection.
 4. **The judged evaluation is done, and it does not change the conclusion; it also cannot confirm it (3.20).**
+   - **Read with 3.25.** The numbers in this item come from reports cut at 512 tokens per call (bug 5). On the corrected seed-0 reports the tie between our methods and the baseline holds (0.048–0.071 against 0.052) and so do the reference-coverage and coverage-relevance gains, but the oracle separates (+0.091, Holm p = 0.005). The bullet below that calls the judge the limit is withdrawn: the instrument detects a difference of the oracle's size, and our methods do not produce one on nugget coverage.
    - Recall of human-cited references rewards popular, well-connected papers, which is what most-cited, raw SVD and USVT pick. On DeepScholar-base's own reports, d_ev of the cited set does not track the judge's nugget coverage (ρ ≈ 0, E12).
    - With every frozen list through the same writer and judge, nugget coverage is a tie: 0.043 for the baseline, 0.036–0.070 for our methods, 0.089 for the oracle, nothing significant after Holm. The 3.5–4× recall gain shows up in the judge's reference coverage (+0.06 to +0.09, uncorrected p ≤ 0.05 for the query-anchored methods) and in a higher coverage-relevance grade for every list, at a third of the tokens, but not as nuggets. D-SPECTRA is in the middle of the pack on every metric.
-   - The judge is the limit, not the methods: a metric averaging 0.04–0.09 over 43 queries, with the oracle itself at 0.09, cannot resolve differences of 0.02. Seeds 1 and 2 through the same writer and judge did not change a single conclusion (oracle Holm 0.079, every method within +0.018 of the baseline), so the limit is the metric, not the sample. Organization is blind with this judge and document importance failed on the network; a stronger judge model is the one thing left to try.
+   - *(Withdrawn; see the first bullet.)* The judge is the limit, not the methods: a metric averaging 0.04–0.09 over 43 queries, with the oracle itself at 0.09, cannot resolve differences of 0.02. Seeds 1 and 2 through the same writer and judge did not change a single conclusion (oracle Holm 0.079, every method within +0.018 of the baseline), so the limit is the metric, not the sample. Organization is blind with this judge and document importance failed on the network; a stronger judge model is the one thing left to try.
    - E18, the one attempt to use the modes in the report rather than in the list, was a null by construction (3.21).
 5. **The useful part of the model is directed link prediction, not mode coverage (E8).**
    - As a citation model it is the best we have (E19): held-out AUC 0.959 against 0.935 for the best model-free baseline and 0.846 for USVT, on all 63 graphs. That is SPECTRA's kind of result and it transfers to directed citation graphs; it just does not transfer to selection, where the fit ties USVT co-citation.
@@ -2786,13 +2931,13 @@ In 8 E6 graphs, one paper cites *all* of the query's reachable references. That 
    - 41 of the 43 held-out queries have a reachable reference; seed-averaged tables count all 43.
    - E3, Appendix A and the E5 diagnostics were seen during design and were not rerun after bug 4.
    - F(S) deviates from the proposal in two documented ways (relevance term divided by B, z_k normalised by each mode's relevant mass) and the per-mode occupancy is σ/Σσ rather than SPECTRA's σ²/Σσ², as proposed.
-   - Not done from the proposal: the closed loop (step 4) and its "coverage lost by stopping early" diagnostic; ResearchQA and DeepResearch Bench II; a second backbone; blinded judge spot-checks; citation lookups charged against a matched budget. The writer and judge on search seeds 1 and 2 are running (section 7).
+   - Not done from the proposal: the closed loop (step 4) and its "coverage lost by stopping early" diagnostic; ResearchQA and DeepResearch Bench II; a second backbone; blinded judge spot-checks; citation lookups charged against a matched budget. The corrected writer (bug 5) has been run on search seed 0 only.
 
 ---
 
 ## 6. Files and how to reproduce
 
-Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spectra`, private). `main` holds the code and results up to E6 as of Oct 22; the bug-4 fix, E8–E16 and the refitted results are local and not yet pushed. `data/` and the superseded results are not in git. Every fitted result directory listed below was regenerated on Oct 29–30; the pre-fix versions are in `results/pre_qrfix/<same name>/`.
+Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spectra`, private). `main` holds the code and results through E23 and the corrected reports (pushed Nov 16, 24 and 25); the judged results on the corrected reports (3.25), the E24 outputs with their replication check, and this revision of the document were pushed on Dec 10. Mateo's GPT-4.1 rejudge (`judge/gpt_rejudge/`) was merged into `main` from branch `pools-pilot` on the same day. `data/` and the superseded results are not in git. Every fitted result directory listed below was regenerated on Oct 29–30; the pre-fix versions are in `results/pre_qrfix/<same name>/`.
 
 | What | Where |
 |---|---|
@@ -2824,9 +2969,12 @@ Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spe
 | E20 | `scripts/fit_variants.py --rank 64/128 --fits cv` → `results/e20_r64/`, `results/e20_r128/`; tests and per-graph AUC → `results/e20_r64/e20_tests.csv`, `e20_per_graph.csv`; `scripts/frontier_e20.py` → `results/e19_linkpred/frontier_caps.png` |
 | E21 | `scripts/coldstart_e21.py` → `results/e21/` (`fits/`, `pseudo_rows.csv`, `real_rows.csv`, `tests.csv`); rules `scratchpad/e21_rules.md` |
 | E22 | `scripts/sparse_frontier.sh` (`fit_variants.py --fits cv --edge_keep 0.5/0.25/0.1`) → `results/sparse_k{50,25,10}/operators/`; `scripts/sparse_frontier.py` → `results/sparse/` (`stats.csv`, `tests.csv`, `summary.md`, `frontier_sparse.png`); rules `scratchpad/sparse_rules.md` |
+| E23 | `scripts/e23_sparse_select.sh` → `results/e23_k50_e{0,1,2}/operators/`; `scripts/sparse_select_e23.py` → `results/e23/` (`rows.csv`, `tests.csv`, `summary.md`, `reading.md`), script check `results/e23_check/`; rules `rules/e23_sparse_selection_rules.md` |
 | The writer on every list | `judge/run_writer.py`, `judge/serve_qwen.sh`, `judge/run_writer_all.sh` → `judge/writer/s0/<system>/<row>/` (`final_report.md`, `intro.md`, `paper.csv`, `stats.json`); E18 with `--mode_taxonomy` → `judge/writer/s0/<system>_modes/` |
 | The judge on every list | `judge/judge_chain2.sh`, `judge/chain3.sh`, `judge/chain4_repair.sh` → `judge/results/writer_s0/<system>/<metric>/`; analysis `scripts/judged_eval.py` → `results/judged/` (`rows.csv`, `tests.csv`, `frontier.png`); rules `scratchpad/judged_rules.md` |
 | Seeds 1 and 2 through the writer and judge | `judge/seeds12_chain.sh` → `judge/writer/s{1,2}/<system>/`, `judge/results/writer_s{1,2}/<system>/<metric>/`; analysis `scripts/judged_seeds.py` → `results/judged_s12/` (`rows.csv`, `avg.csv`, `tests.csv`); rules `scratchpad/seeds12_rules.md` |
+| The corrected writer rerun and its judging (bug 5) | `judge/run_writer.py` (fixed) → `judge/writer_fix/s0/` (in the repository: `judge/inputs_fix/s0/`); `judge/judge_fix_chain{,2,3}.sh` → `judge/results/writerfix_s0/`; analysis `scripts/judged_fix_eval.py` → `results/judged_fix/`; note `judge/BUG5_writer_truncation.md` |
+| This document's sources | `docs/source/` (`results_template_v2.md`, `tables_all.md`, `fill_template.py`) |
 | Pre-fix results | `results/pre_qrfix/`, `selections/pre_qrfix/` |
 | Mateo's pools and outputs | `data/ds_pools_final/`, `data/ds_outputs_final/` (from branch `pools-pilot`) |
 | Superseded | `results/pilot/` and `results/synthetic/` (1,500 epochs); `results/pilot_ds*/` and `data/graphs_ds/` (pilot pools, bug 3); `data/_backup/` (before the bug fixes) |
@@ -2835,14 +2983,15 @@ Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spe
 
 ## 7. Open items
 
-- **Judged, seeds 1 and 2: done (Nov 6, section 3.20).** The one prediction that failed is the oracle's Holm-corrected separation (0.079); everything else held. Nothing judged remains to run with this judge model.
-- **Document importance:** recompute for all 12 writer runs when the OpenAlex quota allows (no judge model needed).
+- **Judged:** seeds 0–2 were judged on truncated reports (3.20); the corrected rerun is done for seed 0 (3.25). Open: the corrected writer and judge on seeds 1 and 2, and Mateo's GPT-4.1 rejudge of `judge/inputs_fix/s0/`.
+- **Document importance:** not computed. The free OpenAlex key allows about 1,000 title lookups a day; the eight corrected systems need over 3,000, plus the human reference lists. It needs a lookup cache spread over about a week, or a few dollars of OpenAlex credit.
 - **Needs Mateo:** a second backbone; agree on how his part is described; whether to rerun his seed-0 reports with the current writer so that 3.11 and 3.20 match.
-- **Commit and push:** the bug-4 fix, E8–E21 code, the refitted results, `selections/final/`, the writer and judge scripts and `results/judged/` are not on GitHub yet.
+- **Commit and push:** done on Dec 10. `main` has everything through E23, the corrected reports and their judge outputs (`judge/results/writerfix_s0/`, `results/judged_fix/`), the E24 outputs, and Mateo's GPT-4.1 rejudge.
+- **E24, the baseline's LLM filter on our expanded candidates** (`rules/e24_llm_filter_rules.md`): run with my harness, not analysed. Its replication check on the pool missed one of its two criteria (papers kept 26.5 against 21.1, limit ±5; recall 0.049 against 0.045 passed), and the rule stops the analysis until the harness matches Mateo's wrapper. 39 of the 43 held-out queries completed in the expanded arm. Outputs: `outputs/filter_pool/s0/`, `outputs/filter_expanded/s0/`; the check: `scripts/e24_replication_check.py` → `results/e24/replication_check.md`.
 - **Still open from the proposal:** the closed loop (step 4) against relevance-driven expansion at equal lookups, with the stopping diagnostic; ResearchQA (a stratified 200-question sample) and DeepResearch Bench II; blinded spot-checks of the judge; citation lookups charged against a matched budget; the public release.
 - **Not rerun after bug 4:** E3 and Appendix A (superseded pilots).
-- **Open questions about the model:** none on the model side after E16 and E20 (the β bound and the rank cap are settled; section 5, item 3), none on the input side after E17 (the second hop hurts), and none on the query side after E21 (the inductive role wins against graph ground truth and ties against the human lists). E22 places the graphs a factor of two above the density at which η would have mattered; the one thing not run there is a selection rerun on the half-density graphs, which the rule excluded and which E19–E20 argue would show nothing. The d_ev = 8 search's 2% tolerance is often unreachable because d_ev now moves in steps as a mode switches off (54% within 2%, 97% within 5%).
-- **Report:** the second progress report should carry the corrections listed in section 4.
+- **Open questions about the model:** none on the model side after E16 and E20 (the β bound and the rank cap are settled; section 5, item 3), none on the input side after E17 (the second hop hurts), and none on the query side after E21 (the inductive role wins against graph ground truth and ties against the human lists). E22 places the graphs a factor of two above the density at which η would have mattered; the selection rerun on the half-density graphs is E23 (3.24): capacity control lowers recall there. The d_ev = 8 search's 2% tolerance is often unreachable because d_ev now moves in steps as a mode switches off (54% within 2%, 97% within 5%).
+- **Report:** the second progress report (Nov 18) predates bug 5 and E23; its section on the writer and judge needs the correction described in section 4.
 
 ---
 

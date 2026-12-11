@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,9,2110.02854,038ede76e6c9122f56178c956fb58015e9f18155,Prosody-TTS: An End-to-End Speech Synthesis System with Prosody Control,http://arxiv.org/abs/2110.02854,2021-10-06,seed
+2,62,2408.06827,fa8134a8c7e44dce517f4be42360968ba431bb0e,PRESENT: Zero-Shot Text-to-Prosody Control,http://arxiv.org/abs/2408.06827,2024-08-13,seed
+3,81,2008.03388,69a5264df33c45bf826cd00c6671f54a40da4c67,Controllable Neural Prosody Synthesis,http://arxiv.org/abs/2008.03388,2020-08-07,seed
+4,19,2501.19258,adaaad4f716f710b2b5584c942f52d3a9950e693,VisualSpeech: Enhancing Prosody Modeling in TTS Using Video,http://arxiv.org/abs/2501.19258,2025-01-31,seed
+5,65,1811.02122,e185a6b370c68aae67ea7d734f57bfe13937ef36,Robust and Fine-grained Prosody Control of End-to-end Speech Synthesis,http://arxiv.org/abs/1811.02122,2018-11-06,seed
+6,79,2309.01576,7b396b30c19deae2173c23e67ff5cde8f7069874,A Comparative Analysis of Pretrained Language Models for Text-to-Speech,http://arxiv.org/abs/2309.01576,2023-08-26,seed
+7,64,2307.16679,f3cff86b41ccbb4dd533e6d115b82f34d2d8a04c,Comparing normalizing flows and diffusion models for prosody and acoustic modelling in text-to-speech,http://arxiv.org/abs/2307.16679,2023-07-31,seed
+8,61,2204.03238,15fff455ba842c0c67b29ce980b88d42ffbb18e4,Unsupervised Quantized Prosody Representation for Controllable Speech Synthesis,http://arxiv.org/abs/2204.03238,2022-04-07,seed
+9,59,2307.16549,c30495d44b183f3c12e57ce99d2007372c11d389,DiffProsody: Diffusion-Based Latent Prosody Generation for Expressive Speech Synthesis With Prosody Conditional Adversarial Training,http://arxiv.org/abs/2307.16549,2023-07-31,seed
+10,80,2011.06465,3f3a666b4b78278ffd4260920eddf8fd0bc09ed3,Hierarchical Prosody Modeling for Non-Autoregressive Speech Synthesis,http://arxiv.org/abs/2011.06465,2020-11-12,seed
+11,63,1911.09645,1a6c0564f90600615b3b97e0184a350a977b9330,Prosody Transfer in Neural Text to Speech Using Global Pitch and Loudness Features,http://arxiv.org/abs/1911.09645,2019-11-21,seed
+12,29,2102.08328,8a0df72b93d302045dd337b1e1d19b8989ba2e69,Context-Aware Prosody Correction for Text-Based Speech Editing,http://arxiv.org/abs/2102.08328,2021-02-16,seed
+13,67,2210.15364,d354de4a4c182d294ffba7256e08bf6c4767d642,Explicit Intensity Control for Accented Text-to-speech,http://arxiv.org/abs/2210.15364,2022-10-27,seed
+14,106,2204.11634,ff746bf65fdbb8cd6dadeb8d7978f2673a397e11,Integrating Prior Knowledge in Post-hoc Explanations,http://arxiv.org/abs/2204.11634,2022-04-25,seed
+15,0,2211.13533,34c0e4223a472f4c261cba672c70c6286ff9de14,Prosody-Controllable Spontaneous TTS with Neural HMMS,http://arxiv.org/abs/2211.13533,2022-11-24,seed
+16,68,2206.07956,d5f631f7840e160c4ff36a3533c4a1edc1d36752,Automatic Prosody Annotation with Pre-Trained Text-Speech Model,http://arxiv.org/abs/2206.07956,2022-06-16,seed
+17,66,2003.06686,6d3be7f3f4116a2da2c6300e8aaa6a65e836a764,Perception of prosodic variation for speech synthesis using an unsupervised discrete representation of F0,http://arxiv.org/abs/2003.06686,2020-03-14,seed
+18,70,2304.00714,70dfac2c00f26ea3c372aab8213d8eb8b9ca2062,Ensemble Prosody Prediction For Expressive Speech Synthesis,http://arxiv.org/abs/2304.00714,2023-04-03,seed
+19,1,2110.02952,70528bf02a423b8ff162206b5df13fd30fc6dba3,Hierarchical Prosody Modeling and Control in Non-Autoregressive Parallel Neural TTS,http://arxiv.org/abs/2110.02952,2021-10-06,seed
+20,5,2110.07840,a4e937f0b6e0688f7f3c4fcaebbabefa4a36da85,ESPnet2-TTS: Extending the Edge of TTS Research,http://arxiv.org/abs/2110.07840,2021-10-15,seed
+21,95,2406.03421,b70f3476cbe0bce387d93bfe8e5bcc2ae77aa6c3,Post-hoc Part-prototype Networks,http://arxiv.org/abs/2406.03421,2024-06-05,seed
+22,42,2306.11327,3590cf6ae100683c0fc9f56b8d0869017f0adab7,eCat: An End-to-End Model for Multi-Speaker TTS & Many-to-Many Fine-Grained Prosody Transfer,http://arxiv.org/abs/2306.11327,2023-06-20,seed
+23,54,2202.07200,04116f4d5d1dcccf0c987dfea131e12873919b96,Unsupervised Word-Level Prosody Tagging for Controllable Speech Synthesis,http://arxiv.org/abs/2202.07200,2022-02-15,seed
+24,76,2111.04040,f6eb50e45e0d9d6f2dfb3d729f9fb8e5ee577bec,Meta-TTS: Meta-Learning for Few-Shot Speaker Adaptive Text-to-Speech,http://arxiv.org/abs/2111.04040,2021-11-07,seed
+25,94,2404.00569,ac88d87be3320331a1a9614b505e3560143da352,CM-TTS: Enhancing Real Time Text-to-Speech Synthesis Efficiency through Weighted Samplers and Consistency Models,http://arxiv.org/abs/2404.00569,2024-03-31,seed
+26,72,2206.12229,5c2d0fa77448db5399380cab7fa353b386314ea5,Exact Prosody Cloning in Zero-Shot Multispeaker Text-to-Speech,http://arxiv.org/abs/2206.12229,2022-06-24,seed
+27,98,2108.04840,eadb1e7da375939e25083ae3936c4f4ef1f2a719,Post-hoc Interpretability for Neural NLP: A Survey,http://arxiv.org/abs/2108.04840,2021-08-10,seed
+28,53,2009.01475,b02d8b573fe3e4037b191167c9864c055f744709,Voice Conversion by Cascading Automatic Speech Recognition and Text-to-Speech Synthesis with Prosody Transfer,http://arxiv.org/abs/2009.01475,2020-09-03,seed
+29,77,2107.02003,fdcf9c44919c05338ede32881be69868b624d693,Speech Synthesis from Text and Ultrasound Tongue Image-based Articulatory Input,http://arxiv.org/abs/2107.02003,2021-07-05,seed
+30,25,2204.00208,e1159d6ac75b533ddacd9462e3fd244882f79d49,Predictive Control Barrier Functions for Online Safety Critical Control,http://arxiv.org/abs/2204.00208,2022-04-01,seed

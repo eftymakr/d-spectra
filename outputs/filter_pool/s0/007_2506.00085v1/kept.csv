@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,85,2502.18862,b4ddfb036e01ffc0fc85b7567bedeeab41abeed2,One-shot Optimized Steering Vectors Mediate Safety-relevant Behaviors in LLMs,http://arxiv.org/abs/2502.18862,2025-02-26,seed
+2,98,2406.10984,cb77a4c420150004ded79851b7a97233cccb16aa,Revisiting Cosine Similarity via Normalized ICA-transformed Embeddings,http://arxiv.org/abs/2406.10984,2024-06-16,seed
+3,97,2407.08623,7c7822b114b388b3c1e7f34254b2177bd72e0934,Surpassing Cosine Similarity for Multidimensional Comparisons: Dimension Insensitive Euclidean Metric,http://arxiv.org/abs/2407.08623,2024-07-11,seed
+4,18,2502.05945,b2b42d2e5109aa4d1830f9e9f6f227721b4e5240,Head-Specific Intervention Can Induce Misaligned AI Coordination in Large Language Models,http://arxiv.org/abs/2502.05945,2025-02-09,seed
+5,83,2403.05440,ee43fc5579deac342b91576d3e443e95cee281ed,Is Cosine-Similarity of Embeddings Really About Similarity?,http://arxiv.org/abs/2403.05440,2024-03-08,seed
+6,115,2412.06748,268fa129667ebcc755d95351a7cbc7082db53bf6,Refusal Tokens: A Simple Way to Calibrate Refusals in Large Language Models,http://arxiv.org/abs/2412.06748,2024-12-09,seed
+7,26,2309.01446,f846c0c59608f0a8ff18f4c52adba87bf49dc229,Open Sesame! Universal Black Box Jailbreaking of Large Language Models,http://arxiv.org/abs/2309.01446,2023-09-04,seed
+8,99,2306.14920,a25396cae298ccd9008fc8bae2ff40e791210e7b,A Cosine Similarity-based Method for Out-of-Distribution Detection,http://arxiv.org/abs/2306.14920,2023-06-23,seed
+9,46,2402.18571,e53aa81923958e8e247bb9d09250b8ccf0848513,Arithmetic Control of LLMs for Diverse User Preferences: Directional Preference Alignment with Multi-Objective Rewards,http://arxiv.org/abs/2402.18571,2024-02-28,seed
+10,122,2505.17306,7e8245cb11171e5a7c3caacded1521e6bd71c78c,Refusal Direction is Universal Across Safety-Aligned Languages,http://arxiv.org/abs/2505.17306,2025-05-22,seed
+11,25,2310.14025,b2a0f97d9135f91f28196e1f8adea9ac79b230c2,Large Language Models and Multimodal Retrieval for Visual Word Sense Disambiguation,http://arxiv.org/abs/2310.14025,2023-10-21,seed
+12,96,2203.14996,26facb672f7a1f142b2aa42fce8c6044daebd174,Comparing in context: Improving cosine similarity measures with a metric tensor,http://arxiv.org/abs/2203.14996,2022-03-28,seed
+13,88,2505.19333,4a9578afd5084f2c8d452d5fffefbf69c94217c5,Evaluating Steering Techniques using Human Similarity Judgments,http://arxiv.org/abs/2505.19333,2025-05-25,seed
+14,23,2312.12141,9af3c1be7a4cfd38f10b9373e4623f4b64d467cd,Neuron-Level Knowledge Attribution in Large Language Models,http://arxiv.org/abs/2312.12141,2023-12-19,seed
+15,91,1311.4590,7de98bbeb2e283d0672d0023a338240d678df816,Quantifying Einstein-Podolsky-Rosen steering.,http://arxiv.org/abs/1311.4590,2013-11-18,seed
+16,100,2208.04369,1ae822ecfc009cf4a383a2147c9955534f0ec443,Understanding Weight Similarity of Neural Networks via Chain Normalization Rule and Hypothesis-Training-Testing,http://arxiv.org/abs/2208.04369,2022-08-08,seed
+17,63,2402.08005,2cb1933e7159a7cd2cd759c322e1973e28868cc7,Refined Direct Preference Optimization with Synthetic Data for Behavioral Alignment of LLMs,http://arxiv.org/abs/2402.08005,2024-02-12,seed
+18,95,2311.14307,e16dd47aeee1242172bffef1c254bbba09c44b6c,Cosine Similarity Knowledge Distillation for Individual Class Information Transfer,http://arxiv.org/abs/2311.14307,2023-11-24,seed
+19,106,2105.04349,116f31cca1411a1ae4f413a3b590bebfe89349a2,Generative Adversarial Registration for Improved Conditional Deformable Templates,http://arxiv.org/abs/2105.04349,2021-05-07,seed
+20,67,2010.01736,99a599d8fe56529f47e78243ed61250190f96196,Geometry-aware Instance-reweighted Adversarial Training,http://arxiv.org/abs/2010.01736,2020-10-05,seed
+21,36,2410.21832,10db24c2100f5c358acd56f568257463d822e6a2,Robust estimation and model selection for the controlled direct effect with unmeasured mediator–outcome confounders,http://arxiv.org/abs/2410.21832,2024-10-29,seed
+22,64,2103.01400,0d8caf99f0440e105f09a90ad1f8aed68c5b5b8b,Smoothness Analysis of Adversarial Training,http://arxiv.org/abs/2103.01400,2021-03-02,seed
+23,43,2411.10534,254ed1f85e1acce1154bde59ad998d826e248341,Chain of Alignment: Integrating Public Will with Expert Intelligence for Language Model Alignment,http://arxiv.org/abs/2411.10534,2024-11-15,seed
+24,55,1909.08072,6ad5f1d88534715051c6aba7436d60bdf65337e8,"Adversarial Attacks and Defenses in Images, Graphs and Text: A Review",http://arxiv.org/abs/1909.08072,2019-09-17,seed
+25,81,1702.05870,e5aabd29682c8b8526833cbe9182e3e35a0c9ae8,Cosine Normalization: Using Cosine Similarity Instead of Dot Product in Neural Networks,http://arxiv.org/abs/1702.05870,2017-02-20,seed
+26,39,2308.03243,65dcfae1648bbe8a21b4a39fa1c16df574231326,Unsupervised Adversarial Detection without Extra Model: Training Loss Should Change,http://arxiv.org/abs/2308.03243,2023-08-07,seed
+27,34,1711.06598,6e0cdf86d3d823f266751bc1b99ea7de0be77c8a,How Wrong Am I? - Studying Adversarial Examples and their Impact on Uncertainty in Gaussian Process Machine Learning Models,http://arxiv.org/abs/1711.06598,2017-11-17,seed
+28,38,1811.04122,534e03d15471070d0c74740623c05677acba9ed5,Reinforcement learning for automatic test case prioritization and selection in continuous integration,http://arxiv.org/abs/1811.04122,2017-07-10,seed
+29,66,2407.14477,9875390100a25da7855e9c7cb25fcd9a6c35e9e0,Data-Centric Human Preference with Rationales for Direct Preference Alignment,http://arxiv.org/abs/2407.14477,2024-07-19,seed
+30,30,2311.18495,94d70d0ae3c22ab3bf4dac2b820fd9f7f975c6da,Improving Adversarial Transferability via Model Alignment,http://arxiv.org/abs/2311.18495,2023-11-30,seed

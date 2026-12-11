@@ -1,0 +1,25 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,15,2410.15332,2c03470fc501909deebe0a4cdfb4478f4aa86e02,EPIC: Efficient Position-Independent Caching for Serving Large Language Models,http://arxiv.org/abs/2410.15332,2024-10-20,seed
+2,38,2412.10319,0ad0270f7eb610fb9dcc26fb043379b85e11f6cd,SCBench: A KV Cache-Centric Analysis of Long-Context Methods,http://arxiv.org/abs/2412.10319,2024-12-13,seed
+3,30,2505.20334,b19879903aa52d9688373af1079ab1ef212d6ca8,Lookahead Q-Cache: Achieving More Consistent KV Cache Eviction via Pseudo Query,http://arxiv.org/abs/2505.20334,2025-05-24,seed
+4,35,2407.11550,c4da87efe7ff962b327d8aad409cecab7a51e79a,Ada-KV: Optimizing KV Cache Eviction by Adaptive Budget Allocation for Efficient LLM Inference,http://arxiv.org/abs/2407.11550,2024-07-16,seed
+5,36,2502.03805,021ab6e666d51d0546bfadc9293f4d3be7aedf2a,CriticalKV: Optimizing KV Cache Eviction from an Output Perturbation Perspective,http://arxiv.org/abs/2502.03805,2025-02-06,seed
+6,2,2505.21889,b02253389571780234616a928e1434e95bc91b45,EFIM: Efficient Serving of LLMs for Infilling Tasks with Improved KV Cache Reuse,http://arxiv.org/abs/2505.21889,2025-05-28,seed
+7,23,2503.08879,d1d5001f379299a8acf6704534d3c0f676d44a7c,LLMs Know What to Drop: Self-Attention Guided KV Cache Eviction for Efficient Long-Context Inference,http://arxiv.org/abs/2503.08879,2025-03-11,seed
+8,32,2402.06262,f395f022548d1d1f11e231f42d4852dbff5e9376,On the Efficacy of Eviction Policy for Key-Value Constrained Generative Language Model Inference,http://arxiv.org/abs/2402.06262,2024-02-09,seed
+9,18,2408.03675,1cd45fd2bd2e15b514d7eec970e22744eff10e55,NACL: A General and Effective KV Cache Eviction Framework for LLM at Inference Time,http://arxiv.org/abs/2408.03675,2024-08-07,seed
+10,6,2310.07240,40e565e070fde823097507fd6830cfa6944df95d,CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving,http://arxiv.org/abs/2310.07240,2023-10-11,seed
+11,3,2501.06709,90ebc729d237170ded1b79230cb12c5032af959a,Mell: Memory-Efficient Large Language Model Serving via Multi-GPU KV Cache Management,http://arxiv.org/abs/2501.06709,2025-01-12,seed
+12,33,2504.15364,8d12fc47eec8ffadc462835b6de5ab1d15391a42,KeyDiff: Key Similarity-Based KV Cache Eviction for Long-Context LLM Inference in Resource-Constrained Environments,http://arxiv.org/abs/2504.15364,2025-04-21,seed
+13,5,2505.15781,773fdb9a909abe5065262c94b873572dc9eb7e82,dKV-Cache: The Cache for Diffusion Language Models,http://arxiv.org/abs/2505.15781,2025-05-21,seed
+14,14,2405.14366,d372fb69c485472385f152bc832bf1d35e223324,MiniCache: KV Cache Compression in Depth Dimension for Large Language Models,http://arxiv.org/abs/2405.14366,2024-05-23,seed
+15,22,2501.06807,b3a5b4ae7def0a73e5a9a7bd289128f37d1abeb3,MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference,http://arxiv.org/abs/2501.06807,2025-01-12,seed
+16,7,2503.16525,0f992722809ecaf7fb1d875b044e0732801cf333,KVShare: An LLM Service System with Efficient and Effective Multi-Tenant KV Cache Reuse,http://arxiv.org/abs/2503.16525,2025-03-17,seed
+17,17,2410.12876,c0a0d7d323cf28148b9706d867e366cfd3591440,In-context KV-Cache Eviction for LLMs via Attention-Gate,http://arxiv.org/abs/2410.12876,2024-10-15,seed
+18,8,2503.14647,47bdaceb1907a937bfcd41d653e269a0da85756a,Towards More Economical Context-Augmented LLM Generation by Reusing Stored KV Cache,http://arxiv.org/abs/2503.14647,2025-03-18,seed
+19,13,2406.19707,964440957c030504f6bcab11f514635ece1bf6b2,InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management,http://arxiv.org/abs/2406.19707,2024-06-28,seed
+20,1,2502.16002,e7f5d1d9e72f42b6a7dbe00d05fa950a8f09d7a9,KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse,http://arxiv.org/abs/2502.16002,2025-02-21,seed
+21,31,2503.12491,753dad0908ff2bb6ee75fd0dc697ff9586054d65,CAKE: Cascading and Adaptive KV Cache Eviction with Layer Preferences,http://arxiv.org/abs/2503.12491,2025-03-16,seed
+22,34,2304.10268,cdcfffc209a2a6fe2970d52eab0ec8f33ef6ecba,BackCache: Mitigating Contention-Based Cache Timing Attacks by Hiding Cache Line Evictions,http://arxiv.org/abs/2304.10268,2023-04-20,seed
+23,28,2110.11602,6718cc5cd4e1484990ee79a8c3cffaad6d7271c3,An O(1) algorithm for implementing the LFU cache eviction scheme,http://arxiv.org/abs/2110.11602,2021-10-22,seed
+24,12,2410.23317,9e39eb548f1ddd9a98b73ed03b35ca9991da8046,VL-Cache: Sparsity and Modality-Aware KV Cache Compression for Vision-Language Model Inference Acceleration,http://arxiv.org/abs/2410.23317,2024-10-29,seed

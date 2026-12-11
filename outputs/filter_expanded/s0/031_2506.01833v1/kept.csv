@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,360,2411.00918,b8e9ac58409f7dc6096fad17d8444b7f6bf88879,LIBMoE: A Library for comprehensive benchmarking Mixture of Experts in Large Language Models,http://arxiv.org/abs/2411.00918,2024-11-01,citer
+2,368,2406.19905,67dc68d5bd5a4d39004d1fec75e039949bd51e40,Solving Token Gradient Conflict in Mixture-of-Experts for Large Vision-Language Model,http://arxiv.org/abs/2406.19905,2024-06-28,citer
+3,357,2503.07137,bd45a1e4a04fc44de17dd90f740cc01770ec8b95,"A Comprehensive Survey of Mixture-of-Experts: Algorithms, Theory, and Applications",http://arxiv.org/abs/2503.07137,2025-03-10,ref
+4,231,2209.01667,ca086f4c09cf8de705830ac2b70951737fab93ca,A Review of Sparse Expert Models in Deep Learning,http://arxiv.org/abs/2209.01667,2022-09-04,ref
+5,110,1701.06538,510e26733aaff585d65701b9f1be7ca9d5afc586,Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer,http://arxiv.org/abs/1701.06538,2017-01-23,ref
+6,369,2407.06204,b778fd5f23b91499e4186539e66596a0ac67a13b,A Survey on Mixture of Experts in Large Language Models,http://arxiv.org/abs/2407.06204,2024-06-26,ref
+7,47,2503.03213,a7cb011e1b000cdd01cdd5fe4f978cbb6b4197a2,Convergence Rates for Softmax Gating Mixture of Experts,http://arxiv.org/abs/2503.03213,2025-03-05,seed
+8,237,2106.03760,36ffa5b1f643f59ccf8396cff9865e5474c8dae7,DSelect-k: Differentiable Selection in the Mixture of Experts with Applications to Multi-Task Learning,http://arxiv.org/abs/2106.03760,2021-06-07,ref
+9,381,2301.04944,94556523a94a17415a4abf096327336043577527,ViTs for SITS: Vision Transformers for Satellite Image Time Series,http://arxiv.org/abs/2301.04944,2023-01-12,citer
+10,56,2501.16352,a7401a78effe175c7d9dbb999c130b36d9ef92a7,Mixture of Experts (MoE): A Big Data Perspective,http://arxiv.org/abs/2501.16352,2025-01-18,seed
+11,238,1312.4314,44ddac48353ead135eef4096859956eaa31be2a5,Learning Factored Representations in a Deep Mixture of Experts,http://arxiv.org/abs/1312.4314,2013-12-16,ref
+12,140,2204.09179,c26bb68806a992bf4fc85b5639e1657a445c4781,On the Representation Collapse of Sparse Mixture of Experts,http://arxiv.org/abs/2204.09179,2022-04-20,ref
+13,78,1202.5211,8cf73be89843db44e1e987abd243f9cfe7d6d274,In Silico Genome-Genome Hybridization Values Accurately and Precisely Predict Empirical DNA-DNA Hybridization Values for Classifying Prokaryotes,http://arxiv.org/abs/1202.5211,2012-02-23,seed
+14,8,2105.12247,eb709cba009a27a61ff6d677177e36d710cd9937,GraphVICRegHSIC: Towards improved self-supervised representation learning for graphs with a hyrbid loss function,http://arxiv.org/abs/2105.12247,2021-05-25,seed
+15,356,2412.14219,da638f23a68d45527b0a96c5395f9632b8d7f8f7,A Survey on Inference Optimization Techniques for Mixture of Experts Models,http://arxiv.org/abs/2412.14219,2024-12-18,citer
+16,192,1605.07146,1c4e9156ca07705531e45960b7a919dc473abb51,Wide Residual Networks,http://arxiv.org/abs/1605.07146,2016-05-23,ref
+17,51,2304.11414,ebb93e2b3d4fdbd5689cca8ddc01da016738b57e,Pipeline MoE: A Flexible MoE Implementation with Pipeline Parallelism,http://arxiv.org/abs/2304.11414,2023-04-22,seed
+18,124,2006.10029,9a75cb455b4e70c66f3b72e6bb1498d8cab72fb2,Big Self-Supervised Models are Strong Semi-Supervised Learners,http://arxiv.org/abs/2006.10029,2020-06-17,ref
+19,452,2012.05107,081bbe0f45b85ece6bd726ffe178318158599892,Towards Zero-shot Cross-lingual Image Retrieval,http://arxiv.org/abs/2012.05107,2020-11-24,citer
+20,11,1401.4725,29bde29b811c336e98dc835d475bfa344d0d8fb7,Information Profiles for DNA Pattern Discovery,http://arxiv.org/abs/1401.4725,2014-01-19,seed
+21,347,2206.00277,25eab8218ed04a77bbe46a346eba6df1d7486de8,Task-Specific Expert Pruning for Sparse Mixture-of-Experts,http://arxiv.org/abs/2206.00277,2022-06-01,ref
+22,348,2205.10034,e8327b84e4c8c631bb11443ad13af18c9f5ee634,MoESys: A Distributed and Efficient Mixture-of-Experts Training and Inference System for Internet Services,http://arxiv.org/abs/2205.10034,2022-05-20,ref
+23,46,2402.14800,b42e5a92890053ef48f794311c28c45e9fe55ddd,Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models,http://arxiv.org/abs/2402.14800,2024-02-22,seed
+24,85,1306.5110,ba7a79e9daa8da0f51d5014c68d24f0962dd36ec,Genome-Wide Inference of Ancestral Recombination Graphs,http://arxiv.org/abs/1306.5110,2013-06-21,seed
+25,152,2004.11362,38643c2926b10f6f74f122a7037e2cd20d77c0f1,Supervised Contrastive Learning,http://arxiv.org/abs/2004.11362,2020-04-23,ref
+26,302,2102.05918,141a5033d9994242b18bb3b217e79582f1ee9306,Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision,http://arxiv.org/abs/2102.05918,2021-02-11,ref
+27,31,2312.05933,19edda10d769707a44815a05bd1e116d6ae85506,Temporal Supervised Contrastive Learning for Modeling Patient Risk Progression,http://arxiv.org/abs/2312.05933,2023-12-10,seed
+28,334,,06778d3e840c40cd65d41e5096d3156febcb5311,A Flexible and Accurate Genotype Imputation Method for the Next Generation of Genome-Wide Association Studies,https://www.semanticscholar.org/paper/06778d3e840c40cd65d41e5096d3156febcb5311,2009-06-01,ref
+29,134,1803.07728,aab368284210c1bb917ec2d31b84588e3d2d7eb4,Unsupervised Representation Learning by Predicting Image Rotations,http://arxiv.org/abs/1803.07728,2018-02-15,ref
+30,427,2111.01992,dcd813b54f81ccc8466caf62f2b4c76c11274eec,Leveraging Advantages of Interactive and Non-Interactive Models for Vector-Based Cross-Lingual Information Retrieval,http://arxiv.org/abs/2111.01992,2021-11-03,citer

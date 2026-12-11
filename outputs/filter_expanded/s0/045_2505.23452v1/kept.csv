@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,0,2406.02642,d6e60335103dc5413578dc86d1cc967de6d403d8,E-ICL: Enhancing Fine-Grained Emotion Recognition through the Lens of Prototype Theory,http://arxiv.org/abs/2406.02642,2024-06-04,seed
+2,24,2403.15574,991aa00c31e785ab9b0b8850d81d9468380400db,SensoryT5: Infusing Sensorimotor Norms into T5 for Enhanced Fine-grained Emotion Classification,http://arxiv.org/abs/2403.15574,2024-03-22,seed
+3,399,,5f8a43da7bc3193ad480e3eae1fe357354b59d04,Emotion Recognition in Social Network Texts Based on A Multilingual Architecture,https://www.semanticscholar.org/paper/5f8a43da7bc3193ad480e3eae1fe357354b59d04,2023-12-04,citer
+4,317,2011.01612,eef65f8affe3dceba40f87b57789a02a40366d30,XED: A Multilingual Dataset for Sentiment Analysis and Emotion Detection,http://arxiv.org/abs/2011.01612,2020-11-03,ref
+5,199,,7d0531aaaa4dbf4033da964289843e7812262702,"Annotation, Modelling and Analysis of Fine-Grained Emotions on a Stance and Sentiment Detection Corpus",https://www.semanticscholar.org/paper/7d0531aaaa4dbf4033da964289843e7812262702,2017-09-01,ref
+6,400,2505.15772,dde2314c3a91d6454f6345f67cc84dcebaa7d378,MIKU-PAL: An Automated and Standardized Multi-Modal Method for Speech Paralinguistic and Affect Labeling,http://arxiv.org/abs/2505.15772,2025-05-21,citer
+7,45,2412.07906,28f3a1a978c38962085b6dd29739cb673e6d480a,Rethinking Emotion Annotations in the Era of Large Language Models,http://arxiv.org/abs/2412.07906,2024-12-10,seed
+8,302,1308.6297,54227c063bb04489caffd65ff9fc6218788ddb25,CROWDSOURCING A WORD–EMOTION ASSOCIATION LEXICON,http://arxiv.org/abs/1308.6297,2013-08-01,ref
+9,30,2012.13624,10aa35d8bfbf96aef893fe296a67722eb8f62fa2,Fine-grained Emotion and Intent Learning in Movie Dialogues,http://arxiv.org/abs/2012.13624,2020-12-25,seed
+10,217,1910.11769,072424d393e4c58a8566332a5b8bc1c4139ddd48,DENS: A Dataset for Multi-class Emotion Analysis,http://arxiv.org/abs/1910.11769,2019-10-25,ref
+11,226,2305.15005,c589ddc6c6fb07189af7c1212f6eb15c5ff72cde,Sentiment Analysis in the Era of Large Language Models: A Reality Check,http://arxiv.org/abs/2305.15005,2023-05-24,ref
+12,1,1703.02256,c2efc73479b0d25552d4eee72a7f4fda9f131398,On the Emotion of Users in App Reviews,http://arxiv.org/abs/1703.02256,2017-03-07,seed
+13,31,2005.00547,4450493ecb806cb889b341ae8e430886f2549a61,GoEmotions: A Dataset of Fine-Grained Emotions,http://arxiv.org/abs/2005.00547,2020-05-01,seed
+14,28,2107.12135,29c8f6c27102e5426d5848aadb6dbe86d66ad1c8,Fine-Grained Emotion Prediction by Modeling Emotion Definitions,http://arxiv.org/abs/2107.12135,2021-07-26,seed
+15,181,2205.01996,5607fcc4a83de6ef489d4b0e4c94689001f07d69,EmoBank: Studying the Impact of Annotation Perspective and Representation Format on Dimensional Emotion Analysis,http://arxiv.org/abs/2205.01996,2017-04-01,ref
+16,127,1505.04657,0356f95c457aa95df619d50c4ea7f5c21fe0c3ed,Mining User Opinions in Mobile App Reviews: A Keyword-Based Approach (T),http://arxiv.org/abs/1505.04657,2015-05-18,ref
+17,388,,e7545c5a12ebbde7a27bcfec2351d596579872c8,TERMS: textual emotion recognition in multidimensional space,https://www.semanticscholar.org/paper/e7545c5a12ebbde7a27bcfec2351d596579872c8,2022-05-11,citer
+18,88,2411.06160,7caac812ea75b36eddd828c30e48464557c2364e,Expansion quantization network: A micro-emotion detection and annotation framework,http://arxiv.org/abs/2411.06160,2024-11-09,seed
+19,446,,e0a7e1c24edc628b093daf4dca1dca86a583c377,Opinion Mining for Software Development: A Systematic Literature Review,https://www.semanticscholar.org/paper/e0a7e1c24edc628b093daf4dca1dca86a583c377,2022-03-07,citer
+20,488,1309.2853,,General Purpose Textual Sentiment Analysis and Emotion Detection Tools,http://arxiv.org/abs/1309.2853,2013-09-11,seed
+21,393,2206.05238,0ed26f2ec23335da48d03418cd067dd807fbb330,"Dimensional Modeling of Emotions in Text with Appraisal Theories: Corpus Creation, Annotation Reliability, and Prediction",http://arxiv.org/abs/2206.05238,2022-06-10,citer
+22,401,2501.16566,f1cd31132081f2fa89a54c3e5605ecba27cb6bdf,"AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models",http://arxiv.org/abs/2501.16566,2025-01-27,citer
+23,397,2102.12858,5f90193d4767a3dd73f3463fa001c044798f87f5,"Emotion-Aware, Emotion-Agnostic, or Automatic: Corpus Creation Strategies to Obtain Cognitive Event Appraisal Annotations",http://arxiv.org/abs/2102.12858,2021-02-25,citer
+24,247,2307.03109,888728745dbb769e29ed475d4f7661eebe1a71cf,A Survey on Evaluation of Large Language Models,http://arxiv.org/abs/2307.03109,2023-07-06,ref
+25,382,,9f96ae6e4a27f68d83f897ff417bd23afdf6681a,"""Approaches to sentiment analysis of Hungarian political news at the sentence level""",https://www.semanticscholar.org/paper/9f96ae6e4a27f68d83f897ff417bd23afdf6681a,2024-03-23,citer
+26,166,,695886bf2b7bf90e98e98f630b26dabcdbe78247,Analysing app reviews for software engineering: a systematic literature review,https://www.semanticscholar.org/paper/695886bf2b7bf90e98e98f630b26dabcdbe78247,2022-01-20,ref
+27,395,2203.10909,a65c8588a4d9b09082dd39c6cfe2dc643bfe769d,x-enVENT: A Corpus of Event Descriptions with Experiencer-specific Emotion and Appraisal Annotations,http://arxiv.org/abs/2203.10909,2022-03-21,citer
+28,106,2312.01981,131d7991264f1cf8611cc89c7efa5e66cdf448bf,Unveiling Competition Dynamics in Mobile App Markets through User Reviews,http://arxiv.org/abs/2312.01981,2023-12-04,seed
+29,359,,fe650557359794ac81456cd64564c56a59219d86,Analysing app reviews for software engineering: a systematic literature review,https://www.semanticscholar.org/paper/fe650557359794ac81456cd64564c56a59219d86,2022-01-20,citer
+30,375,2109.05427,a35b5f92af58358483a75c50cead24f48b0be112,Not All Negatives are Equal: Label-Aware Contrastive Loss for Fine-grained Text Classification,http://arxiv.org/abs/2109.05427,2021-09-12,ref

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,270,,e4a4608e8e35379e63b9df5bda1b7599ee8ab9ac,cuZK: Accelerating Zero-Knowledge Proof with A Faster Parallel Multi-Scalar Multiplication Algorithm on GPUs,https://www.semanticscholar.org/paper/e4a4608e8e35379e63b9df5bda1b7599ee8ab9ac,2023-06-09,ref
+2,20,2310.15934,4e19181b6fc25bae1cfa0ec7d159a38b95878b0f,Redactable Signature Schemes and Zero-knowledge Proofs: A comparative examination for applications in Decentralized Digital Identity Systems,http://arxiv.org/abs/2310.15934,2023-10-24,seed
+3,28,2012.10452,295e24903df1e2c8fc8311f337c6e5bada23cc66,Experimental relativistic zero-knowledge proofs,http://arxiv.org/abs/2012.10452,2020-12-18,seed
+4,357,2106.03098,a55a366e47537bf9aa41ae328c2841a72873a8d2,Particle diffusion and acceleration in magnetorotational instability turbulence,http://arxiv.org/abs/2106.03098,2021-06-06,citer
+5,417,,9eb37cd5407c0118a88b5109a5b6a84205e91c18,Space-efficient Simulations of Quantum Interactive Proofs,https://www.semanticscholar.org/paper/9eb37cd5407c0118a88b5109a5b6a84205e91c18,,citer
+6,325,1109.6882,ec7ae3c164738efa7bd13b8a3ef38e091f2b9787,Verifying Computations with Streaming Interactive Proofs,http://arxiv.org/abs/1109.6882,2011-09-01,ref
+7,4,2412.12481,0a2ea52b2509b0d7cabef69195fe3d3045364e89,if-ZKP: Intel FPGA-Based Acceleration of Zero Knowledge Proofs,http://arxiv.org/abs/2412.12481,2024-05-05,seed
+8,2,2408.05890,098e5f393f898b2822a14d38940f6b3c24fe5595,SZKP: A Scalable Accelerator Architecture for Zero-Knowledge Proofs,http://arxiv.org/abs/2408.05890,2024-08-12,seed
+9,139,,6ee84674b7c426849c3da56cb278c08eb7a903cf,PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture,https://www.semanticscholar.org/paper/6ee84674b7c426849c3da56cb278c08eb7a903cf,2021-06-01,ref
+10,350,,ba46052563ae5dd7a2c66d46961944c2f5a02bc5,"Non-Destructive Zero-Knowledge Proofs on Quantum States, and Multi-Party Generation of Authorized Hidden GHZ States",https://www.semanticscholar.org/paper/ba46052563ae5dd7a2c66d46961944c2f5a02bc5,,citer
+11,87,,f056118f41849a3688634e1f2fc73108fc660435,Definitions and properties of zero-knowledge proof systems,https://www.semanticscholar.org/paper/f056118f41849a3688634e1f2fc73108fc660435,1994-12-01,ref
+12,88,,510aec2a12d43bbd6ddb85d09def188273f6c024,On the Size of Pairing-Based Non-interactive Arguments,https://www.semanticscholar.org/paper/510aec2a12d43bbd6ddb85d09def188273f6c024,2016-05-08,ref
+13,94,,7fb02be911a495994bfdcab75c0f0a4315970319,"Scalable, transparent, and post-quantum secure computational integrity",https://www.semanticscholar.org/paper/7fb02be911a495994bfdcab75c0f0a4315970319,,ref
+14,138,2109.05371,66b202ef08099f8bce68a34f879e9729e5331f5f,F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption,http://arxiv.org/abs/2109.05371,2021-09-11,ref
+15,134,,e149d93531d8c07cf43f6cae327a4795144d1304,GZKP: A GPU Accelerated Zero-Knowledge Proof System,https://www.semanticscholar.org/paper/e149d93531d8c07cf43f6cae327a4795144d1304,2023-01-27,ref
+16,71,2411.06350,42514051b5a20089819584eb434b1fd8e17deffb,AMAZE: Accelerated MiMC Hardware Architecture for Zero-Knowledge Applications on the Edge,http://arxiv.org/abs/2411.06350,2024-10-27,seed
+17,150,,b179cf70666c9f67fc8c330be3a55a5dd2266c2e,SNARKs for C: Verifying Program Executions Succinctly and in Zero Knowledge,https://www.semanticscholar.org/paper/b179cf70666c9f67fc8c330be3a55a5dd2266c2e,2013-08-18,ref
+18,56,1305.5359,76ea81e664c08ea26f7075377ab9e19ba772b665,A coercion-resistant protocol for conducting elections by telephone,http://arxiv.org/abs/1305.5359,2013-05-23,seed
+19,151,1304.3812,b296575ecaacfe7160a949764dec93e8bf1eda19,Time-Optimal Interactive Proofs for Circuit Evaluation,http://arxiv.org/abs/1304.3812,2013-04-13,ref
+20,273,,3becc2935d1f52c82ffd7216c28bc86f5e393208,Zero Knowledge Proofs for Decision Tree Predictions and Accuracy,https://www.semanticscholar.org/paper/3becc2935d1f52c82ffd7216c28bc86f5e393208,2020-10-30,ref
+21,142,,c5ef3828ae1a439342d44bcf13c8edcdecc43848,PSPACE has constant-round quantum interactive proof systems,https://www.semanticscholar.org/paper/c5ef3828ae1a439342d44bcf13c8edcdecc43848,1999-10-17,ref
+22,400,,0bffb981d5a4735f033c0cc99b95f56dc2455859,Quantum Information and Variants of Interactive Proof Systems,https://www.semanticscholar.org/paper/0bffb981d5a4735f033c0cc99b95f56dc2455859,2011-08-24,citer
+23,404,,5923ae82507f7ef128af6ce72ae2eb895ace7a85,Multi-Prover and Parallel Repetition in Non-Classical Interactive Games,https://www.semanticscholar.org/paper/5923ae82507f7ef128af6ce72ae2eb895ace7a85,2010-02-04,citer
+24,141,,e73f62d4b07be5e08703ff96137b41161100c9e1,Non-interactive Quantum Perfect and Statistical Zero-Knowledge,https://www.semanticscholar.org/paper/e73f62d4b07be5e08703ff96137b41161100c9e1,2003-12-15,ref
+25,346,2011.02670,8f1f440ebdee327e08ffdb09d8d9afcf6b3d3fb0,A Black-Box Approach to Post-Quantum Zero-Knowledge in Constant Round,http://arxiv.org/abs/2011.02670,2020-11-05,citer
+26,305,,65f1e83a53c5ce9dee04042e0dd4191a451df2b8,A Survey on Zero-Knowledge Proof in Blockchain,https://www.semanticscholar.org/paper/65f1e83a53c5ce9dee04042e0dd4191a451df2b8,2021-07-01,ref
+27,161,,d2c733e34d48784a37d717fe43d9e93277a8c53e,ImageNet: A large-scale hierarchical image database,https://www.semanticscholar.org/paper/d2c733e34d48784a37d717fe43d9e93277a8c53e,2009-06-20,ref
+28,255,,dc821ab3a1a3b49661639da37e980bfd21d3746a,Blind Signatures for Untraceable Payments,https://www.semanticscholar.org/paper/dc821ab3a1a3b49661639da37e980bfd21d3746a,,ref
+29,397,,c2476368311ca5b07809b95eda1e1e81d9ee5faa,A brief review on quantum bit commitment,https://www.semanticscholar.org/paper/c2476368311ca5b07809b95eda1e1e81d9ee5faa,2014-08-22,citer
+30,215,,7cd29ed1da71593bfb79b553ba6c5ee39ccf7a7b,"NVSim: A Circuit-Level Performance, Energy, and Area Model for Emerging Nonvolatile Memory",https://www.semanticscholar.org/paper/7cd29ed1da71593bfb79b553ba6c5ee39ccf7a7b,2012-07-01,ref

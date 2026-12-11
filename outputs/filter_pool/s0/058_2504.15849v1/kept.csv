@@ -1,0 +1,19 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,26,2501.17194,ad3b159e3aeae86d8b69b262aae93cf25a9be5a1,AI-assisted German Employment Contract Review: A Benchmark Dataset,http://arxiv.org/abs/2501.17194,2025-01-27,seed
+2,17,2303.00716,d943616a2b732c8b7cee18b44118db8d9a1af5e8,Aligning benchmark datasets for table structure recognition,http://arxiv.org/abs/2303.00716,2023-03-01,seed
+3,77,2311.05565,90a1b548102b068ea315f1d3e33c2a63caf57758,High-Performance Transformers for Table Structure Recognition Need Early Convolutions,http://arxiv.org/abs/2311.05565,2023-11-09,seed
+4,76,2002.00206,c916469ee171986373604317043531b7b870e497,Novel Entity Discovery from Web Tables,http://arxiv.org/abs/2002.00206,2020-02-01,seed
+5,72,2301.01737,b1bd6e69a7d0d31f5c7a95f70b9c44c98ae992f4,Episodes Discovery Recommendation with Multi-Source Augmentations,http://arxiv.org/abs/2301.01737,2023-01-04,seed
+6,46,2403.13369,9ed5214024a7dea44259de287ad0bde999abbf31,Clinical information extraction for Low-resource languages with Few-shot learning using Pre-trained language models and Prompting,http://arxiv.org/abs/2403.13369,2024-03-20,seed
+7,25,2209.07921,88f97cd4260e331235e1ba9cc18e4ea05894cf07,ImDrug: A Benchmark for Deep Imbalanced Learning in AI-aided Drug Discovery,http://arxiv.org/abs/2209.07921,2022-09-16,seed
+8,7,2408.09720,0729563fa314f0440ffd313420ab0d27b2a977ef,Pedestrian Attribute Recognition: A New Benchmark Dataset and A Large Language Model Augmented Framework,http://arxiv.org/abs/2408.09720,2024-08-19,seed
+9,66,2411.03356,5bb1be4119bf6db7433d2419133fde28328879df,Enhancing Table Representations with LLM-powered Synthetic Data Generation,http://arxiv.org/abs/2411.03356,2024-11-04,seed
+10,83,2205.01329,eedccf429b0956689475f193962a59d0832256ca,Deformed relativistic Hartree-Bogoliubov theory in continuum with a point-coupling functional. II. Examples of odd Nd isotopes,http://arxiv.org/abs/2205.01329,2022-05-03,seed
+11,11,1906.11561,9bce1b7e6b73f4fce32380d7012cef0e30ec49d2,A New Benchmark Dataset for Texture Image Analysis and Surface Defect Detection,http://arxiv.org/abs/1906.11561,2019-06-27,seed
+12,64,2406.10803,65158f0949f5f869f90afe4653df911208b40a54,HiddenTables and PyQTax: A Cooperative Game and Dataset For TableQA to Ensure Scale and Data Privacy Across a Myriad of Taxonomies,http://arxiv.org/abs/2406.10803,2024-06-16,seed
+13,58,2310.07826,5dca3eaa09734273c631fde9e3809043e2a15336,Antarlekhaka: A Comprehensive Tool for Multi-task Natural Language Annotation,http://arxiv.org/abs/2310.07826,2023-10-11,seed
+14,78,2403.18252,269cba0e807f2aa9a1186d6a8854824b59f3f53a,Beyond Embeddings: The Promise of Visual Table in Visual Reasoning,http://arxiv.org/abs/2403.18252,2024-03-27,seed
+15,1,2209.09207,559992b61675b0afd0024fbd2b659b46080a5325,Table Detection in the Wild: A Novel Diverse Table Detection Dataset and Method,http://arxiv.org/abs/2209.09207,2022-08-31,seed
+16,19,2206.10540,e546709ecf08063167e857a5220be5500874bb1b,Rethinking Symbolic Regression Datasets and Benchmarks for Scientific Discovery,http://arxiv.org/abs/2206.10540,2022-06-21,seed
+17,8,2310.01946,500190b83b19268a1874b6afdf63834b7734c919,CoralVOS: Dataset and Benchmark for Coral Video Segmentation,http://arxiv.org/abs/2310.01946,2023-10-03,seed
+18,2,2309.13890,f5b8263ade9334f18f4f06f599cdc4ad93feea14,Bitstream-Corrupted Video Recovery: A Novel Benchmark Dataset and Method,http://arxiv.org/abs/2309.13890,2023-09-25,seed

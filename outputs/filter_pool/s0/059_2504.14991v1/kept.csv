@@ -1,0 +1,29 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,0,2404.17826,11ab48ecec28cb4d27abf5d9d04825a998975e58,A Taxation Perspective for Fair Re-ranking,http://arxiv.org/abs/2404.17826,2024-04-27,seed
+2,27,2309.09277,b77a84ab3be726df67fc0e071731e0907bb3e67c,Fairness for All: Investigating Harms to Within-Group Individuals in Producer Fairness Re-ranking Optimization - A Reproducibility Study,http://arxiv.org/abs/2309.09277,2023-09-17,seed
+3,26,2504.14550,7fabab2e17de795f9df4596d4f24f15bece684d1,Regret-aware Re-ranking for Guaranteeing Two-sided Fairness and Accuracy in Recommender Systems,http://arxiv.org/abs/2504.14550,2025-04-20,seed
+4,2,2303.06660,1e99d0818a46af3b245b45f22d24d9be7aaf3bf6,P-MMF: Provider Max-min Fairness Re-ranking in Recommender System,http://arxiv.org/abs/2303.06660,2023-03-12,seed
+5,15,2204.08085,d8a862bdb941550e9479bc84343446854ab8fe50,CPFair: Personalized Consumer and Producer Fairness Re-ranking for Recommender Systems,http://arxiv.org/abs/2204.08085,2022-04-17,seed
+6,20,2405.16120,7cc454827c9a9ac7485daefb40acd6a6ecedb1dd,Guaranteeing Accuracy and Fairness under Fluctuating User Traffic: A Bankruptcy-Inspired Re-ranking Approach,http://arxiv.org/abs/2405.16120,2024-05-25,seed
+7,74,1906.08207,d56841fe68f2a913583a40edf541efeaed0a7e5b,Clustering with Fairness Constraints: A Flexible and Scalable Approach,http://arxiv.org/abs/1906.08207,2019-06-19,seed
+8,4,2005.12974,41fd42add6b22d8ccb19b45a7d4dc24302682816,Opportunistic Multi-aspect Fairness through Personalized Re-ranking,http://arxiv.org/abs/2005.12974,2020-05-21,seed
+9,1,1809.02921,a6d2847987c91bbf97de58c1661e850a35761413,Personalizing Fairness-aware Re-ranking,http://arxiv.org/abs/1809.02921,2018-09-09,seed
+10,5,1809.03577,82ffd9024dd6890e5469b587e3516cd07786d6d4,Using Image Fairness Representations in Diversity-Based Re-ranking for Recommendations,http://arxiv.org/abs/1809.03577,2018-07-02,seed
+11,75,2409.14078,d516052e4723fb8cc663b7f62ba240c8284dc68b,Data Generation via Latent Factor Simulation for Fairness-aware Re-ranking,http://arxiv.org/abs/2409.14078,2024-09-21,seed
+12,29,2012.00106,73a28862a5a2bab9d9489976dfb5ada94d72c9b2,Towards Auditability for Fairness in Deep Learning,http://arxiv.org/abs/2012.00106,2020-11-30,seed
+13,58,1906.08386,c2c9d0c59433102625ee4889a3e99e8710616182,Inherent Tradeoffs in Learning Fair Representation,http://arxiv.org/abs/1906.08386,2019-06-19,seed
+14,78,2003.01525,4a638bbe20e8af4becb91db93dae9bf78ea849ed,Evidence-based explanation to promote fairness in AI systems,http://arxiv.org/abs/2003.01525,2020-03-03,seed
+15,24,2001.09784,27cd5a3eb55d2df2a4c06e96247b79f215516a67,Algorithmic Fairness,http://arxiv.org/abs/2001.09784,2020-01-21,seed
+16,61,2003.06920,149e443aec8a3246b0209da9d47d9ebca6fe7e33,Getting Fairness Right: Towards a Toolbox for Practitioners,http://arxiv.org/abs/2003.06920,2020-03-15,seed
+17,77,1902.11162,cbcbb0a6b42b45069d924d325777696f04b5573c,The FAIR Funder pilot programme to make it easy for funders to require and for grantees to produce FAIR Data,http://arxiv.org/abs/1902.11162,2019-02-26,seed
+18,34,1706.09976,4150e02e1349a0de9671da6f00a4016a874c9d4c,"The Authority of ""Fair"" in Machine Learning",http://arxiv.org/abs/1706.09976,2017-06-29,seed
+19,72,1812.08150,a77873d1aafdf1983741f2bcec88fad6faeb25f0,Fair Division of an Archipelago,http://arxiv.org/abs/1812.08150,2018-12-19,seed
+20,80,2407.17459,895c79d4f96d4fd6c23ea18df1031a9d0c82af2e,Hidden or Inferred: Fair Learning-To-Rank with Unknown Demographics,http://arxiv.org/abs/2407.17459,2024-07-24,seed
+21,31,1912.06883,31bfb37c0dc6d68ff9261b785b042a039b9156cb,On the apparent conflict between individual and group fairness,http://arxiv.org/abs/1912.06883,2019-12-14,seed
+22,88,2402.08041,8e350db8bd3ae653da86ef14de755bf285529ed5,Linearization in Incompatible Elasticity for General Ambient Spaces,http://arxiv.org/abs/2402.08041,2024-02-12,seed
+23,23,2310.08349,e28ef56e38cd0091fb7a4bd56dcfd67265965e96,Performativity and Prospective Fairness,http://arxiv.org/abs/2310.08349,2023-10-12,seed
+24,30,1912.05511,681f4fbce872f138cbac9cdd92e8f6ed89ba6f8d,Measurement and Fairness,http://arxiv.org/abs/1912.05511,2019-12-11,seed
+25,85,1811.06684,a6306923d2b67fb35c83b957c0f036096a96eb63,Fairness for multi-self agents,http://arxiv.org/abs/1811.06684,2018-11-16,seed
+26,7,2211.03994,83c43374c881f0a77982cd3b843f3b45fab122d2,Reinforcement Learning with Stepwise Fairness Constraints,http://arxiv.org/abs/2211.03994,2022-11-08,seed
+27,42,2311.18580,da89cdeb0014666f4024f797d0c67cd45d92a7c9,"FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",http://arxiv.org/abs/2311.18580,2023-11-30,seed
+28,79,1507.05259,113424928b19a1d7645ef04a2b53532dd426c283,Learning Fair Classifiers,http://arxiv.org/abs/1507.05259,2015-07-19,seed

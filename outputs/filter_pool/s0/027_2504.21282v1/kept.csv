@@ -1,0 +1,19 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,13,2504.15849,384eef737a90e1a197d4b871abae80e5414e7636,nlcTables: A Dataset for Marrying Natural Language Conditions with Table Discovery,http://arxiv.org/abs/2504.15849,2025-04-22,seed
+2,25,2206.10128,23af448f60ddbad785402055e96366b65464fa8f,Bridging the Gap Between Indexing and Retrieval for Differentiable Search Index with Query Generation,http://arxiv.org/abs/2206.10128,2022-06-21,seed
+3,100,2309.02144,74b4b993babe99bc5f5c589c27fef0f1baba606b,Making Large Language Models Better Reasoners with Alignment,http://arxiv.org/abs/2309.02144,2023-09-05,seed
+4,44,2411.03356,5bb1be4119bf6db7433d2419133fde28328879df,Enhancing Table Representations with LLM-powered Synthetic Data Generation,http://arxiv.org/abs/2411.03356,2024-11-04,seed
+5,60,2105.06365,ac1e5848f911672954660d00edcaa7e4b05cb440,Semantic Table Retrieval using Keyword and Table Queries,http://arxiv.org/abs/2105.06365,2021-05-13,seed
+6,91,2009.10669,700fde030cdc167e52d2045e90c47baad4cb6863,"There is No Such Thing as an ""Index""! or: The next 500 Indexing Papers",http://arxiv.org/abs/2009.10669,2020-09-22,seed
+7,70,2203.10791,4b08b37e9ab434f35bab21777c7dfcfd06dbd467,IoT Data Discovery: Routing Table and Summarization Techniques,http://arxiv.org/abs/2203.10791,2022-03-21,seed
+8,19,1911.01248,7599f3035011b32294d8dfa3078b876daf6881e3,A Holistic Natural Language Generation Framework for the Semantic Web,http://arxiv.org/abs/1911.01248,2019-10-22,seed
+9,108,2302.07142,d4d2b6860ba46abe9e3be0e7f81eeecaa6a0fa0c,Semantic Importance-Aware Communications Using Pre-Trained Language Models,http://arxiv.org/abs/2302.07142,2023-02-12,seed
+10,34,1708.09417,391c9b760f78369abcc94f20e2fd27686fb7c452,LangPro: Natural Language Theorem Prover,http://arxiv.org/abs/1708.09417,2017-08-30,seed
+11,82,1208.4016,1aa45d1a7146896fbb9a0bf733be7530b663d9c9,Concept driven framework for Latent Table Discovery,http://arxiv.org/abs/1208.4016,2012-08-20,seed
+12,98,2205.15503,438a90b0b6a59d77c39f8193ca70b57dddd49e78,Leveraging Pre-Trained Language Models to Streamline Natural Language Interaction for Self-Tracking,http://arxiv.org/abs/2205.15503,2022-05-31,seed
+13,41,2307.00161,708bba8c97394a3882937423705601432817683b,"FFPDG: Fast, Fair and Private Data Generation",http://arxiv.org/abs/2307.00161,2023-06-30,seed
+14,0,2306.06371,4220bffb01045faede80cf8eae76605658ccdcc8,A Comprehensive Review of State-of-The-Art Methods for Java Code Generation from Natural Language Text,http://arxiv.org/abs/2306.06371,2023-05-01,seed
+15,65,2410.12164,69bbeceb6c9dabd5a9917eaf55f4f01b68835e2d,Table-LLM-Specialist: Language Model Specialists for Tables using Iterative Generator-Validator Fine-tuning,http://arxiv.org/abs/2410.12164,2024-10-16,seed
+16,51,1903.10000,81dc3aab6bb808efea75ca4244ccf6e3667fcee2,Approximate Query Processing for Data Exploration using Deep Generative Models,http://arxiv.org/abs/1903.10000,2019-03-24,seed
+17,66,1811.12895,be31246f0b562dc5147d64d798b56c6a0a67672c,Spatial modeling of particulate matters and emergency room visits,http://arxiv.org/abs/1811.12895,2018-11-30,seed
+18,111,2210.12828,d1670333cd0e264f5b45b4c94f14fa741bd5066b,Towards Pragmatic Production Strategies for Natural Language Generation Tasks,http://arxiv.org/abs/2210.12828,2022-10-23,seed

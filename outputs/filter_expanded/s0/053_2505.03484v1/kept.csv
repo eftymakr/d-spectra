@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,354,,417f89b6992377e3e5d706672bfa4da837f011df,TLSTSRec: Time-aware long short-term attention neural network for sequential recommendation,https://www.semanticscholar.org/paper/417f89b6992377e3e5d706672bfa4da837f011df,2024-08-01,citer
+2,387,2110.03902,f3549d5db9cf8a5509f8b0a7808485d027d04f06,Multi-trends Enhanced Dynamic Micro-video Recommendation,http://arxiv.org/abs/2110.03902,2021-10-08,citer
+3,234,,5a2974a5eac4dfaa59b32fad9ef444cc18817f29,Next-item Recommendation with Sequential Hypergraphs,https://www.semanticscholar.org/paper/5a2974a5eac4dfaa59b32fad9ef444cc18817f29,2020-07-25,ref
+4,365,2307.11994,80fdd525dfaf0f437caca5d951afde481073ef03,HTP: Exploiting Holistic Temporal Patterns for Sequential Recommendation,http://arxiv.org/abs/2307.11994,2023-06-18,citer
+5,100,1609.09152,fea7e2bcbe852bcb33ce70a4d57664e954f0e82a,Fusing Similarity Models with Markov Chains for Sparse Sequential Recommendation,http://arxiv.org/abs/1609.09152,2016-09-28,ref
+6,363,,346077925162712f1591b8572edafd17dc73ec2f,Multi-temporal Sequential Recommendation Model Based on the Fused Learning Preferences,https://www.semanticscholar.org/paper/346077925162712f1591b8572edafd17dc73ec2f,2023-09-01,citer
+7,394,2104.13030,4db22f69d5047659dc5f9c96be0b86a110bd4562,A Survey on Accuracy-Oriented Neural Recommendation: From Collaborative Filtering to Information-Rich Recommendation,http://arxiv.org/abs/2104.13030,2021-04-27,citer
+8,407,,d7b16fe1d54d320f6114d2addf467dc4e8df1370,Deep recommendation model combining long - and short-term interest preferences,https://www.semanticscholar.org/paper/d7b16fe1d54d320f6114d2addf467dc4e8df1370,,citer
+9,367,,da7feaa44b52a9d4e005530435c3e3c7fb0dba3e,Multi-Intention Oriented Contrastive Learning for Sequential Recommendation,https://www.semanticscholar.org/paper/da7feaa44b52a9d4e005530435c3e3c7fb0dba3e,2023-02-27,citer
+10,401,2008.08273,61325245e98920a69b40e18c069fda0c1cf00f21,MEANTIME: Mixture of Attention Mechanisms with Multi-temporal Embeddings for Sequential Recommendation,http://arxiv.org/abs/2008.08273,2020-08-19,ref
+11,404,,2ca9ca2e2f37e76de777db5204582b60cbb71637,Fusing User Preferences and Spatiotemporal Information for Sequential Recommendation,https://www.semanticscholar.org/paper/2ca9ca2e2f37e76de777db5204582b60cbb71637,,citer
+12,399,2011.00422,13a55b7b50f4389baafedf8146ae8edcb1188e20,Future-Aware Diverse Trends Framework for Recommendation,http://arxiv.org/abs/2011.00422,2020-11-01,ref
+13,285,,346403a9b70647ff959205ab0f8e528f724bb30b,Efficient Neural Matrix Factorization without Sampling for Recommendation,https://www.semanticscholar.org/paper/346403a9b70647ff959205ab0f8e528f724bb30b,2020-01-14,ref
+14,6,2501.14269,ae57f38c1c62e2b0a143c0c862f94bb4c11f4fab,Hierarchical Time-Aware Mixture of Experts for Multi-Modal Sequential Recommendation,http://arxiv.org/abs/2501.14269,2025-01-24,seed
+15,369,,c34c743e1405fa5b8f0444320a1b1784cd596209,Time interval-aware graph with self-attention for sequential recommendation,https://www.semanticscholar.org/paper/c34c743e1405fa5b8f0444320a1b1784cd596209,2022-12-23,citer
+16,311,2312.10325,3cba6280473873e14f0bc19c63011ad1f4baf812,An Attentive Inductive Bias for Sequential Recommendation Beyond the Self-Attention,http://arxiv.org/abs/2312.10325,2023-12-16,ref
+17,376,2208.04760,a5984c3049a48d4dc31eef27a940bfc69bf39c45,Time Lag Aware Sequential Recommendation,http://arxiv.org/abs/2208.04760,2022-08-09,citer
+18,14,2404.13878,d800591af6aa82f8c302898fe3366551759ae08d,Multi-Level Sequence Denoising with Cross-Signal Contrastive Learning for Sequential Recommendation,http://arxiv.org/abs/2404.13878,2024-04-22,seed
+19,175,2303.06337,0c0aabb2660797c6093d335935748f8db91c8b6b,AutoMLP: Automated MLP for Sequential Recommendations,http://arxiv.org/abs/2303.06337,2023-03-11,ref
+20,1,2002.00741,41e2874e8ee0abe309724494ad635d9f9f9a74fa,Déjà vu: A Contextualized Temporal Attention Mechanism for Sequential Recommendation,http://arxiv.org/abs/2002.00741,2020-01-29,seed
+21,357,,d7c6cabbd51b9dabee34aa442cb3e2ba6b76958f,Temporal Graph Contrastive Learning for Sequential Recommendation,https://www.semanticscholar.org/paper/d7c6cabbd51b9dabee34aa442cb3e2ba6b76958f,2024-03-24,ref
+22,379,,59112ddcc06151bfe3f03545180cbb6d07fc2adb,Long short-term enhanced memory for sequential recommendation,https://www.semanticscholar.org/paper/59112ddcc06151bfe3f03545180cbb6d07fc2adb,2022-05-13,citer
+23,190,1301.0600,2d1cfc9e81fb159967c2be8446a8e3e7b50fe36b,An MDP-Based Recommender System,http://arxiv.org/abs/1301.0600,2002-08-01,ref
+24,303,,37842b78114eb9752858a84567ebcc3c2bb2f269,A hierarchical contextual attention-based network for sequential recommendation,https://www.semanticscholar.org/paper/37842b78114eb9752858a84567ebcc3c2bb2f269,2019-09-01,ref
+25,114,,63555b4f363ee72dd8d49d8deca68760542c0cd2,Feature-level Deeper Self-Attention Network for Sequential Recommendation,https://www.semanticscholar.org/paper/63555b4f363ee72dd8d49d8deca68760542c0cd2,2019-08-01,ref
+26,50,2012.03323,008a8147bc729ff5b824a27fcba939c98544c61a,KATRec: Knowledge Aware aTtentive Sequential Recommendations,http://arxiv.org/abs/2012.03323,2020-12-06,seed
+27,105,,b4d339bcf880d3a70df94ca34ea123d252c04fd7,Deep Learning for Sequential Recommendation,https://www.semanticscholar.org/paper/b4d339bcf880d3a70df94ca34ea123d252c04fd7,2019-04-30,ref
+28,307,1812.01276,ec223d906e411b97c46130bfa2000f158aea8a31,Time is of the Essence: A Joint Hierarchical RNN and Point Process Model for Time and Item Predictions,http://arxiv.org/abs/1812.01276,2018-12-04,ref
+29,281,,bf7c62a233be30ae7abfe3725163be2eeb71beea,Deep Multi-Interest Network for Click-through Rate Prediction,https://www.semanticscholar.org/paper/bf7c62a233be30ae7abfe3725163be2eeb71beea,2020-10-19,ref
+30,92,1811.00855,0c7e1338a9c7914a3b9a5bdc42b457b3f272160e,Session-based Recommendation with Graph Neural Networks,http://arxiv.org/abs/1811.00855,2018-11-01,ref

@@ -1,0 +1,31 @@
+rank,node,arxiv_id,s2_id,title,url,date,source
+1,97,2007.03383,587d87ae6dd0ac26d4c48ec900b7e50239bfc79b,RGCF: Refined graph convolution collaborative filtering with concise and expressive embedding,http://arxiv.org/abs/2007.03383,2020-07-07,seed
+2,90,2107.04755,f768a0ba44953585e7a1524d300b6b39032957cf,Beyond Low-Pass Filtering: Graph Convolutional Networks With Automatic Filtering,http://arxiv.org/abs/2107.04755,2021-07-10,seed
+3,95,1901.01343,f55781f7ce6fd31e946f0efe76d5bf89858391d1,Graph Neural Networks With Convolutional ARMA Filters,http://arxiv.org/abs/1901.01343,2019-01-05,seed
+4,87,2406.13996,9e06f201cc50eb233805f2d71b08115c1785dde6,Unifying Graph Convolution and Contrastive Learning in Collaborative Filtering,http://arxiv.org/abs/2406.13996,2024-06-20,seed
+5,115,2401.12590,4a29c5afccf4b31cf54d2942e3f23fcb2c65cecd,PolyCF: Towards the Optimal Spectral Graph Filters for Collaborative Filtering,http://arxiv.org/abs/2401.12590,2024-01-23,seed
+6,92,1911.10699,beb65071d3a34800564c404e36aba9e964837268,Multi-Component Graph Convolutional Collaborative Filtering,http://arxiv.org/abs/1911.10699,2019-11-25,seed
+7,37,2001.10167,c9e432023a240b22f385cf1cc76ab75fbe084ee7,Revisiting Graph based Collaborative Filtering: A Linear Residual Graph Convolutional Network Approach,http://arxiv.org/abs/2001.10167,2020-01-28,seed
+8,31,1911.03975,59cd7b9e95748ab22beeeaa89a8437c54b669a7e,Graph Neural Net Using Analytical Graph Filters and Topology Optimization for Image Denoising,http://arxiv.org/abs/1911.03975,2019-11-10,seed
+9,98,2402.07659,3728d5762d391784ca12dc9981c8b3910fa13488,Multi-Behavior Collaborative Filtering with Partial Order Graph Convolutional Networks,http://arxiv.org/abs/2402.07659,2024-02-12,seed
+10,108,2412.01378,b737e65b11fd112f65dc42e015eacc0122a009f5,A Survey on Deep Neural Networks in Collaborative Filtering Recommendation Systems,http://arxiv.org/abs/2412.01378,2024-12-02,seed
+11,54,2105.06339,bfd2650e6db708cf45223bbeac3c14935252a898,Graph Learning based Recommender Systems: A Review,http://arxiv.org/abs/2105.06339,2021-05-13,seed
+12,118,2311.03316,b2e0ec77ea06157ebd9c51ed9d1161ea4b6935ec,Improving Collaborative Filtering Recommendation via Graph Learning,http://arxiv.org/abs/2311.03316,2023-11-06,seed
+13,6,2003.03777,5583528147b2bef03595d2a730a153a559bfa57d,"Graphs, Convolutions, and Neural Networks: From Graph Filters to Graph Neural Networks",http://arxiv.org/abs/2003.03777,2020-03-08,seed
+14,19,2008.12578,04a609364a1a9fc22aaef68a47bb85f22cf87648,Graph Convolutional Neural Networks with Node Transition Probability-based Message Passing and DropNode Regularization,http://arxiv.org/abs/2008.12578,2020-08-28,seed
+15,62,2206.03761,63a9d47f42d1d1e8bd8fb1183b88ca82297c37bb,A Survey on the Fairness of Recommender Systems,http://arxiv.org/abs/2206.03761,2022-06-08,seed
+16,45,2008.00240,8a72f50820a88cccba71b509259baf5acb20945b,On the filtered polynomial interpolation at Chebyshev nodes,http://arxiv.org/abs/2008.00240,2020-08-01,seed
+17,71,2006.15772,cab2bc3ec9df2354e763d0ae2b03a0897173dc7f,Multi-sided Exposure Bias in Recommendation,http://arxiv.org/abs/2006.15772,2020-06-29,seed
+18,28,2212.10822,3c4b1590df295f79a9618c259e6dcb3d64312f9c,Complete the Missing Half: Augmenting Aggregation Filtering with Diversification for Graph Convolutional Networks,http://arxiv.org/abs/2212.10822,2020-08-20,seed
+19,82,2007.06281,32ed543269883732b2a38899ffc3f321ba91ed3d,Distributed Training of Graph Convolutional Networks,http://arxiv.org/abs/2007.06281,2020-07-13,seed
+20,41,2209.02544,acf391cbb2f007018cc205e49414f743d3731c58,XSimGCL: Towards Extremely Simple Graph Contrastive Learning for Recommendation,http://arxiv.org/abs/2209.02544,2022-09-06,seed
+21,80,1708.03058,ddf8ca3fccd3e301ed96600391b889004d0b4690,Online Interactive Collaborative Filtering Using Multi-Armed Bandit with Dependent Arms,http://arxiv.org/abs/1708.03058,2017-08-10,seed
+22,14,1309.6786,49b70ff3811980e7822d25a557b245ec249e66f0,One-class Collaborative Filtering with Random Graphs: Annotated Version,http://arxiv.org/abs/1309.6786,2013-09-26,seed
+23,101,2004.14734,241807ea6c2cfd54dfb80dbd01de4a5fd2049f4e,A Robust Hierarchical Graph Convolutional Network Model for Collaborative Filtering,http://arxiv.org/abs/2004.14734,2020-04-30,seed
+24,49,2302.11360,b5252203514eb44930e25445bf15ad38458e151d,Commonality in Recommender Systems: Evaluating Recommender Systems to Enhance Cultural Citizenship,http://arxiv.org/abs/2302.11360,2023-02-22,seed
+25,113,2108.07574,235d87b794e9f352e1128e46a828c4ae679ca45e,When Product Search Meets Collaborative Filtering: A Hierarchical Heterogeneous Graph Neural Network Approach,http://arxiv.org/abs/2108.07574,2021-08-17,seed
+26,96,1811.10435,e7f5929d261af9f525461c879a3a2827a838befd,On Filter Size in Graph Convolutional Networks,http://arxiv.org/abs/1811.10435,2018-11-01,seed
+27,116,2108.05552,ced8d7253c00b07b836f76c30ea496fd880b8f65,Graph Trend Filtering Networks for Recommendation,http://arxiv.org/abs/2108.05552,2021-08-12,seed
+28,46,1609.02451,c1ccd53af9cc0ee1fcfe9f56150af28d59b963fe,A Flexible Recommendation System for Cable TV,http://arxiv.org/abs/1609.02451,2016-09-08,seed
+29,76,1212.2150,314eb41c9869ba2767a5521fddd95bbc517b1dcc,Collaborative Competitive filtering II: Optimal Recommendation and Collaborative Games,http://arxiv.org/abs/1212.2150,2012-12-10,seed
+30,102,2211.16689,13022e15bc016c54248b1938a51d23266f8f5b9c,A Node-Collaboration-Informed Graph Convolutional Network for Precise Representation to Undirected Weighted Graphs,http://arxiv.org/abs/2211.16689,2022-11-30,seed
