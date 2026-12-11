@@ -130,7 +130,7 @@ Writing and judging the lists is described in [judge/README.md](judge/README.md)
 
 ## Reproducing the experiments
 
-Each experiment in the results document names its script and its output folder (section 6 of the
+Each experiment in the results document names its script and its output folder (section 5 of the
 document). The main ones:
 
 | Experiment | Script | Output |
@@ -159,8 +159,8 @@ they ran on. Adjust the paths before reusing them.
 ## Known issues
 
 - The reports written on Nov 2–6, 2026 (`judge/inputs/`) were cut at 512 generated tokens per model
-  call. The corrected reports for search seed 0 are in `judge/inputs_fix/s0/`. See section 4 of
-  the [results document](docs/D-SPECTRA_results_full.md).
+  call. The corrected reports for search seed 0 are in `judge/inputs_fix/s0/`. See the correction note at the
+  top of the [results document](docs/D-SPECTRA_results_full.md).
 - Two of the benchmark's seven metrics are not usable with the local judge: organization, which
   scores 0.5 on every report, and document importance, which is limited by the OpenAlex lookup
   budget.

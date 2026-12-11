@@ -60,7 +60,7 @@ and `../scripts/judged_fix_eval.py` (corrected reports), which write `../results
 
 - **Truncated reports.** The reports in `inputs/s{0,1,2}/` and their scores in
   `results/writer_s{0,1,2}/` were cut at 512 generated tokens per writer call
-  (section 4 of [the results document](../docs/D-SPECTRA_results_full.md)). They are kept as run.
+  (see the correction note at the top of [the results document](../docs/D-SPECTRA_results_full.md)). They are kept as run.
 - **Corrected reports.** `inputs_fix/s0/` and `results/writerfix_s0/` are search seed 0 on the 43
   held-out queries (rows 20–62), with five metrics: nugget coverage, reference coverage, citation
   precision, claim coverage and coverage relevance. `results/writerfix_s0/judge_fix.progress` is

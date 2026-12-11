@@ -1,8 +1,8 @@
 # D-SPECTRA: what we did and what we found
 
-*State as of Nov 29, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, section 4); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both parts of the project: directed SPECTRA, the citation graphs and the selection experiments; and the DeepScholar-base reproduction with its frozen candidate pools. Every number in a table is generated directly from the result files listed in [section 6](#6-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
+*State as of Nov 29, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, summary item 16); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both parts of the project: directed SPECTRA, the citation graphs and the selection experiments; and the DeepScholar-base reproduction with its frozen candidate pools. Every number in a table is generated directly from the result files listed in [section 5](#5-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
 
-> **Correction (Nov 24–29; bug 5, section 4).** Every report our writer produced on Nov 2–6 was cut at 512 generated tokens per model call. The judged numbers in summary items 19–20, sections 3.20–3.21 and section 5 item 4 therefore come from truncated reports; they are kept below as run and marked. The corrected rerun for search seed 0 is section 3.25: the nugget-coverage tie between our methods and the baseline holds, the oracle now separates from the baseline after Holm, and the statement that the judge is the limit is withdrawn. Nothing on recall (sections 3.1–3.19 and 3.22–3.24) is affected.
+> **Correction (Nov 24–29; bug 5).** Every report our writer produced on Nov 2–6 was cut at 512 generated tokens per model call. The judged numbers in summary items 19–20, sections 3.20–3.21 and section 4 item 4 therefore come from truncated reports; they are kept below as run and marked. The corrected rerun for search seed 0 is section 3.25: the nugget-coverage tie between our methods and the baseline holds, the oracle now separates from the baseline after Holm, and the statement that the judge is the limit is withdrawn. Nothing on recall (sections 3.1–3.19 and 3.22–3.24) is affected.
 
 ## Contents
 
@@ -10,10 +10,9 @@
 - [1. The project and where we are in the plan](#1-the-project-and-where-we-are-in-the-plan)
 - [2. What we did, experiment by experiment](#2-what-we-did-experiment-by-experiment)
 - [3. Results](#3-results)
-- [4. Bugs found and fixed](#4-bugs-found-and-fixed)
-- [5. What it means](#5-what-it-means)
-- [6. Files and how to reproduce](#6-files-and-how-to-reproduce)
-- [7. Open items](#7-open-items)
+- [4. What it means](#4-what-it-means)
+- [5. Files and how to reproduce](#5-files-and-how-to-reproduce)
+- [6. Open items](#6-open-items)
 - [Appendix A. Superseded: the 20 pilot pools](#appendix-a-superseded-the-20-pilot-pools)
 
 ---
@@ -91,7 +90,7 @@ Items 1–18 and 21–24 are on the proxy metric: recall of the references the h
 13. **E14: SPECTRA's own capacity rule changes nothing.** Targets taken from the baselines' effective ranks (USVT's, 14–30, median 22) are hit within 2% on every query. Recall is 0.119 (tmin) and 0.117 (tmed) held out, against 0.115 at d_ev = 8 and 0.114 at η = 0 (Holm p ≥ 0.067); still below USVT (0.135).
 14. **E15: covering the modes the query cites adds nothing; feedback hurts.** Weighting F(S)'s modes by the query's own citing vector, with the query link + relevance score as the relevance term, gives 0.166 held out, seed-averaged: the same as the link score alone (−0.000, p = 0.48) and not different from USVT co-citation (−0.008, Holm p = 0.92). With text relevance as the term it is 0.149, below USVT co-citation (Holm p = 0.051). Re-estimating the query's citing role from the model's own top picks makes things worse: −0.008 for the query link (5/19, p = 0.028) and −0.015 for SPECTRA co-citation (7/18, p = 0.008). Every E15 method still beats D-SPECTRA (+0.034 to +0.050).
 15. **E16: the β bound is a regulariser, not a limit.** With β_max = 20, β rises to 15 (η = 0) and 19 (d_ev = 8), training NLL falls from 0.103 to 0.006, and held-out citation AUC falls from 0.958 to 0.890 on 63 of 63 fits (held-out NLL 0.87 → 2.57): the looser model overfits. Held-out recall does not improve: D-SPECTRA +0.008 (Holm p = 0.42), η = 0 +0.010 (Holm p = 0.087), query link + relevance −0.002, SPECTRA co-citation +0.003. A +0.03 gain on the 20 design queries (seed 0) did not carry over. β_max = 5 stays.
-16. **Bug 4 (section 4).** Householder QR flipped the sign of single columns of U or V during training, negating a whole mode in one step. Before the fix, η = 0 fits stopped at d_ev ≈ 8.5 instead of ≈ 28, the loss jumped, and d_ev drifted 4–12% over the last 1,000 epochs; after it, every fit converges. The refit raised D-SPECTRA by 0.007 and the query link by 0.012 (seed-averaged) and changed several borderline tests (before/after table in section 4), but no headline conclusion.
+16. **Bug 4.** Householder QR flipped the sign of single columns of U or V during training, negating a whole mode in one step. Before the fix, η = 0 fits stopped at d_ev ≈ 8.5 instead of ≈ 28, the loss jumped, and d_ev drifted 4–12% over the last 1,000 epochs; after it, every fit converges. The fix multiplies each column of Q by the sign of the corresponding diagonal entry of R; SPECTRA's symmetric kernel is unaffected by such flips, the directed kernel is not. The refit raised D-SPECTRA by 0.007 and the query link by 0.012 (seed-averaged) and changed several borderline tests, but no headline conclusion.
 17. **E17: a second hop of citations hurts.** Graphs six times larger reach 52% of the human-cited references instead of 37%, but every graph method loses recall on them (most-cited by a third, Holm p = 0.002; the query-anchored scores by 0.010–0.015, not significant). Depth 1 stays.
 18. **E19: the directed fit is the best citation model we have, and the frontier is flat.** Held-out AUC 0.959 against 0.935 for the best structural baseline and 0.846 for USVT, on all 63 graphs (Holm p < 0.001). Along the η grid, d_ev runs from 4 to 30 and held-out AUC stays within 0.001: every capacity is an equally good citation model, which is why no d_ev target or η rule ever changed a selection.
 19. **Judged: the judge does not separate the methods, and the recall gain does not show up as nugget coverage.** With the same writer and judge on the 43 held-out queries, judged nugget coverage is 0.043 for DeepScholar-base's own picks, 0.036–0.070 for our seven methods and 0.089 for the oracle (the human-cited references themselves). No method differs from the baseline after Holm (the oracle's +0.046 has Holm p = 0.099); the query link + relevance list is nominally best (+0.027, 8 wins / 6 losses, p = 0.38) and USVT co-citation + relevance, the best method on recall, nominally worst (−0.007). What the proxy measured does transfer to the judge's **reference coverage** (every graph method above the baseline, query link + relevance +0.088, p < 0.001 uncorrected) and all our lists get a higher coverage-relevance grade (+0.13 to +0.28, p ≤ 0.02 uncorrected), at 89,000 tokens per query against 289,000. The judged endpoint is a tie at this sample size, not a win and not a loss: a 0–1 metric averaging 0.04–0.09 over 43 queries cannot resolve differences of 0.02. **Search seeds 1 and 2 through the same writer and judge (Nov 5–6) give the same answer:** seed-averaged nugget coverage 0.038–0.061 for our methods against 0.043 for the baseline (all Holm ≥ 0.26), the oracle +0.047 (Holm 0.079), reference coverage and coverage relevance above the baseline for every graph list in every seed.
@@ -136,7 +135,7 @@ For each query, D-SPECTRA builds a local **directed citation graph** (the search
 
 ### E3. OpenAlex pilot (all 63 queries)
 
-Built on Oct 20, before the frozen pools existed, so it uses **our own search**, not DeepScholar-base's. **Its fits were not redone after bug 4** (section 4): its D-SPECTRA, η = 0 and symmetrized numbers come from the buggy optimizer and are kept only because the pattern (citations help, D-SPECTRA ≈ relevance only, USVT best) is the same as in E6.
+Built on Oct 20, before the frozen pools existed, so it uses **our own search**, not DeepScholar-base's. **Its fits were not redone after bug 4**: its D-SPECTRA, η = 0 and symmetrized numbers come from the buggy optimizer and are kept only because the pattern (citations help, D-SPECTRA ≈ relevance only, USVT best) is the same as in E6.
 
 - **Graphs:** for each query, an OpenAlex keyword search (the title, the title after any "Acronym:" prefix, and 3 frequent phrases) returns 50 seeds published before the query paper. We add the 300 references cited by the most seeds and the 150 papers citing the most top-20 seeds (also before the query date), merge duplicate records by title, and drop any work whose title is ≥ 90% similar to the query's. Citation edges come from OpenAlex. About 489 papers per graph.
 - **Ground truth:** the references cited in the query's related-work section (`citations.csv`), matched to graph papers by DOI or arXiv ID (only if the titles agree) and by title otherwise; the benchmark's "important" subset is kept too.
@@ -154,14 +153,14 @@ Built on Oct 20, before the frozen pools existed, so it uses **our own search**,
 
 - **Steps:** look up every pool paper by arXiv ID in OpenAlex and in Semantic Scholar; count citations *between* pool papers; count how many human-cited references each pool contains.
 - **Scripts and output:** `scripts/pool_graphs.py` (OpenAlex) → `data/pool_graphs/`; `scripts/pool_edges_s2.py` (Semantic Scholar) → `data/pool_graphs/s2_edges.csv`.
-- **Caveat:** these numbers were affected by bug 3 (about 12% of pool papers missing; section 4).
+- **Caveat:** these numbers were affected by an ID-parsing error: arXiv IDs were read as numbers, so IDs ending in 0 lost the zero and about 12% of pool papers were dropped. It was fixed before E6.
 
 ### E6. Main run: the proposal's version on the 63 final pools
 
 This is the main experiment. It follows the proposal: start from DeepScholar-base's frozen pool, add citations, fit directed SPECTRA, select.
 
 - **Input:** the final seed-0 pools for all 63 queries (`pools/final_r2_s0/`, 103 papers per pool on average, 38–157) and DeepScholar-base's own picks for the same seed (`outputs/dsbase_final/s0/*/kept.csv`).
-- **Graphs:** every pool paper is a candidate (bug-3 fix). Pool papers are looked up in Semantic Scholar by arXiv ID (OpenAlex lacks reference lists for most of these preprints). We then add (1) the **top 250 references**, ranked by how many pool papers cite them, and (2) the **top 130 citing papers** published before the query paper, ranked by how many pool papers they cite. Ties are broken by order of appearance. Anything whose title is ≥ 90% similar to the query's is removed. Pool papers Semantic Scholar does not know stay in without citation links. There is no hard cap: graphs end up at about pool size + 380 papers.
+- **Graphs:** every pool paper is a candidate (arXiv IDs are read as text, and pool papers Semantic Scholar does not know are kept). Pool papers are looked up in Semantic Scholar by arXiv ID (OpenAlex lacks reference lists for most of these preprints). We then add (1) the **top 250 references**, ranked by how many pool papers cite them, and (2) the **top 130 citing papers** published before the query paper, ranked by how many pool papers they cite. Ties are broken by order of appearance. Anything whose title is ≥ 90% similar to the query's is removed. Pool papers Semantic Scholar does not know stay in without citation links. There is no hard cap: graphs end up at about pool size + 380 papers.
 - **Fits:** directed SPECTRA with d_ev targeted to 8, η = 0, and the undirected model; rank cap 32, 6,000 epochs, learning rate 1e-2, cold-start bisection. For the 20 design queries only, also d_ev targets 4 and 16.
 - **Two settings:** **expanded** (any paper in the graph may be picked; the proposal's version) and **pool-only** (only the pool's papers may be picked; the model is still fitted on the whole graph).
 - **Budgets:** B ∈ {10, 20, 30, 45, 60} and **B = kept**: exactly the number of DeepScholar's kept papers for that query, which is the fair comparison (the writer receives that many papers).
@@ -173,7 +172,7 @@ This is the main experiment. It follows the proposal: start from DeepScholar-bas
 
 ### E7. Review checks
 
-Two rounds of review of the analysis led to: B = 20 and the matched budget reported next to B = 60, most-cited as a required baseline, a dev/test split, a fixed-budget version of the d_ev(S) test, leakage and abstract checks, and the fairness protocol. These checks uncovered **three bugs in the graph builders** (section 4). All were fixed and the affected results recomputed or replaced.
+Two rounds of review of the analysis led to: B = 20 and the matched budget reported next to B = 60, most-cited as a required baseline, a dev/test split, a fixed-budget version of the d_ev(S) test, leakage and abstract checks, and the fairness protocol. These checks uncovered **three bugs in the graph builders**: an earlier venue record of one query paper stayed in its own graph because the query was excluded only by exact title match; in the pilot-pool graphs, papers without an arXiv ID inherited another row's abstract; and arXiv IDs were read as numbers, which dropped about 12% of pool papers. All were fixed and the affected results recomputed or replaced.
 
 ### E8. Method variants and bigger graphs
 
@@ -365,6 +364,7 @@ The one place the spectral modes could help the *report* rather than the *list*:
 
 ### The corrected writer rerun (bug 5)
 
+- **The bug:** DeepScholar-base's `Configs(lm=...)` derives its stage models after dropping the token limit, so every call of our writer script had fallen back to a 512-token default, and every report of Nov 2–6 (all systems, three seeds) ends mid-sentence.
 - **What was rerun:** `judge/run_writer.py` with every stage model passed explicitly (max_tokens 10,000, asserted), on the seed-0 lists of the eight systems that were judged on all three seeds (SPECTRA co-citation and E18's mode-taxonomy runs are not rerun), all 63 queries: `judge/writer_fix/s0/`, in the repository as `judge/inputs_fix/s0/`. Two design queries failed (the baseline's query 4 on the context window, the query link's query 19 on a timeout); the 43 held-out queries are complete for all eight systems.
 - **Judge:** the same local Llama-3.1-70B and patch, on the held-out queries only (rows 20–62): nugget coverage, reference coverage, citation precision, claim coverage, coverage relevance. Organization is not rerun (0.5 on every report with this judge). Document importance is not available: the free OpenAlex key allows about 1,000 title lookups a day and the eight systems need over 3,000, and the runs that hit the limit are discarded by the rule written beforehand (`rules/docimp_rules.md`).
 - **Rules:** those of the first judged run (`rules/judged_rules.md`), unchanged: nugget coverage primary; each system against the baseline rerun, Holm over the seven; USVT co-citation + relevance against D-SPECTRA and against relevance only, Holm over 2; the other metrics without a claim.
@@ -382,7 +382,7 @@ The one place the spectral modes could help the *report* rather than the *list*:
 | Citation source | **Semantic Scholar** for the frozen pools; OpenAlex for the E3 pilot | OpenAlex has reference lists for few recent arXiv preprints |
 | Graph for the pools | Fit on the pool **plus** references and citing papers; evaluate expanded and pool-only | Pool papers rarely cite each other; the proposal adds references and citing papers anyway |
 | Date cutoff | Only works published before the query paper | Proposal's fairness rule |
-| Other versions of the query paper | Excluded: titles ≥ 90% similar to the query's | Bug 1 (section 4) |
+| Other versions of the query paper | Excluded: titles ≥ 90% similar to the query's | An earlier venue record of one query paper had stayed in its own graph |
 | Dev / test split | Design on the 20 pilot queries, claim on the other 43 | Only 63 queries; all were seen in the recall-only E3 pilot |
 | Loss | Exact likelihood over all non-edges (balanced) | Graphs have ≤ ~530 nodes; SPECTRA samples 5 non-edges per edge |
 | Training length | 6,000 epochs | SPECTRA's default. With bug 4 fixed, fits converge well before that (d_ev drift 0.0% over the last 1,000 epochs) |
@@ -1060,9 +1060,9 @@ Means over the 53 queries with at least one human-cited reference in the graph; 
 - **Seeds matter a lot for what reaches the writer.** The pools of two seeds overlap 55–59% (Jaccard), but the papers DeepScholar keeps overlap only 19%. Reporting three seeds, and freezing the pool per seed so every system selects from the same one, is essential.
 - **DeepScholar-base finds few of the papers the human authors cited:** its pool contains about 6–7% of them and its kept papers about 4% (recall 0.039–0.041 per query), stable across seeds and similar on the design and held-out queries. Its filter keeps roughly two-thirds of the human-cited papers that are in its pool.
 
-### 3.6 E5: pool diagnostics (20 pilot pools; affected by bug 3)
+### 3.6 E5: pool diagnostics (20 pilot pools; affected by the ID-parsing error)
 
-> These numbers come from reading the pilot pools with bug 3, so about 12% of each pool's papers were missing. The direction of the findings holds; the exact shares are understated. The E6 graph table above has the corrected numbers for the final pools.
+> These numbers come from reading the pilot pools with the ID-parsing error (E5 in section 2), so about 12% of each pool's papers were missing. The direction of the findings holds; the exact shares are understated. The E6 graph table above has the corrected numbers for the final pools.
 
 **Citations between pool papers, OpenAlex vs Semantic Scholar (means over 20 queries)**
 
@@ -2415,7 +2415,7 @@ Means over the 63 graphs; d_ev is the realized dimension of the cv fit (10% of c
 
 ### 3.20 The judged evaluation of the selection lists
 
-> **These numbers come from truncated reports (bug 5, section 4).** They are kept as run. The corrected seed-0 rerun is 3.25; seeds 1 and 2 are not rerun.
+> **These numbers come from truncated reports (bug 5; see the correction at the top).** They are kept as run. The corrected seed-0 rerun is 3.25; seeds 1 and 2 are not rerun.
 
 Nine systems, search seed 0, the same writer and the same local judge for all (rules and set-up in section 2). The baseline is DeepScholar-base's own kept lists rerun through that writer, not the original DeepScholar-base reports (3.11).
 
@@ -2821,62 +2821,7 @@ Descriptive: the writer samples differently once the cap is gone, so this is not
 
 ---
 
-## 4. Bugs found and fixed
-
-Bugs 1–3 were in the graph builders, found by the review checks (E7); old outputs are kept in `data/_backup/`. Bug 4 was in the model's optimizer, found by an audit of the code against the SPECTRA paper and engine on Oct 29; old results are kept in `results/pre_qrfix/` and the old selection lists in `selections/pre_qrfix/`. Bug 5 was in the writer script (`judge/run_writer.py`), found on Nov 24 while replicating DeepScholar-base's filter stage; the truncated reports and their scores are kept in `judge/writer/` and `judge/results/writer_s{0,1,2}/`.
-
-| # | Bug | Effect | Fix | Results affected |
-|---|---|---|---|---|
-| 1 | The query paper was excluded only by exact title match | An earlier venue record of query 2504.21282 ("Birdie…", title 98% identical, dated before the arXiv version) stayed in its own graph and brought 3 of its 12 reachable references with it | Exclude any work whose title is ≥ 90% similar to the query's | E3 (one query rebuilt, refitted and re-evaluated; results moved by at most 0.002) |
-| 2 | In the pilot-pool graphs, papers without an arXiv ID inherited one pool row's abstract | 1,274 of 9,763 nodes (13%) had a wrong abstract, so wrong relevance scores | Only use pool abstracts for pool papers | Appendix A (graphs rebuilt, embeddings and evaluations redone) |
-| 3 | The pools' arXiv IDs were read as numbers | IDs ending in 0 lost the zero (2411.16260 → 2411.1626), so 1,033 of 8,821 pool rows (11.7%) were looked up wrongly and dropped | Read IDs as text; keep pool papers Semantic Scholar does not know as candidates without links | E5 and Appendix A (not rerun; replaced by E6, which has the fix) |
-| 4 | **Sign flips in the QR orthonormalisation.** U and V are each orthonormalised by a Householder QR. When a pivot crosses zero, one column of Q flips sign. SPECTRA's symmetric kernel Q S² Qᵀ is blind to that; our directed kernel U S Vᵀ is not: a flip in U but not in V negates mode k in a single step | Checked on three graphs at η = 0: 907–1,296 of 3,000 epochs had an unpaired flip; the loss jumped by up to +0.34 to +0.84 at those steps against at most +0.006 elsewhere; the final training NLL was 29–68% higher than with the fix; η = 0 fits stopped at d_ev 8–9 instead of 27–30; d_ev drifted 4–12% over the last 1,000 epochs instead of about 0%. This is the "instability" E2 saw and the learning-rate schedule (E10) could not cure | Multiply each column of Q by the sign of the corresponding diagonal entry of R (`dspectra/model.py`, `_orthonormal`) | **Every fitted result**: E1, E2, E6, E8–E13 were refitted and re-evaluated on Oct 29–30, and E14 was run on the fixed code. Not rerun: E3 and Appendix A (superseded pilots). The undirected (symmetrized) fits are unaffected and were copied for the 62 unchanged graphs; query 2506.00832 was refitted |
-| 5 | **The writer capped every LLM call at 512 tokens.** DeepScholar-base's `Configs(lm=...)` derives its stage models after dropping the token limit, so each falls back to a 512-token default: the upstream bug the baseline wrapper fixes (3.5), reintroduced by our writer script | Every Qwen-written report of Nov 2–6 (all systems, three seeds) ends mid-sentence: held-out introductions of 385–406 words against 520–569 once fixed, with 280–360 truncation warnings per system log | Pass every stage model explicitly with max_tokens 10,000 and assert it | **Every judged number on our writer's reports**: 3.20, 3.21, summary items 19–20, and the Qwen-writer column of the GPT-4.1 rejudge. Rerun and rejudged for seed 0 (3.25); seeds 1–2 not rerun. Nothing on recall is affected |
-
-**What bug 4 changed.** Numbers moved by about 0.01 and a few borderline tests crossed 0.05 in either direction; no headline conclusion changed.
-
-**Before and after the QR fix**
-
-|                                                                | before   | after   |
-|:---------------------------------------------------------------|:---------|:--------|
-| D-SPECTRA: held-out recall, mean of 3 seeds                    | 0.108    | 0.115   |
-| query link + relevance: held-out recall, mean of 3 seeds       | 0.154    | 0.166   |
-| D-SPECTRA vs relevance only: Holm p                            | 0.057    | 0.030   |
-| D-SPECTRA vs USVT: Holm p                                      | 0.053    | 0.278   |
-| query link + relevance vs USVT: Holm p                         | 0.420    | 0.041   |
-| USVT co-citation + relevance vs query link + relevance: Holm p | 0.057    | 0.758   |
-| USVT co-citation + relevance vs D-SPECTRA: Holm p              | <0.001   | 0.002   |
-| mean d_ev at eta = 0 (seed 0)                                  | 8.5      | 28.0    |
-| mean eta for d_ev = 8 (seed 0)                                 | -0.007   | -0.056  |
-| within-query rho, recall vs d_ev(S)                            | -0.07    | +0.17   |
-| within-query rho, recall vs |S|                                | +0.54    | +0.55   |
-
-Before the fix, held-out AUC was flat in η and the chosen η spread over the grid; after it, the same. Before, E13's 4–32 modes were flat; after, 2–8 modes are worse. Before, the design queries showed target 8 ahead of η = 0; after, η = 0 is ahead there (and the two tie held out, as before).
-
-**What bug 5 changed.** For the lists compared with the baseline, nothing in the conclusion: the tie on nugget coverage and the gains on reference coverage and coverage relevance are the same on complete reports (3.25). For the oracle, the conclusion: its margin over the baseline doubled (+0.046 → +0.091) and now survives Holm, so the statements in 3.20 and section 5 that this judge cannot resolve retrieval differences are withdrawn. The baseline rerun's own scores barely moved (claim coverage 0.609 → 0.608), so the bug does not explain 3.11's gap between the original DeepScholar-base reports and our rerun of the same lists.
-
-**Leakage check after the fixes:** in the E3 graphs, three other title look-alikes (similarity 0.81–0.89) are genuinely different papers. In the E6 graphs, the closest look-alikes (similarity 0.81–0.89, in 3 graphs) are also different papers on the same topic, for example "FDA: Fourier Domain Adaptation for Semantic Segmentation" in the graph for "Universal Domain Adaptation for Semantic Segmentation". A single node citing most of a query's answers is common (median 64–71% of reachable references in E3, 74% in E6) and legitimate: surveys and closely related earlier work.
-
-In 8 E6 graphs, one paper cites *all* of the query's reachable references. That happens only where there are 4–11 of them, and we checked each paper by hand. They are surveys and earlier related work, all dated before the query, for example "Diffusion Model Quantization: A Review" for Q-VDiT and "Federated Unlearning: A Survey…" for the federated-unlearning query. Three of them are papers from DeepScholar's own pool. No node in any E6 graph is dated on or after its query's date; 6% of nodes have no date.
-
-**Status of the review points**
-
-| Point | Status |
-|---|---|
-| The headline win was at B = 60, but the writer gets ≈22 papers | Fixed: the matched budget (B = kept) and B = 20 are reported |
-| Most-cited beats D-SPECTRA | Confirmed; most-cited is a required baseline |
-| No clean test set | Fixed: 20 design / 43 held-out queries; E6 is frozen as the held-out result |
-| η not really tested on the frozen pools | d_ev targets 4 and 16 run on the 20 design queries |
-| The \|S\| vs d_ev(S) test is confounded | Redone at a fixed budget |
-| The optimizer looks unstable | It was bug 4, fixed; the fits now converge (E2, E10 rerun) |
-| Leakage through duplicate papers | One real leak found and fixed (bug 1); E6 checked |
-| Expanded papers may lack text | Abstract coverage reported; bug 2 found and fixed |
-| The proxy may favour concentrated, popular picks | Plan: run the judge on a subset early |
-| DeepScholar's own picks and a matched budget | Added in E6 |
-
----
-
-## 5. What it means
+## 4. What it means
 
 1. **The proposal's pipeline works and beats the baseline system on the proxy.** At the same number of papers, D-SPECTRA's picks contain about 2.6× as many of the human-cited references as DeepScholar-base's LLM-filtered picks (0.120 vs 0.047 on the held-out queries; 0.115 vs 0.044 seed-averaged), with no LLM calls for selection.
 2. **Most of that gain comes from following citations, not from the spectral model.**
@@ -2919,7 +2864,7 @@ In 8 E6 graphs, one paper cites *all* of the query's reachable references. That 
 
 ---
 
-## 6. Files and how to reproduce
+## 5. Files and how to reproduce
 
 Paths are relative to the repository root. Scripts cited as `judge/<name>` are in `judge/scripts/`, and experiment shell scripts cited by name (`e14.sh`, `e15.sh`, `e16_beta.sh`, `e17_depth2.sh`) in `scripts/`; they are kept as run, with the paths of the machine they ran on. The writer's output folders, `judge/writer/s<seed>/` and `judge/writer_fix/s0/` when run, are in the repository as `judge/inputs/s<seed>/` and `judge/inputs_fix/s0/`. `data/` and the superseded results are not in git. Every fitted result directory listed below was regenerated on Oct 29–30; the pre-fix versions are in `results/pre_qrfix/<same name>/`.
 
@@ -2961,24 +2906,24 @@ Paths are relative to the repository root. Scripts cited as `judge/<name>` are i
 | This document's sources | `docs/source/` (`results_template_v2.md`, `tables_all.md`, `fill_template.py`) |
 | Pre-fix results | `results/pre_qrfix/`, `selections/pre_qrfix/` |
 | The frozen pools and DeepScholar-base's outputs | `pools/final_r2_s{0,1,2}/`, `outputs/dsbase_final/s{0,1,2}/` |
-| Superseded | `results/pilot/` and `results/synthetic/` (1,500 epochs); `results/pilot_ds*/` and `data/graphs_ds/` (pilot pools, bug 3); `data/_backup/` (before the bug fixes) |
+| Superseded | `results/pilot/` and `results/synthetic/` (1,500 epochs); `results/pilot_ds*/` and `data/graphs_ds/` (pilot pools, ID-parsing error); `data/_backup/` (before the fixes) |
 
 ---
 
-## 7. Open items
+## 6. Open items
 
 - **Judged:** seeds 0–2 were judged on truncated reports (3.20); the corrected rerun is done for seed 0 (3.25). Open: the corrected writer and judge on seeds 1 and 2, and the GPT-4.1 rejudge of `judge/inputs_fix/s0/`.
 - **Document importance:** not computed. The free OpenAlex key allows about 1,000 title lookups a day; the eight corrected systems need over 3,000, plus the human reference lists. It needs a lookup cache spread over about a week, or a few dollars of OpenAlex credit.
 - **E24, the baseline's LLM filter on our expanded candidates** (`rules/e24_llm_filter_rules.md`): run with our harness, not analysed. Its replication check on the pool missed one of its two criteria (papers kept 26.5 against 21.1, limit ±5; recall 0.049 against 0.045 passed), and the rule stops the analysis until the harness matches the baseline wrapper. 39 of the 43 held-out queries completed in the expanded arm. Outputs: `outputs/filter_pool/s0/`, `outputs/filter_expanded/s0/`; the check: `scripts/e24_replication_check.py` → `results/e24/replication_check.md`.
 - **Still open from the proposal:** the closed loop (step 4) against relevance-driven expansion at equal lookups, with the stopping diagnostic; ResearchQA (a stratified 200-question sample) and DeepResearch Bench II; blinded spot-checks of the judge; citation lookups charged against a matched budget; the public release.
 - **Not rerun after bug 4:** E3 and Appendix A (superseded pilots).
-- **Open questions about the model:** none on the model side after E16 and E20 (the β bound and the rank cap are settled; section 5, item 3), none on the input side after E17 (the second hop hurts), and none on the query side after E21 (the inductive role wins against graph ground truth and ties against the human lists). E22 places the graphs a factor of two above the density at which η would have mattered; the selection rerun on the half-density graphs is E23 (3.24): capacity control lowers recall there. The d_ev = 8 search's 2% tolerance is often unreachable because d_ev now moves in steps as a mode switches off (54% within 2%, 97% within 5%).
+- **Open questions about the model:** none on the model side after E16 and E20 (the β bound and the rank cap are settled; section 4, item 3), none on the input side after E17 (the second hop hurts), and none on the query side after E21 (the inductive role wins against graph ground truth and ties against the human lists). E22 places the graphs a factor of two above the density at which η would have mattered; the selection rerun on the half-density graphs is E23 (3.24): capacity control lowers recall there. The d_ev = 8 search's 2% tolerance is often unreachable because d_ev now moves in steps as a mode switches off (54% within 2%, 97% within 5%).
 
 ---
 
 ## Appendix A. Superseded: the 20 pilot pools
 
-> **Superseded by E6, kept for the record.** This was the proposal's version run on the 20 *pilot* pools (3 search rounds, temperature 1.0) before the final pools existed. It is affected by bug 3 (about 12% of each pool's papers missing; bug 2 was fixed) and by bug 4 (its fits were not redone). Means over the 19 queries with at least one human-cited reference in the graph, at fixed budgets only (no matched budget, no DeepScholar picks).
+> **Superseded by E6, kept for the record.** This was the proposal's version run on the 20 *pilot* pools (3 search rounds, temperature 1.0) before the final pools existed. It is affected by the ID-parsing error (about 12% of each pool's papers missing) and by bug 4 (its fits were not redone). Means over the 19 queries with at least one human-cited reference in the graph, at fixed budgets only (no matched budget, no DeepScholar picks).
 
 **Expanded graphs built from the pilot pools (Semantic Scholar), per query**
 
