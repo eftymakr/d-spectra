@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-compare_judges.py - our GPT judge vs Efty's Llama judge on the same reports, with paired tests.
+compare_judges.py - the GPT judge vs the local Llama judge on the same reports, with paired tests.
 
 Reads our per-query scores (run_judge.py's per_query.csv) and her raw Llama outputs
 (d-spectra/judge/results/writer_s<seed>/<system>/<metric>/deepscholar_base.csv), then prints per system:
@@ -73,7 +73,7 @@ def main():
             diffs[s] = (d.mean(), int((d > 0).sum()), int((d < 0).sum()), len(d))
             ps[s] = wilcoxon(d).pvalue if (d != 0).any() else 1.0
         hp = holm(ps)
-        label = "GPT judge (ours)" if judge == "ours" else "Llama judge (Efty)"
+        label = "GPT judge (ours)" if judge == "ours" else "Llama judge (local)"
         print(f"\n== {args.metric}, {label}: difference from {args.baseline}")
         print(f"   {args.baseline:16s} mean {wide[args.baseline].mean():.3f}")
         for s in sorted(diffs, key=lambda k: -diffs[k][0]):

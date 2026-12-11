@@ -1,6 +1,6 @@
 """Tables for E23 (results/e23/rows.csv, tests.csv) -> new_tables_e23.md"""
 import pandas as pd
-R = "/home/eftychia/Spectra/d-spectra/results"
+R = "results"  # run from the repository root
 L = {"scocite_rel_cv": "SPECTRA co-citation + relevance, eta by held-out links", "scocite_rel_eta0": "SPECTRA co-citation + relevance, eta = 0",
      "qlink_rel_eta0": "query link + relevance, eta = 0", "qlink_rel_cv": "query link + relevance, eta by held-out links",
      "usvt_cocite_rel": "USVT co-citation + relevance", "cocite_rel": "co-citation + relevance", "usvt": "USVT", "raw_svd": "raw SVD",

@@ -46,7 +46,7 @@ def parse_args():
     p.add_argument("--selection-dir", default=None,
                    help="DIR/<query>/selected.csv; omit to write DeepScholar's own selection (final.csv)")
     p.add_argument("--papers-dir", default=None,
-                   help="DIR/<dataset row>/paper.csv (e.g. Efty's judge/inputs/s0/<system>): use exactly those papers")
+                   help="DIR/<dataset row>/paper.csv (e.g. judge/inputs/s0/<system>): use exactly those papers")
     p.add_argument("--out", required=True)
     p.add_argument("--model", required=True, help="e.g. gpt-4.1-mini, or hosted_vllm/Qwen/Qwen3-8B-AWQ")
     p.add_argument("--api-base", default=None, help="vLLM URL for a local model")

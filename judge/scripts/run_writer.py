@@ -34,7 +34,7 @@ LINK = re.compile(r"\[([^\]]+?)\]\((https?://[^\)]+)\)")
 
 
 def clean(s):
-    # Mateo's fix: LaTeX braces in abstracts crash LOTUS's prompt formatting
+    # LaTeX braces in abstracts crash LOTUS's prompt formatting
     return (s if isinstance(s, str) else "").replace("{", "(").replace("}", ")")
 
 
@@ -173,7 +173,7 @@ async def main():
     def stage_lm():
         # every stage LM is built explicitly: Configs derives them from `lm` after dropping its
         # max_completion_tokens, which silently caps each call at LOTUS's default of 512 tokens
-        # (the upstream bug Mateo's wrapper fixes; our Nov 2-6 writer runs had it, see bug 5)
+        # (the upstream bug the baseline wrapper fixes; our Nov 2-6 writer runs had it, see bug 5)
         return LM(model=args.model, api_base=args.api_base, api_key="local", temperature=0.7, top_p=0.8,
                   max_tokens=10000, seed=args.seed, max_ctx_len=32768,
                   extra_body={"top_k": 20, "chat_template_kwargs": {"enable_thinking": False}})

@@ -1,6 +1,6 @@
 # D-SPECTRA: what we did and what we found
 
-*Eftychia Makri and Mateo Bastidas · state as of Nov 29, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, section 4); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both halves of the project: Eftychia's side (directed SPECTRA, citation graphs, selection experiments) and Mateo's side (DeepScholar-base reproduction, frozen candidate pools). Every number in a table is generated directly from the result files listed in [section 6](#6-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
+*State as of Nov 29, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, section 4); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both parts of the project: directed SPECTRA, the citation graphs and the selection experiments; and the DeepScholar-base reproduction with its frozen candidate pools. Every number in a table is generated directly from the result files listed in [section 6](#6-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
 
 > **Correction (Nov 24–29; bug 5, section 4).** Every report our writer produced on Nov 2–6 was cut at 512 generated tokens per model call. The judged numbers in summary items 19–20, sections 3.20–3.21 and section 5 item 4 therefore come from truncated reports; they are kept below as run and marked. The corrected rerun for search seed 0 is section 3.25: the nugget-coverage tie between our methods and the baseline holds, the oracle now separates from the baseline after Holm, and the statement that the judge is the limit is withdrawn. Nothing on recall (sections 3.1–3.19 and 3.22–3.24) is affected.
 
@@ -15,7 +15,6 @@
 - [6. Files and how to reproduce](#6-files-and-how-to-reproduce)
 - [7. Open items](#7-open-items)
 - [Appendix A. Superseded: the 20 pilot pools](#appendix-a-superseded-the-20-pilot-pools)
-- [Appendix B. Mateo's pilot report (verbatim)](#appendix-b-mateos-pilot-report-verbatim)
 
 ---
 
@@ -29,14 +28,14 @@
 |---|---|---|---|
 | E1 | Synthetic check | Planted directed graphs, 50–500 nodes | Does the directed model work on small graphs? |
 | E2 | Convergence check | 3 real graphs | Is the training budget enough? |
-| E3 | OpenAlex pilot | All 63 DeepScholar-Bench queries, our own keyword search + citations | First comparison of selection methods, before Mateo's pools existed |
-| E4 | DeepScholar-base reproduction (Mateo) | 20 pilot queries × 3 runs, then all 63 queries × 3 seeds | The baseline system, its candidate pools, its own picks and costs |
-| E5 | Pool diagnostics | Mateo's 20 pilot pools | Do pool papers cite each other? How many human-cited papers do pools contain? |
-| **E6** | **Main run: the proposal's version on the final pools** | **All 63 queries, Mateo's final seed-0 pools** | **D-SPECTRA vs DeepScholar-base's own picks and all baselines, at the matched budget, on 43 held-out queries** |
+| E3 | OpenAlex pilot | All 63 DeepScholar-Bench queries, our own keyword search + citations | First comparison of selection methods, before the frozen pools existed |
+| E4 | DeepScholar-base reproduction | 20 pilot queries × 3 runs, then all 63 queries × 3 seeds | The baseline system, its candidate pools, its own picks and costs |
+| E5 | Pool diagnostics | the 20 pilot pools | Do pool papers cite each other? How many human-cited papers do pools contain? |
+| **E6** | **Main run: the proposal's version on the final pools** | **All 63 queries, the final seed-0 pools** | **D-SPECTRA vs DeepScholar-base's own picks and all baselines, at the matched budget, on 43 held-out queries** |
 | E7 | Review checks | All of the above | Leakage, missing abstracts, a fair d_ev(S) test; found three bugs |
-| E8 | Method variants and bigger graphs | All 63 queries, Mateo's final seed-0 pools | Three changes to D-SPECTRA and 2× larger graphs, chosen on the design queries, run once on the held-out queries |
+| E8 | Method variants and bigger graphs | All 63 queries, the final seed-0 pools | Three changes to D-SPECTRA and 2× larger graphs, chosen on the design queries, run once on the held-out queries |
 | E9 | The remaining SPECTRA ingredients | Same as E8, current-size graphs | Spectral prefixes, rank caps 8–128, early-stopped η probes, three criteria for choosing η, three fit seeds and best-of-3 restarts |
-| E10 | The rest of the plan's method work | Seed-0 pools, plus Mateo's search seeds 1 and 2 | α, γ and the link weight tuned on the design queries; a learning-rate schedule; the main comparison repeated on two more search seeds |
+| E10 | The rest of the plan's method work | Seed-0 pools, plus search seeds 1 and 2 | α, γ and the link weight tuned on the design queries; a learning-rate schedule; the main comparison repeated on two more search seeds |
 | E11 | What else helps the query link | Seed-0 pools, E8's fits | Model-free and USVT versions of the query link, coverage on top of the link score, fusion with USVT, the query's citing role predicted from its text |
 | E12 | Final checks | All three search seeds; DeepScholar-base's judged reports | Frozen methods exported; the step-2 gate on judged coverage; seed-averaged, Holm-corrected tests; cost per query |
 | E13 | Can the SPECTRA model itself win? | All three search seeds, existing fits | SPECTRA co-citation (the anchors' predicted citations), capacity as a denoising knob, and a learned ranker with and without SPECTRA features |
@@ -58,7 +57,7 @@
 
 Items 1–18 and 21–24 are on the proxy metric: recall of the references the human authors cited in the related-work section (E21 also uses the graph's own citations as ground truth; E22 is held-out citation prediction only). Items 19–20 are the judged evaluation: every frozen list through the same writer and the same local judge (sections 3.20–3.21). **Items 19–20 were computed on reports cut short by bug 5; item 25 is the corrected rerun.**
 
-1. **Main result (E6, 43 held-out queries, matched budget B = kept, about 21 papers).** D-SPECTRA recovers **0.120** of the human-cited references. DeepScholar-base's own picks recover **0.047** (+0.073, better on 29 queries and worse on 5, p < 0.001). Fixed-k gets **0.059** (p < 0.001), and relevance-only selection over the same expanded graph, the main ablation in its α = 1 reading, gets **0.090** (+0.030, 22 vs 5 queries, p = 0.006). D-SPECTRA also beats Vendi, semantic modes and symmetrized SPECTRA (p ≤ 0.038). Averaged over Mateo's three search seeds with a Holm correction over 16 comparisons (E12), D-SPECTRA (0.115) still beats relevance only (0.090, Holm p = 0.030), fixed-k and DeepScholar-base's picks (0.044).
+1. **Main result (E6, 43 held-out queries, matched budget B = kept, about 21 papers).** D-SPECTRA recovers **0.120** of the human-cited references. DeepScholar-base's own picks recover **0.047** (+0.073, better on 29 queries and worse on 5, p < 0.001). Fixed-k gets **0.059** (p < 0.001), and relevance-only selection over the same expanded graph, the main ablation in its α = 1 reading, gets **0.090** (+0.030, 22 vs 5 queries, p = 0.006). D-SPECTRA also beats Vendi, semantic modes and symmetrized SPECTRA (p ≤ 0.038). Averaged over the three search seeds with a Holm correction over 16 comparisons (E12), D-SPECTRA (0.115) still beats relevance only (0.090, Holm p = 0.030), fixed-k and DeepScholar-base's picks (0.044).
 2. **But it is not the best method.** It ties most-cited (0.096, p = 0.19). Plain spectral baselines do as well or better: USVT 0.138 (D-SPECTRA −0.018, p = 0.066; USVT ahead at B = 20, 30 and 45, p ≤ 0.036) and raw SVD 0.134 (−0.014, p = 0.087). Seed-averaged: D-SPECTRA vs USVT −0.020, Holm p = 0.28.
 3. **Capacity control (η) makes no difference on the held-out queries.** D-SPECTRA (d_ev = 8) 0.120 vs η = 0 (d_ev ≈ 28) 0.122, p = 0.77; seed-averaged +0.001, p = 0.98. This is the other reading of the main ablation, "without the spectral term", and it is a tie. SPECTRA's own rule, targeting each query's d_ev to a baseline's effective rank (E14), gives 0.119 and 0.117: not different from d_ev = 8 or η = 0. On the 20 design queries more capacity is better (d_ev 4: 0.078, 8: 0.119, 16: 0.151, η = 0: 0.161), but that does not carry over to the held-out queries, where every setting from d_ev 4 to 28 gives 0.114–0.122.
 4. **Most of the gain comes from following citations.** DeepScholar's pools contain only 6.1% of the human-cited references; the expanded graphs contain 37.1%. When every method may only pick from the pool, they all reach most of what the pool contains (85–96% on the held-out queries, except DeepScholar's own picks and Vendi), and D-SPECTRA's edge shrinks to +0.007 over fixed-k (p = 0.018). It still beats DeepScholar's own picks there (+0.019, p = 0.001).
@@ -101,7 +100,7 @@ Items 1–18 and 21–24 are on the proxy metric: recall of the references the h
 22. **E21: giving the query its own fitted citing role is the best selector against graph ground truth and changes nothing against the human one.** On 1,260 pseudo-queries (pool papers removed from their graph, their in-graph references as the target) a ridge map from text to the fitted citing factors recovers 0.303 at B = 15 (mixed with relevance) against 0.281 for SPECTRA co-citation and 0.244 for USVT co-citation + relevance, winning on 31–42 of 43 held-out graphs (Holm p < 0.001). On the 43 real queries, with the human-cited references as the target, it gets 0.165 against 0.175 and 0.168 (Holm p ≥ 0.64). By the rule written beforehand, the gap that remains is in the human reference lists, not in the predictor.
 23. **E22: capacity control starts to matter at half the citations, and the benchmark's graphs sit just above that density.** Refitting the η grid with half of each graph's citations (2,370 instead of 4,704), the smallest model on the grid (d_ev ≈ 4) beats η = 0 (d_ev ≈ 30) on 52 of 63 graphs, by +0.011 held-out AUC (Holm p < 0.001 against the full graphs' −0.001), and the best η is −0.1 on 47 of 63 graphs. At a quarter and a tenth of the citations the frontier turns U-shaped: η = 0 is best again, the intermediate capacities are 0.02–0.13 AUC worse, and the smallest model loses outright at a tenth (−0.083, 59 of 63 graphs). The density at which SPECTRA's η would have changed our fits is a factor of two below DeepScholar-Bench's graphs, and only there; thinner graphs are not helped by the penalty either.
 24. **E23: at half density, the smaller model that predicts better selects worse.** On three random thinnings to half the citations, choosing η by held-out links (d_ev 7.4 instead of 30.3) lowers D-SPECTRA's held-out recall from 0.128 to 0.099 (7 wins / 25 losses, Holm p = 0.004); d_ev = 8 and the query link are not significantly different from η = 0. The model-based link scores lose less from thinning than the count-based ones (SPECTRA co-citation 0.168 → 0.154, USVT co-citation 0.175 → 0.148) and become nominally the best, not significantly (+0.008, Holm p = 0.23). E22's capacity benefit is confined to prediction.
-25. **Judged, corrected (bug 5): the tie between the methods holds on complete reports, and the oracle separates.** With the cap removed (introductions of 520–569 words instead of 385–406), seed 0, 43 held-out queries: nugget coverage is 0.052 for the baseline, 0.048–0.071 for our six methods (every Holm p = 1.0; D-SPECTRA −0.001, 5 wins / 5 losses) and 0.144 for the oracle (+0.091, 15 / 2, Holm p = 0.005; on the truncated reports +0.046, Holm 0.087). Reference coverage is above the baseline for every graph method (+0.074 to +0.103, uncorrected p ≤ 0.007) and coverage relevance by +0.19 to +0.25. Item 19's tie stands for the methods; its explanation does not: this writer and judge do resolve a retrieval difference as large as the oracle's once the reports are complete. Seeds 1–2 are not rerun, and Mateo's GPT-4.1 rejudge of the corrected reports is pending.
+25. **Judged, corrected (bug 5): the tie between the methods holds on complete reports, and the oracle separates.** With the cap removed (introductions of 520–569 words instead of 385–406), seed 0, 43 held-out queries: nugget coverage is 0.052 for the baseline, 0.048–0.071 for our six methods (every Holm p = 1.0; D-SPECTRA −0.001, 5 wins / 5 losses) and 0.144 for the oracle (+0.091, 15 / 2, Holm p = 0.005; on the truncated reports +0.046, Holm 0.087). Reference coverage is above the baseline for every graph method (+0.074 to +0.103, uncorrected p ≤ 0.007) and coverage relevance by +0.19 to +0.25. Item 19's tie stands for the methods; its explanation does not: this writer and judge do resolve a retrieval difference as large as the oracle's once the reports are complete. Seeds 1–2 are not rerun, and the GPT-4.1 rejudge of the corrected reports is pending.
 
 ---
 
@@ -109,13 +108,13 @@ Items 1–18 and 21–24 are on the proxy metric: recall of the references the h
 
 For each query, D-SPECTRA builds a local **directed citation graph** (the search results plus their references and citing papers) and fits **directed SPECTRA**: `P(i cites j) = σ(a_i + b_j + β·K_ij)` with `K = n·UΣVᵀ / ‖UΣVᵀ‖_*`. It reads the graph's realized capacity as `d_ev = exp(H(p))` with `p_k = σ_k / Σσ`, controls it with one scalar η, and greedily selects papers that maximise the submodular coverage objective `F(S) = α·Σ r_i/B + (1−α)·Σ_k w_k (1 − e^{−γ z_k(S)})`. The benchmark is **DeepScholar-Bench**: 63 queries, each a real arXiv paper whose related-work section the system must write.
 
-| Step in the proposal | Status | Who |
-|---|---|---|
-| 1. Reproduce DeepScholar-base and fixed-k with one backbone | **Done for seed 0.** DeepScholar-base runs end to end on all 63 queries × 3 seeds with saved pools, picks, reports and costs; its seed-0 picks and fixed-k's have been written and judged with the same writer and local judge as every other method (3.20). Since the published scores use GPT-4.1 or Llama-4 and the paper's judge is gpt-4o, "reproduced" means running end to end and stable across seeds, not matching their numbers. ResearchQA and DeepResearch Bench II not started | Mateo, Eftychia (judge) |
-| 2. Per-query graphs, fit directed SPECTRA and raw SVD; gate: d_ev must correlate with judged coverage | **Done; the gate fails.** Graphs and fits for all 63 queries × 3 search seeds. On recall, higher d_ev(S) goes with lower recall; on the judge's nugget coverage of DeepScholar-base's reports, d_ev(S) does not track it (ρ = −0.07 and −0.03). It tracks claim coverage weakly (E12) | Eftychia |
-| 3. Selection-only D-SPECTRA with core ablations | **Done on the proxy** (E6, E8–E17) **and judged on seed 0** (3.20): the judge does not separate D-SPECTRA from the baseline or from any other method. Selection lists for every frozen method and the oracle are exported for all three seeds (E12) | Eftychia |
-| 4. Closed-loop acquisition and stopping | Not started; the "coverage lost by stopping early" diagnostic is therefore not done either | — |
-| 5. Full runs, seeds, significance, judge spot-checks | **Partly.** Three search seeds and three fit seeds, Holm-corrected paired tests on recall (E12); writer and judge on every frozen list for seed 0 with Holm-corrected paired tests and the cost–coverage frontier (3.20). Seeds 1–2 were judged on Nov 5–6, on truncated reports (bug 5); the corrected rerun covers seed 0 (3.25). Not done: blinded judge spot-checks, a second backbone, the public release | — |
+| Step in the proposal | Status |
+|---|---|
+| 1. Reproduce DeepScholar-base and fixed-k with one backbone | **Done for seed 0.** DeepScholar-base runs end to end on all 63 queries × 3 seeds with saved pools, picks, reports and costs; its seed-0 picks and fixed-k's have been written and judged with the same writer and local judge as every other method (3.20). Since the published scores use GPT-4.1 or Llama-4 and the paper's judge is gpt-4o, "reproduced" means running end to end and stable across seeds, not matching their numbers. ResearchQA and DeepResearch Bench II not started |
+| 2. Per-query graphs, fit directed SPECTRA and raw SVD; gate: d_ev must correlate with judged coverage | **Done; the gate fails.** Graphs and fits for all 63 queries × 3 search seeds. On recall, higher d_ev(S) goes with lower recall; on the judge's nugget coverage of DeepScholar-base's reports, d_ev(S) does not track it (ρ = −0.07 and −0.03). It tracks claim coverage weakly (E12) |
+| 3. Selection-only D-SPECTRA with core ablations | **Done on the proxy** (E6, E8–E17) **and judged on seed 0** (3.20): the judge does not separate D-SPECTRA from the baseline or from any other method. Selection lists for every frozen method and the oracle are exported for all three seeds (E12) |
+| 4. Closed-loop acquisition and stopping | Not started; the "coverage lost by stopping early" diagnostic is therefore not done either |
+| 5. Full runs, seeds, significance, judge spot-checks | **Partly.** Three search seeds and three fit seeds, Holm-corrected paired tests on recall (E12); writer and judge on every frozen list for seed 0 with Holm-corrected paired tests and the cost–coverage frontier (3.20). Seeds 1–2 were judged on Nov 5–6, on truncated reports (bug 5); the corrected rerun covers seed 0 (3.25). Not done: blinded judge spot-checks, a second backbone, the public release |
 
 ---
 
@@ -137,7 +136,7 @@ For each query, D-SPECTRA builds a local **directed citation graph** (the search
 
 ### E3. OpenAlex pilot (all 63 queries)
 
-Built on Oct 20, before Mateo's pools existed, so it uses **our own search**, not DeepScholar-base's. **Its fits were not redone after bug 4** (section 4): its D-SPECTRA, η = 0 and symmetrized numbers come from the buggy optimizer and are kept only because the pattern (citations help, D-SPECTRA ≈ relevance only, USVT best) is the same as in E6.
+Built on Oct 20, before the frozen pools existed, so it uses **our own search**, not DeepScholar-base's. **Its fits were not redone after bug 4** (section 4): its D-SPECTRA, η = 0 and symmetrized numbers come from the buggy optimizer and are kept only because the pattern (citations help, D-SPECTRA ≈ relevance only, USVT best) is the same as in E6.
 
 - **Graphs:** for each query, an OpenAlex keyword search (the title, the title after any "Acronym:" prefix, and 3 frequent phrases) returns 50 seeds published before the query paper. We add the 300 references cited by the most seeds and the 150 papers citing the most top-20 seeds (also before the query date), merge duplicate records by title, and drop any work whose title is ≥ 90% similar to the query's. Citation edges come from OpenAlex. About 489 papers per graph.
 - **Ground truth:** the references cited in the query's related-work section (`citations.csv`), matched to graph papers by DOI or arXiv ID (only if the titles agree) and by title otherwise; the benchmark's "important" subset is kept too.
@@ -145,40 +144,40 @@ Built on Oct 20, before Mateo's pools existed, so it uses **our own search**, no
 - **Selection:** every method picks B ∈ {10, 20, 30, 45, 60} papers; we measure recall of the human-cited references.
 - **Scripts and output:** `scripts/build_graphs.py` → `data/graphs_v2/`; `scripts/pilot_selection.py` → `results/pilot_v2/`.
 
-### E4. DeepScholar-base reproduction (Mateo)
+### E4. DeepScholar-base reproduction
 
 - **Pilot:** the first 20 queries, run three times on an RTX 3090 (twice arXiv-only, once arXiv + web), Qwen3-8B-AWQ through vLLM, thinking off, recursive search with 3 rounds × 2 queries × 50 results. Four bugs in DeepScholar fixed in a wrapper.
 - **Final runs:** all 63 queries × seeds 0, 1, 2, arXiv only, 2 rounds × 2 queries × 50 results, temperature 0.7 / top_p 0.8 / top_k 20. Saved per query and seed: the frozen candidate pool (`pool_all.csv`), the papers DeepScholar's filter kept (`kept.csv`), the report's references, the report, and costs (`costs.csv`).
-- **Where:** branch `pools-pilot` of the repo, `pools/` and `outputs/dsbase_final/`.
+- **Where:** `pools/` and `outputs/dsbase_final/`.
 
-### E5. Pool diagnostics (Mateo's 20 pilot pools)
+### E5. Pool diagnostics (the 20 pilot pools)
 
 - **Steps:** look up every pool paper by arXiv ID in OpenAlex and in Semantic Scholar; count citations *between* pool papers; count how many human-cited references each pool contains.
 - **Scripts and output:** `scripts/pool_graphs.py` (OpenAlex) → `data/pool_graphs/`; `scripts/pool_edges_s2.py` (Semantic Scholar) → `data/pool_graphs/s2_edges.csv`.
 - **Caveat:** these numbers were affected by bug 3 (about 12% of pool papers missing; section 4).
 
-### E6. Main run: the proposal's version on Mateo's 63 final pools
+### E6. Main run: the proposal's version on the 63 final pools
 
 This is the main experiment. It follows the proposal: start from DeepScholar-base's frozen pool, add citations, fit directed SPECTRA, select.
 
-- **Input:** Mateo's final seed-0 pools for all 63 queries (`pools/final_r2_s0/`, 103 papers per pool on average, 38–157) and DeepScholar-base's own picks for the same seed (`outputs/dsbase_final/s0/*/kept.csv`).
+- **Input:** the final seed-0 pools for all 63 queries (`pools/final_r2_s0/`, 103 papers per pool on average, 38–157) and DeepScholar-base's own picks for the same seed (`outputs/dsbase_final/s0/*/kept.csv`).
 - **Graphs:** every pool paper is a candidate (bug-3 fix). Pool papers are looked up in Semantic Scholar by arXiv ID (OpenAlex lacks reference lists for most of these preprints). We then add (1) the **top 250 references**, ranked by how many pool papers cite them, and (2) the **top 130 citing papers** published before the query paper, ranked by how many pool papers they cite. Ties are broken by order of appearance. Anything whose title is ≥ 90% similar to the query's is removed. Pool papers Semantic Scholar does not know stay in without citation links. There is no hard cap: graphs end up at about pool size + 380 papers.
 - **Fits:** directed SPECTRA with d_ev targeted to 8, η = 0, and the undirected model; rank cap 32, 6,000 epochs, learning rate 1e-2, cold-start bisection. For the 20 design queries only, also d_ev targets 4 and 16.
-- **Two settings:** **expanded** (any paper in the graph may be picked; the proposal's version) and **pool-only** (only Mateo's pool papers may be picked; the model is still fitted on the whole graph).
+- **Two settings:** **expanded** (any paper in the graph may be picked; the proposal's version) and **pool-only** (only the pool's papers may be picked; the model is still fitted on the whole graph).
 - **Budgets:** B ∈ {10, 20, 30, 45, 60} and **B = kept**: exactly the number of DeepScholar's kept papers for that query, which is the fair comparison (the writer receives that many papers).
 - **Baselines:** DeepScholar-base's own picks, fixed-k (top-B by relevance from the pool), relevance only over the expanded graph (the main ablation, α = 1), most-cited in the graph, Vendi, semantic modes, symmetrized SPECTRA, raw SVD, USVT, and D-SPECTRA with η = 0.
 - **Split:** the 20 pilot queries are the **design** set (used for all decisions so far); the other **43 are held out** and are reported separately. This run is frozen as the held-out result: nothing is tuned on the 43.
-- **Protocol notes:** one fit seed (0) and one search seed (Mateo's seed 0); the optimizer settings are kept as pre-registered even though they look unstable (E2), and any later learning-rate change will be reported separately.
+- **Protocol notes:** one fit seed (0) and one search seed (seed 0); the optimizer settings are kept as pre-registered even though they look unstable (E2), and any later learning-rate change will be reported separately.
 - **Extra checks in the evaluation:** leakage (title look-alikes of the query, largest share of answers cited by one node), pool papers with no citation link, abstract coverage of each method's picks, the fixed-budget d_ev(S) test, and the premise check.
-- **Scripts and output:** `scripts/build_pool_expanded.py` → `data/graphs_dsf/`, now superseded by `data/graphs_small/` (the same graphs with query 2506.00832 rebuilt from Mateo's updated pool), which every result below uses. Fits: `scripts/fit_variants.py --fits d8 eta0 cv` → `results/e8_small/operators/`, with the d_ev 4 and 16 targets (design queries) and the undirected model added by `scripts/fit_sensitivity.py`; the undirected fits were copied from the pre-fix run for the 62 byte-identical graphs (bug 4 cannot affect Q S² Qᵀ) and refitted for 2506.00832. Evaluation: `scripts/pilot_selection.py --operators results/e8_small/operators --kept_dir ...` → `results/pilot_dsf/` (expanded) and `results/pilot_dsf_strict/` (pool-only). The pre-fix run is in `results/pre_qrfix/pilot_dsf*/`. Selection lists: `scripts/export_final.py` → `selections/final/` (E12).
+- **Scripts and output:** `scripts/build_pool_expanded.py` → `data/graphs_dsf/`, now superseded by `data/graphs_small/` (the same graphs with query 2506.00832 rebuilt from the updated pool), which every result below uses. Fits: `scripts/fit_variants.py --fits d8 eta0 cv` → `results/e8_small/operators/`, with the d_ev 4 and 16 targets (design queries) and the undirected model added by `scripts/fit_sensitivity.py`; the undirected fits were copied from the pre-fix run for the 62 byte-identical graphs (bug 4 cannot affect Q S² Qᵀ) and refitted for 2506.00832. Evaluation: `scripts/pilot_selection.py --operators results/e8_small/operators --kept_dir ...` → `results/pilot_dsf/` (expanded) and `results/pilot_dsf_strict/` (pool-only). The pre-fix run is in `results/pre_qrfix/pilot_dsf*/`. Selection lists: `scripts/export_final.py` → `selections/final/` (E12).
 
 ### E7. Review checks
 
-Two rounds of review of the analysis led to: B = 20 and the matched budget reported next to B = 60, most-cited as a required baseline, a dev/test split, a fixed-budget version of the d_ev(S) test, leakage and abstract checks, and the fairness protocol. These checks uncovered **three bugs in my graph builders** (section 4). All were fixed and the affected results recomputed or replaced.
+Two rounds of review of the analysis led to: B = 20 and the matched budget reported next to B = 60, most-cited as a required baseline, a dev/test split, a fixed-budget version of the d_ev(S) test, leakage and abstract checks, and the fairness protocol. These checks uncovered **three bugs in the graph builders** (section 4). All were fixed and the affected results recomputed or replaced.
 
 ### E8. Method variants and bigger graphs
 
-Started after E6, from a review of its results. It uses the same pools and evaluation as E6, with Mateo's updated pool for query 2506.00832 (the stale query in E6).
+Started after E6, from a review of its results. It uses the same pools and evaluation as E6, with the updated pool for query 2506.00832 (the stale query in E6).
 
 - **Bigger graphs:** the top 500 references and top 260 citing papers instead of 250 and 130, so about 860 papers instead of 480 (`data/graphs_big/`). The current-size graphs are E6's, with 2506.00832 rebuilt (`data/graphs_small/`).
 - **η by held-out link prediction** (`dspectra_cv`). This is our addition, not SPECTRA's rule: the paper reports η = 0 or bisects η to d_ev targets taken from the baselines' effective ranks, never choosing on validation or test data (that rule is E14). Its link-prediction protocol removes 50% of the edges and keeps the training graph connected; ours holds out 10% uniformly.
@@ -235,7 +234,7 @@ The plan's remaining method items (except the writer and judge).
   - against the constant 1e-2 of E1–E9, with an η = 0 refit at the constant rate that records the same convergence diagnostics;
   - diagnostics: d_ev drift over the last 1,000 epochs, and whether the loss ends above its minimum (the E2 instability).
 - **Search seeds 1 and 2:**
-  - graphs built from Mateo's seed-1 and seed-2 pools (same construction as E6);
+  - graphs built from the seed-1 and seed-2 pools (same construction as E6);
   - d_ev = 8 and η = 0 fits;
   - every method evaluated against DeepScholar-base's own picks for that seed.
 - **Rules, written down before any E10 result:**
@@ -281,7 +280,7 @@ Evaluation only, on the existing d_ev = 8 and η = 0 fits of all three search se
 - **Frozen methods exported** for the shared writer and judge: `scripts/export_final.py` → `selections/final/s{0,1,2}/`, one list per method per search seed, as many papers as DeepScholar-base kept for the query.
 - **The step-2 gate on judged coverage:** DeepScholar-base's seed-0 reports scored by the local judge (section 3.11); d_ev(S) of the papers each report cites, and of all papers passed to the writer, correlated with each judged metric across queries, with and without controlling for |S| (`scripts/gate_judged.py`).
 - **Seed-averaged, Holm-corrected tests:** per-query recall at B = kept averaged over search seeds 0–2, paired Wilcoxon on the 43 held-out queries, Holm over 16 pre-listed comparisons (`scripts/seed_tests.py`). The same for E13's 8 comparisons and E14's 8.
-- **Cost per query:** tokens for each method and budget, from Mateo's per-stage token counts (the writer's tokens grow linearly with the number of papers passed).
+- **Cost per query:** tokens for each method and budget, from the baseline runs' per-stage token counts (the writer's tokens grow linearly with the number of papers passed).
 
 ### E14. SPECTRA's own capacity rule
 
@@ -330,14 +329,14 @@ What re-reading SPECTRA against our fits suggested (rules in `e19_e20_rules.md`,
 
 E19 showed the directed fit predicts citations far better than any structural baseline, yet as a selector it only ties USVT co-citation (E13). One reason suggested itself: every selector approximates the query by averaging a few anchor papers, because the query has no reference list and so no fitted citing role. E21 gives it one: a ridge map from the text embedding to the fitted citing factors U, learned on the graph's own nodes, applied to the query's abstract; the query is then scored by the model's own row, b_j + β·n·(u_q σ)·V_j / Σσ.
 
-- **Rules, written before any result** (`scratchpad/e21_rules.md`). Primary: pseudo-queries. Per graph up to 20 pool papers with at least five in-graph references are removed entirely (no edges either way), the rest is fitted once at η = 0 (E8 settings), the ridge map (penalty by leave-one-out GCV) is trained on the fitted nodes with outgoing edges, and each pseudo-query is scored from its own text; ground truth is its in-graph references; recall at B = 15 (primary) and 30. Methods with the E10–E13 settings frozen: relevance only, USVT co-citation + relevance, SPECTRA co-citation + relevance, query link + relevance, the inductive role alone and mixed with relevance (0.75). Unit = graph (mean over its pseudo-queries), 43 held-out graphs, paired Wilcoxon, Holm over two comparisons (inductive + relevance vs USVT co-citation + relevance and vs SPECTRA co-citation + relevance). Secondary, read only if the primary wins: the same map on the full E8 fits applied to the 43 real held-out queries, recall of the human-cited references at B = kept, Holm over the same two.
+- **Rules, written before any result** (`rules/e21_rules.md`). Primary: pseudo-queries. Per graph up to 20 pool papers with at least five in-graph references are removed entirely (no edges either way), the rest is fitted once at η = 0 (E8 settings), the ridge map (penalty by leave-one-out GCV) is trained on the fitted nodes with outgoing edges, and each pseudo-query is scored from its own text; ground truth is its in-graph references; recall at B = 15 (primary) and 30. Methods with the E10–E13 settings frozen: relevance only, USVT co-citation + relevance, SPECTRA co-citation + relevance, query link + relevance, the inductive role alone and mixed with relevance (0.75). Unit = graph (mean over its pseudo-queries), 43 held-out graphs, paired Wilcoxon, Holm over two comparisons (inductive + relevance vs USVT co-citation + relevance and vs SPECTRA co-citation + relevance). Secondary, read only if the primary wins: the same map on the full E8 fits applied to the 43 real held-out queries, recall of the human-cited references at B = kept, Holm over the same two.
 - **Code:** `scripts/coldstart_e21.py` (stages fit, eval, real, tests) → `results/e21/`.
 
 ### E22. The sparsification frontier: when would capacity control have mattered?
 
 E19 and E20 found the held-out capacity frontier flat: every d_ev from 4 to 45 predicts the held-out citations equally well, which is why no η rule or d_ev target ever changed a selection. That flatness may be a property of these graphs (4,700 citations each on average) rather than of the model. E22 removes citations at random and refits the η grid, to find the density at which the spectral penalty would have changed the fits and to place the benchmark's graphs relative to it.
 
-- **Rules, written before any run** (`scratchpad/sparse_rules.md`). The 63 depth-1 graphs with all nodes kept and a random fraction keep ∈ {0.5, 0.25, 0.1} of the citations (one generator seed per graph, the same at every level); the cv fit as in E8 (`fit_variants.py --fits cv --edge_keep`: the 7-η grid from −0.1 to 0.06, rank 32, 6,000 epochs, β_max = 5, 10% of the remaining citations held out plus as many non-citations); keep = 1.0 is E8's cv fit. Per graph: gain = best held-out AUC on the grid − AUC at η = 0; low = AUC at η = −0.1 (d_ev ≈ 4) − AUC at η = 0; d_ev at η = 0 and at the best η. Primary: gain at each level against gain at 1.0, paired Wilcoxon over the 63 graphs, Holm over the three levels; secondary: low the same way; descriptive: the mean frontier per level. Predictions: (1) gain grows as keep falls and is significant at 0.1; (2) the best η moves negative; (3) at 0.1, low > 0; (4) if 1–3 hold, the benchmark's graphs are saturated by a factor of four or more. No selection reruns: the question is about the frontier.
+- **Rules, written before any run** (`rules/sparse_rules.md`). The 63 depth-1 graphs with all nodes kept and a random fraction keep ∈ {0.5, 0.25, 0.1} of the citations (one generator seed per graph, the same at every level); the cv fit as in E8 (`fit_variants.py --fits cv --edge_keep`: the 7-η grid from −0.1 to 0.06, rank 32, 6,000 epochs, β_max = 5, 10% of the remaining citations held out plus as many non-citations); keep = 1.0 is E8's cv fit. Per graph: gain = best held-out AUC on the grid − AUC at η = 0; low = AUC at η = −0.1 (d_ev ≈ 4) − AUC at η = 0; d_ev at η = 0 and at the best η. Primary: gain at each level against gain at 1.0, paired Wilcoxon over the 63 graphs, Holm over the three levels; secondary: low the same way; descriptive: the mean frontier per level. Predictions: (1) gain grows as keep falls and is significant at 0.1; (2) the best η moves negative; (3) at 0.1, low > 0; (4) if 1–3 hold, the benchmark's graphs are saturated by a factor of four or more. No selection reruns: the question is about the frontier.
 - **Code:** `scripts/sparse_frontier.sh` (the fits, GPU 1, six workers, two hours per level) → `results/sparse_k{50,25,10}/operators/`; `scripts/sparse_frontier.py` → `results/sparse/` (`stats.csv`, `tests.csv`, `summary.md`, `frontier_sparse.png`).
 
 ### E23. Selection on the half-density graphs
@@ -354,7 +353,7 @@ The endpoint the recall proxy stood in for. Search seed 0, all 63 queries.
 
 - **Systems (nine):** DeepScholar-base's own kept lists, rerun through our writer so that the baseline and the methods share one writer version (`judge/run_writer.py`, Qwen3-8B-AWQ, localhost); fixed-k; relevance only; D-SPECTRA (d_ev = 8); co-citation + relevance; USVT co-citation + relevance; SPECTRA co-citation + relevance; query link + relevance; and the oracle (the human-cited references themselves, as many as the writer sees elsewhere). Each list has as many papers as DeepScholar-base kept for the query (21 on average). The writer is DeepScholar-base's own pipeline from the point after its filter (intro → taxonomy → insights → report), same prompts, model, sampling and seed for all; its search "background" is not stored, so it is empty for every system including the rerun.
 - **Judge:** the local Llama-3.1-70B judge of 3.11, all seven metrics, one system at a time (three at once overloaded the 70B and timed out). One report could not be judged (the oracle's query 42: the writer linked no papers).
-- **Rules, written down before the comparison was computed** (`scratchpad/judged_rules.md`): nugget coverage primary; unit = query; the 43 held-out queries; family 1 = each system vs the DeepScholar-base rerun, paired Wilcoxon, Holm over 8; family 2 = USVT co-citation + relevance (the frozen pick) vs D-SPECTRA and vs relevance only, Holm over 2; every other metric reported with uncorrected p and no claim; cost by the E12 token model; the frontier descriptive.
+- **Rules, written down before the comparison was computed** (`rules/judged_rules.md`): nugget coverage primary; unit = query; the 43 held-out queries; family 1 = each system vs the DeepScholar-base rerun, paired Wilcoxon, Holm over 8; family 2 = USVT co-citation + relevance (the frozen pick) vs D-SPECTRA and vs relevance only, Holm over 2; every other metric reported with uncorrected p and no claim; cost by the E12 token model; the frontier descriptive.
 - **Two metrics are unusable from these runs** and are reported as such: organization is 0.5 on every report (the judge prefers whichever section it sees first, as in E12), and document importance looks every cited title up on OpenAlex, which answered "429 rate limit" during most judge runs, so it is 0 on every report of seven of the nine systems.
 
 ### E18. The fitted modes as the report's taxonomy
@@ -368,8 +367,8 @@ The one place the spectral modes could help the *report* rather than the *list*:
 
 - **What was rerun:** `judge/run_writer.py` with every stage model passed explicitly (max_tokens 10,000, asserted), on the seed-0 lists of the eight systems that were judged on all three seeds (SPECTRA co-citation and E18's mode-taxonomy runs are not rerun), all 63 queries: `judge/writer_fix/s0/`, in the repository as `judge/inputs_fix/s0/`. Two design queries failed (the baseline's query 4 on the context window, the query link's query 19 on a timeout); the 43 held-out queries are complete for all eight systems.
 - **Judge:** the same local Llama-3.1-70B and patch, on the held-out queries only (rows 20–62): nugget coverage, reference coverage, citation precision, claim coverage, coverage relevance. Organization is not rerun (0.5 on every report with this judge). Document importance is not available: the free OpenAlex key allows about 1,000 title lookups a day and the eight systems need over 3,000, and the runs that hit the limit are discarded by the rule written beforehand (`rules/docimp_rules.md`).
-- **Rules:** those of the first judged run (`scratchpad/judged_rules.md`), unchanged: nugget coverage primary; each system against the baseline rerun, Holm over the seven; USVT co-citation + relevance against D-SPECTRA and against relevance only, Holm over 2; the other metrics without a claim.
-- **Two judge-server failures on the way**, neither touching a score: my chain script waited on the server process and stalled for 23 hours (Nov 26–27), and one long report's claim-coverage request grew past 8,192 tokens and crashed vLLM 0.6.3 (fixed with `--max-seq-len-to-capture 12288`; the two affected metrics of two systems were rerun).
+- **Rules:** those of the first judged run (`rules/judged_rules.md`), unchanged: nugget coverage primary; each system against the baseline rerun, Holm over the seven; USVT co-citation + relevance against D-SPECTRA and against relevance only, Holm over 2; the other metrics without a claim.
+- **Two judge-server failures on the way**, neither touching a score: the chain script waited on the server process and stalled for 23 hours (Nov 26–27), and one long report's claim-coverage request grew past 8,192 tokens and crashed vLLM 0.6.3 (fixed with `--max-seq-len-to-capture 12288`; the two affected metrics of two systems were rerun).
 - **Code:** `judge/judge_fix_chain.sh`, `judge_fix_chain2.sh`, `judge_fix_chain3.sh` → `judge/results/writerfix_s0/`; `scripts/judged_fix_eval.py` → `results/judged_fix/` (`rows.csv`, `tests.csv`).
 
 ### Decisions and settings
@@ -380,7 +379,7 @@ The one place the spectral modes could help the *report* rather than the *list*:
 | Search corpus | **arXiv only**, recursive search (2 rounds × 2 queries) | Matches the DeepScholar paper; web search added no arXiv coverage, leaked ≈5 post-cutoff papers per query, and the model searched for the target paper by name |
 | Sampling | Qwen's non-thinking settings (0.7 / 0.8 / 20), seeds 0–2 | Temperature 1.0 was the repo default for GPT-5-mini |
 | Frozen pools | Every system selects from the same frozen pool per query and seed | Two identical search runs share only 46% of their papers |
-| Citation source | **Semantic Scholar** for Mateo's pools; OpenAlex for the E3 pilot | OpenAlex has reference lists for few recent arXiv preprints |
+| Citation source | **Semantic Scholar** for the frozen pools; OpenAlex for the E3 pilot | OpenAlex has reference lists for few recent arXiv preprints |
 | Graph for the pools | Fit on the pool **plus** references and citing papers; evaluate expanded and pool-only | Pool papers rarely cite each other; the proposal adds references and citing papers anyway |
 | Date cutoff | Only works published before the query paper | Proposal's fairness rule |
 | Other versions of the query paper | Excluded: titles ≥ 90% similar to the query's | Bug 1 (section 4) |
@@ -395,7 +394,7 @@ The one place the spectral modes could help the *report* rather than the *list*:
 | Reference matching | DOI or arXiv ID first (only if titles agree), title otherwise | OpenAlex sometimes attaches a DOI to the wrong record |
 | Papers passed to the writer | As many as DeepScholar kept for that query ("B = kept") | Otherwise systems are not comparable |
 | Judge | The released evaluation code with a **local Llama-3.1-70B-Instruct** (GPTQ 4-bit, vLLM), same for every system; see 3.11 | No paid key; scores are comparable between our systems but not with the paper's gpt-4o scores |
-| Who runs the writer | Mateo runs every method's selection list through the same writer and judge | Same prompt, model, sampling and seeds for all methods |
+| Writer | Every method's selection list goes through the same writer and judge | Same prompt, model, sampling and seeds for all methods |
 | Closed loop (step 4) | Compared with a relevance-driven expansion at the same lookup budget | It grows the frozen pool |
 
 | Setting | Value |
@@ -530,7 +529,7 @@ Leakage check: graphs with a node title at least 80% similar to the query: 3 —
 | dspectra_eta0                  | 0.164    | 0.102  | 0.158  | 0.190  | 0.247  | 0.284  |
 | dspectra                       | 0.160    | 0.109  | 0.155  | 0.187  | 0.240  | 0.285  |
 
-**Held-out queries (43), pool-only setting** (every method picks only from Mateo's pool). Here fixed-k and relevance-only are the same method (top-B pool papers by relevance), so their rows are identical. DeepScholar-base's picks and fixed-k are also the same in both settings, since they only ever pick from the pool.
+**Held-out queries (43), pool-only setting** (every method picks only from the pool). Here fixed-k and relevance-only are the same method (top-B pool papers by relevance), so their rows are identical. DeepScholar-base's picks and fixed-k are also the same in both settings, since they only ever pick from the pool.
 
 **Recall of related-work references (41 queries with a reference in the graph)**
 
@@ -709,7 +708,7 @@ DeepScholar's kept papers found in the graphs: 1342 of 1355 (99.0%); matched bud
 
 **Costs per query**
 
-|                                                 | DeepScholar-base (Mateo, seed 0)       | D-SPECTRA pipeline (DeepScholar's search, our selection, the same writer)                                                            |
+|                                                 | DeepScholar-base (seed 0)               | D-SPECTRA pipeline (DeepScholar's search, our selection, the same writer)                                                            |
 |:------------------------------------------------|:---------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
 | wall time per query                             | 3.6 min (search + filter + writer)     | search and writer as DeepScholar, plus 29.2 min of fitting (3 fits, shared GPUs, 12 jobs in parallel) and graph building (not timed) |
 | LLM calls per query                             | 215 (all stages; not logged per stage) | 0 for selection; search and writer calls unchanged                                                                                   |
@@ -974,9 +973,9 @@ Means over the 53 queries with at least one human-cited reference in the graph; 
 
 **Takeaways.** Following citations doubles recall (relevance-only 0.191 vs fixed-k 0.093 at B = 60); 74% of the human-cited references the graphs contain were reached only through citations. D-SPECTRA does not beat relevance-only selection (+0.005 at B = 20, −0.010 at B = 60, both p > 0.2). USVT is best at B ≥ 30 and beats D-SPECTRA at B = 45 and 60 (p = 0.002). Capacity control makes no measurable difference (targets 4, 8, 16 and η = 0 alike).
 
-### 3.5 E4: DeepScholar-base reproduction (Mateo)
+### 3.5 E4: DeepScholar-base reproduction
 
-*Tables copied from Mateo's pilot report (`D-SPECTRA_pilot_report.md`).*
+*From the pilot of the DeepScholar-base reproduction (Oct 21).*
 
 | Setting | DeepScholar paper | Repo default | Our pilot | Final runs |
 | --- | --- | --- | --- | --- |
@@ -1017,7 +1016,7 @@ Means over the 53 queries with at least one human-cited reference in the graph; 
 
 **Retrieval is the bottleneck:** with the true references the overall score goes from .286 to .808 (with Llama-4: .195 → .590–.600).
 
-**Final runs** (Oct 21): pools, kept papers, references, reports and costs for all 63 queries × seeds 0–2 (seed 2 covers 54 of 63 so far). The tables below are computed directly from Mateo's files: `costs.csv` for costs and sizes, and the pools and `kept.csv` lists matched to the human-cited references by arXiv ID, then by title, with no citation graph involved.
+**Final runs** (Oct 21): pools, kept papers, references, reports and costs for all 63 queries × seeds 0–2 (seed 2 covers 54 of 63 so far). The tables below are computed directly from the run's files: `costs.csv` for costs and sizes, and the pools and `kept.csv` lists matched to the human-cited references by arXiv ID, then by title, with no citation graph involved.
 
 **Costs and sizes per seed**
 
@@ -1063,7 +1062,7 @@ Means over the 53 queries with at least one human-cited reference in the graph; 
 
 ### 3.6 E5: pool diagnostics (20 pilot pools; affected by bug 3)
 
-> These numbers come from reading Mateo's pilot pools with bug 3, so about 12% of each pool's papers were missing. The direction of the findings holds; the exact shares are understated. The E6 graph table above has the corrected numbers for the final pools.
+> These numbers come from reading the pilot pools with bug 3, so about 12% of each pool's papers were missing. The direction of the findings holds; the exact shares are understated. The E6 graph table above has the corrected numbers for the final pools.
 
 **Citations between pool papers, OpenAlex vs Semantic Scholar (means over 20 queries)**
 
@@ -1100,7 +1099,7 @@ Our graphs are 5–20× smaller than SPECTRA's (it was never tested below about 
 
 ### 3.8 E8: method variants and bigger graphs
 
-**The graphs.** The current graphs are E6's, with query 2506.00832 rebuilt from Mateo's updated pool. The bigger graphs add twice as many references and citing papers.
+**The graphs.** The current graphs are E6's, with query 2506.00832 rebuilt from the updated pool. The bigger graphs add twice as many references and citing papers.
 
 **Size and human-cited references they contain**
 
@@ -1661,7 +1660,7 @@ Held-out values are shown for completeness; the choice uses the design columns o
 | query link (model only) | 0.253                   | 0.253            | 0.166                     | 0.166              | +0.001 (1/1, p=0.655)             |
 | query link + relevance  | 0.231                   | 0.231            | 0.165                     | 0.166              | +0.001 (1/0, p=0.317)             |
 
-**Search seeds 1 and 2** (graphs built from Mateo's seed-1 and seed-2 pools; E8's chosen configurations, nothing re-chosen)
+**Search seeds 1 and 2** (graphs built from the seed-1 and seed-2 pools; E8's chosen configurations, nothing re-chosen)
 
 **Graphs**
 
@@ -1722,7 +1721,7 @@ Held-out values are shown for completeness; the choice uses the design columns o
 
 ### 3.11 The judge: setup and DeepScholar-base's scores
 
-We cloned DeepScholar-Bench (`/home/eftychia/Spectra/deepscholar-bench`, commit c95413b) and run its released evaluation code (`eval/`) with a **local judge**: Llama-3.1-70B-Instruct (GPTQ 4-bit) served by vLLM 0.6.3 on GPU 1, localhost only. The paper's judge is gpt-4o.
+We cloned DeepScholar-Bench (commit c95413b) and run its released evaluation code (`eval/`) with a **local judge**: Llama-3.1-70B-Instruct (GPTQ 4-bit) served by vLLM 0.6.3 on GPU 1, localhost only. The paper's judge is gpt-4o.
 
 **Why the scores can't be compared with the paper's.** The judge model differs, and the paper's full system outputs aren't published: the repository has only 2–3 sample reports per system. On top of that, its shipped judge scores pair those samples with the wrong benchmark rows, so they can't be used to calibrate a different judge either. Comparisons under this judge (DeepScholar-base against our methods, through the same writer) are valid.
 
@@ -1733,7 +1732,7 @@ We cloned DeepScholar-Bench (`/home/eftychia/Spectra/deepscholar-bench`, commit 
 - a localhost relay that renames `max_completion_tokens`, caps replies at 2,048 tokens, and passes the JSON format to vLLM as `guided_json`, which vLLM 0.6.3 enforces;
 - a one-line vLLM fix so the server binds to localhost only.
 
-**DeepScholar-base, Mateo's seed-0 reports (63 queries, Qwen3-8B writer):**
+**DeepScholar-base's original seed-0 reports (63 queries, Qwen3-8B writer):**
 
 | Metric | Score |
 |---|---|
@@ -1746,9 +1745,9 @@ We cloned DeepScholar-Bench (`/home/eftychia/Spectra/deepscholar-bench`, commit 
 | Organization | 0.50 on every report: uninformative with this judge |
 
 - **Organization:** the judge always prefers whichever related-work section it is shown first, so both orderings cancel out on every report.
-- **Citation precision and claim coverage:** these count every sentence of 50 characters or more, and a sentence without a citation scores 0. Mateo's reports cite only about half their papers inline (11.3 of 21.2), so the writer's citation habits pull these scores down. That affects every method equally, since they all go through the same writer.
+- **Citation precision and claim coverage:** these count every sentence of 50 characters or more, and a sentence without a citation scores 0. These reports cite only about half their papers inline (11.3 of 21.2), so the writer's citation habits pull these scores down. That affects every method equally, since they all go through the same writer.
 - **Cost:** the judge took about 2.4 hours for 63 reports (all 7 metrics) on GPU 1.
-- **These numbers are not the baseline for our methods.** Mateo's reports come from an earlier version of the writer run; rerunning DeepScholar-base's *same kept lists* through the writer we use for every method (3.20) gives nugget coverage 0.070, reference coverage 0.090, citation precision 0.444, claim coverage 0.613 and coverage relevance 1.62 on the same 63 queries: the rerun's reports cite far more inline, which moves the citation-based metrics by a factor of 2–5. Every comparison in 3.20 is against that rerun, so the baseline and the methods share one writer.
+- **These numbers are not the baseline for our methods.** These reports come from an earlier version of the writer run; rerunning DeepScholar-base's *same kept lists* through the writer we use for every method (3.20) gives nugget coverage 0.070, reference coverage 0.090, citation precision 0.444, claim coverage 0.613 and coverage relevance 1.62 on the same 63 queries: the rerun's reports cite far more inline, which moves the citation-based metrics by a factor of 2–5. Every comparison in 3.20 is against that rerun, so the baseline and the methods share one writer.
 - **Document importance** is not usable from any of our judge runs: the metric looks each cited title up on OpenAlex, which rate-limited the lookups (HTTP 429) during most runs, so most systems score exactly 0 on every report. It can be recomputed without the judge model (`EVALS=document_importance run_judge.sh`) once the OpenAlex quota allows.
 
 ### 3.12 E11: what else helps the query link
@@ -1843,7 +1842,7 @@ We cloned DeepScholar-Bench (`/home/eftychia/Spectra/deepscholar-bench`, commit 
 - **Fusion with USVT adds nothing** (0.165).
 - **Predicting the query's citing role from its text is worse than using the anchors:** 0.150 model only (−0.027, p = 0.050), and 0.174 with relevance, the same as the anchors.
 - **So the gain comes from the query-as-citing-node idea itself:** "what do the papers most like the query cite?", with text relevance mixed in. Directed SPECTRA, a plain count and USVT denoising of the same citations give the same recall (0.172–0.184, no pair significantly different after correction; 3.13).
-- **These comparisons are the last that should use the 43 held-out queries as a test.** Every round from E8 on tuned something on the design queries and then reported on the held-out ones, and the E11 and E13 methods were designed after earlier held-out results had been seen. The frozen methods are checked on Mateo's search seeds 1 and 2 (E10, E12), but new queries would be the clean test.
+- **These comparisons are the last that should use the 43 held-out queries as a test.** Every round from E8 on tuned something on the design queries and then reported on the held-out ones, and the E11 and E13 methods were designed after earlier held-out results had been seen. The frozen methods are checked on search seeds 1 and 2 (E10, E12), but new queries would be the clean test.
 
 ### 3.13 E12: final checks
 
@@ -2418,7 +2417,7 @@ Means over the 63 graphs; d_ev is the realized dimension of the cv fit (10% of c
 
 > **These numbers come from truncated reports (bug 5, section 4).** They are kept as run. The corrected seed-0 rerun is 3.25; seeds 1 and 2 are not rerun.
 
-Nine systems, search seed 0, the same writer and the same local judge for all (rules and set-up in section 2). The baseline is DeepScholar-base's own kept lists rerun through that writer, not Mateo's judged reports (3.11).
+Nine systems, search seed 0, the same writer and the same local judge for all (rules and set-up in section 2). The baseline is DeepScholar-base's own kept lists rerun through that writer, not the original DeepScholar-base reports (3.11).
 
 **Judged scores, held-out 43 queries (seed 0, same writer and judge)**
 
@@ -2502,7 +2501,7 @@ Organization is 0.5 on every report (the judge prefers whichever section it sees
 - **Cost.** All our lists cost 89,000 tokens per query against 289,000 for DeepScholar-base's filter, for the same or better judged scores on every usable metric. That is the one judged claim that is clean: the filter can be replaced by graph selection at a third of the tokens with no loss the judge can detect.
 - **What this is not.** One writer, one judge model, and a judge whose organization metric is blind and whose document-importance metric failed on the network. Search seeds 1 and 2 are below.
 
-**Seeds 1 and 2 through the same writer and judge** (rules written first, `scratchpad/seeds12_rules.md`: the same two families, each query's score averaged over its three seeds, Holm over 7 in family 1 since SPECTRA co-citation was exported for seed 0 only; analysis `scripts/judged_seeds.py` → `results/judged_s12/`).
+**Seeds 1 and 2 through the same writer and judge** (rules written first, `rules/seeds12_rules.md`: the same two families, each query's score averaged over its three seeds, Holm over 7 in family 1 since SPECTRA co-citation was exported for seed 0 only; analysis `scripts/judged_seeds.py` → `results/judged_s12/`).
 
 **Per-seed means on the held-out queries (same writer and judge for every seed)**
 
@@ -2818,21 +2817,21 @@ Descriptive: the writer samples differently once the cap is gone, so this is not
 - **The oracle separates.** 0.144 against 0.053 on its 42 queries (+0.091, 15 wins / 2 losses, Holm p = 0.005). On the truncated reports the same test gave +0.046 and Holm 0.087. The oracle's reports gained the most from the restored text (0.089 → 0.144, 14 queries up and 1 down); the other lists moved by at most +0.012.
 - **What this changes in 3.20's reading.** "A metric averaging 0.04–0.09 cannot resolve these differences" was half right. With complete reports this writer and judge do resolve a retrieval difference of the oracle's size, so the instrument is not blind. The differences between our methods and the baseline are not there on nugget coverage, at a sample that detects +0.09 and has no power for ±0.02.
 - **Reference coverage and coverage relevance keep their direction and grow.** Every graph method is above the baseline on reference coverage (+0.074 to +0.103, uncorrected p ≤ 0.007; on the truncated reports +0.047 to +0.088) and on coverage relevance (+0.19 to +0.25). Claim coverage is 0.01–0.08 lower for the graph lists and citation precision within ±0.06, none significant.
-- **Limits.** One search seed (seeds 1 and 2 are not rerun, so 3.20's three-seed tables remain truncated-report results); one writer and one local judge; document importance and organization unavailable. Mateo's GPT-4.1 rejudge (branch `pools-pilot`, `judge/gpt_rejudge/`, reported in the second progress report) judged the truncated Qwen reports in its Qwen column, so its comparison of the Qwen writer with GPT-4.1-mini mixes model strength with truncation; the corrected reports are in `judge/inputs_fix/s0/` for him to rejudge.
+- **Limits.** One search seed (seeds 1 and 2 are not rerun, so 3.20's three-seed tables remain truncated-report results); one writer and one local judge; document importance and organization unavailable. The GPT-4.1 rejudge (`judge/gpt_rejudge/`) judged the truncated Qwen reports in its Qwen column, so its comparison of the Qwen writer with GPT-4.1-mini mixes model strength with truncation; the corrected reports are in `judge/inputs_fix/s0/` and have not been rejudged with GPT-4.1.
 
 ---
 
 ## 4. Bugs found and fixed
 
-Bugs 1–3 were in my graph builders, found by the review checks (E7); old outputs are kept in `data/_backup/`. Bug 4 was in the model's optimizer, found by an audit of the code against the SPECTRA paper and engine on Oct 29; old results are kept in `results/pre_qrfix/` and the old selection lists in `selections/pre_qrfix/`. Bug 5 was in my writer script (`judge/run_writer.py`), found on Nov 24 while replicating DeepScholar-base's filter stage; the truncated reports and their scores are kept in `judge/writer/` and `judge/results/writer_s{0,1,2}/`.
+Bugs 1–3 were in the graph builders, found by the review checks (E7); old outputs are kept in `data/_backup/`. Bug 4 was in the model's optimizer, found by an audit of the code against the SPECTRA paper and engine on Oct 29; old results are kept in `results/pre_qrfix/` and the old selection lists in `selections/pre_qrfix/`. Bug 5 was in the writer script (`judge/run_writer.py`), found on Nov 24 while replicating DeepScholar-base's filter stage; the truncated reports and their scores are kept in `judge/writer/` and `judge/results/writer_s{0,1,2}/`.
 
 | # | Bug | Effect | Fix | Results affected |
 |---|---|---|---|---|
 | 1 | The query paper was excluded only by exact title match | An earlier venue record of query 2504.21282 ("Birdie…", title 98% identical, dated before the arXiv version) stayed in its own graph and brought 3 of its 12 reachable references with it | Exclude any work whose title is ≥ 90% similar to the query's | E3 (one query rebuilt, refitted and re-evaluated; results moved by at most 0.002) |
 | 2 | In the pilot-pool graphs, papers without an arXiv ID inherited one pool row's abstract | 1,274 of 9,763 nodes (13%) had a wrong abstract, so wrong relevance scores | Only use pool abstracts for pool papers | Appendix A (graphs rebuilt, embeddings and evaluations redone) |
-| 3 | Mateo's arXiv IDs were read as numbers | IDs ending in 0 lost the zero (2411.16260 → 2411.1626), so 1,033 of 8,821 pool rows (11.7%) were looked up wrongly and dropped | Read IDs as text; keep pool papers Semantic Scholar does not know as candidates without links | E5 and Appendix A (not rerun; replaced by E6, which has the fix) |
+| 3 | The pools' arXiv IDs were read as numbers | IDs ending in 0 lost the zero (2411.16260 → 2411.1626), so 1,033 of 8,821 pool rows (11.7%) were looked up wrongly and dropped | Read IDs as text; keep pool papers Semantic Scholar does not know as candidates without links | E5 and Appendix A (not rerun; replaced by E6, which has the fix) |
 | 4 | **Sign flips in the QR orthonormalisation.** U and V are each orthonormalised by a Householder QR. When a pivot crosses zero, one column of Q flips sign. SPECTRA's symmetric kernel Q S² Qᵀ is blind to that; our directed kernel U S Vᵀ is not: a flip in U but not in V negates mode k in a single step | Checked on three graphs at η = 0: 907–1,296 of 3,000 epochs had an unpaired flip; the loss jumped by up to +0.34 to +0.84 at those steps against at most +0.006 elsewhere; the final training NLL was 29–68% higher than with the fix; η = 0 fits stopped at d_ev 8–9 instead of 27–30; d_ev drifted 4–12% over the last 1,000 epochs instead of about 0%. This is the "instability" E2 saw and the learning-rate schedule (E10) could not cure | Multiply each column of Q by the sign of the corresponding diagonal entry of R (`dspectra/model.py`, `_orthonormal`) | **Every fitted result**: E1, E2, E6, E8–E13 were refitted and re-evaluated on Oct 29–30, and E14 was run on the fixed code. Not rerun: E3 and Appendix A (superseded pilots). The undirected (symmetrized) fits are unaffected and were copied for the 62 unchanged graphs; query 2506.00832 was refitted |
-| 5 | **The writer capped every LLM call at 512 tokens.** DeepScholar-base's `Configs(lm=...)` derives its stage models after dropping the token limit, so each falls back to a 512-token default: the upstream bug Mateo's wrapper fixes (3.5), reintroduced by my writer script | Every Qwen-written report of Nov 2–6 (all systems, three seeds) ends mid-sentence: held-out introductions of 385–406 words against 520–569 once fixed, with 280–360 truncation warnings per system log | Pass every stage model explicitly with max_tokens 10,000 and assert it | **Every judged number on our writer's reports**: 3.20, 3.21, summary items 19–20, and the Qwen-writer column of Mateo's GPT-4.1 rejudge. Rerun and rejudged for seed 0 (3.25); seeds 1–2 not rerun. Nothing on recall is affected |
+| 5 | **The writer capped every LLM call at 512 tokens.** DeepScholar-base's `Configs(lm=...)` derives its stage models after dropping the token limit, so each falls back to a 512-token default: the upstream bug the baseline wrapper fixes (3.5), reintroduced by our writer script | Every Qwen-written report of Nov 2–6 (all systems, three seeds) ends mid-sentence: held-out introductions of 385–406 words against 520–569 once fixed, with 280–360 truncation warnings per system log | Pass every stage model explicitly with max_tokens 10,000 and assert it | **Every judged number on our writer's reports**: 3.20, 3.21, summary items 19–20, and the Qwen-writer column of the GPT-4.1 rejudge. Rerun and rejudged for seed 0 (3.25); seeds 1–2 not rerun. Nothing on recall is affected |
 
 **What bug 4 changed.** Numbers moved by about 0.01 and a few borderline tests crossed 0.05 in either direction; no headline conclusion changed.
 
@@ -2854,7 +2853,7 @@ Bugs 1–3 were in my graph builders, found by the review checks (E7); old outpu
 
 Before the fix, held-out AUC was flat in η and the chosen η spread over the grid; after it, the same. Before, E13's 4–32 modes were flat; after, 2–8 modes are worse. Before, the design queries showed target 8 ahead of η = 0; after, η = 0 is ahead there (and the two tie held out, as before).
 
-**What bug 5 changed.** For the lists compared with the baseline, nothing in the conclusion: the tie on nugget coverage and the gains on reference coverage and coverage relevance are the same on complete reports (3.25). For the oracle, the conclusion: its margin over the baseline doubled (+0.046 → +0.091) and now survives Holm, so the statements in 3.20 and section 5 that this judge cannot resolve retrieval differences are withdrawn. The baseline rerun's own scores barely moved (claim coverage 0.609 → 0.608), so the bug does not explain 3.11's gap between Mateo's reports and our rerun of the same lists.
+**What bug 5 changed.** For the lists compared with the baseline, nothing in the conclusion: the tie on nugget coverage and the gains on reference coverage and coverage relevance are the same on complete reports (3.25). For the oracle, the conclusion: its margin over the baseline doubled (+0.046 → +0.091) and now survives Holm, so the statements in 3.20 and section 5 that this judge cannot resolve retrieval differences are withdrawn. The baseline rerun's own scores barely moved (claim coverage 0.609 → 0.608), so the bug does not explain 3.11's gap between the original DeepScholar-base reports and our rerun of the same lists.
 
 **Leakage check after the fixes:** in the E3 graphs, three other title look-alikes (similarity 0.81–0.89) are genuinely different papers. In the E6 graphs, the closest look-alikes (similarity 0.81–0.89, in 3 graphs) are also different papers on the same topic, for example "FDA: Fourier Domain Adaptation for Semantic Segmentation" in the graph for "Universal Domain Adaptation for Semantic Segmentation". A single node citing most of a query's answers is common (median 64–71% of reachable references in E3, 74% in E6) and legitimate: surveys and closely related earlier work.
 
@@ -2867,28 +2866,13 @@ In 8 E6 graphs, one paper cites *all* of the query's reachable references. That 
 | The headline win was at B = 60, but the writer gets ≈22 papers | Fixed: the matched budget (B = kept) and B = 20 are reported |
 | Most-cited beats D-SPECTRA | Confirmed; most-cited is a required baseline |
 | No clean test set | Fixed: 20 design / 43 held-out queries; E6 is frozen as the held-out result |
-| η not really tested on Mateo's pools | d_ev targets 4 and 16 run on the 20 design queries |
+| η not really tested on the frozen pools | d_ev targets 4 and 16 run on the 20 design queries |
 | The \|S\| vs d_ev(S) test is confounded | Redone at a fixed budget |
 | The optimizer looks unstable | It was bug 4, fixed; the fits now converge (E2, E10 rerun) |
 | Leakage through duplicate papers | One real leak found and fixed (bug 1); E6 checked |
 | Expanded papers may lack text | Abstract coverage reported; bug 2 found and fixed |
 | The proxy may favour concentrated, popular picks | Plan: run the judge on a subset early |
 | DeepScholar's own picks and a matched budget | Added in E6 |
-
-**Corrections to the submitted progress report (Oct 21).** Checked line by line against the submitted PDF:
-
-| In the report | Correction |
-|---|---|
-| "the judge (gpt-4o, released evaluation code)" | We run the released evaluation code with a **local Llama-3.1-70B-Instruct** judge (3.11); no gpt-4o key was used. Scores are comparable between our systems, not with the paper's |
-| "its 250 most-cited references" | They are the 250 references **cited by the most pool papers** (and the 130 citing papers that cite the most pool papers), not the most-cited papers globally; the top 250 is taken before the date filter, which can drop a few undated ones |
-| "added most-cited, USVT, greedy Vendi and η = 0 baselines" | USVT and Vendi-style diversity are **in the proposal**; only most-cited and η = 0 were added |
-| "6,000 epochs (1,500 had not converged)" | 6,000 had not converged either: the drift and loss rise were bug 4. With the fix, fits converge well within 6,000 |
-| "adds ≈9 min of GPU fitting per query" | That was three fits sharing a GPU with 12 jobs. One 6,000-epoch fit takes about 18 s on a free GPU and the d_ev = 8 search about 4 min |
-| "22 on average, 3–30" kept papers | Seed 0: mean 21.5, range 3–30; seeds 1 and 2: 21.8 (5–30) and 22.6 (6–30) |
-| "+.026, p=.004" over top-k by relevance "at every budget"; "trails USVT (−.022, p=.044)"; Table 1 | Single seed, pre-fix fits, uncorrected. Now: +0.030 (p = 0.006) on seed 0 and +0.025 with Holm p = 0.030 seed-averaged; vs USVT −0.018 (p = 0.066) and −0.020 (Holm p = 0.28). Table 1's D-SPECTRA rows are 0.120 and 0.122 after the fix (the fit-free rows are unchanged) |
-| "dev targets hit within 5% in 32/36 runs; … AUC .688–.756 vs .596–.663" | After the fix: 31/36 (36/36 within 10%); 0.718–0.752 vs 0.596–0.663 |
-| "dev(S) 5.48 vs 6.73, p<.001" and "ρ = −.88" | After the fix: 5.52 vs 6.29 (p = 0.001) on the held-out queries; ρ = −0.47 at B = kept |
-| "Code repository: github.com/eftymakr/d-spectra" | The repository is private, and E8–E16 are not yet pushed |
 
 ---
 
@@ -2937,7 +2921,7 @@ In 8 E6 graphs, one paper cites *all* of the query's reachable references. That 
 
 ## 6. Files and how to reproduce
 
-Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spectra`, private). `main` holds the code and results through E23 and the corrected reports (pushed Nov 16, 24 and 25); the judged results on the corrected reports (3.25), the E24 outputs with their replication check, and this revision of the document were pushed on Dec 10. Mateo's GPT-4.1 rejudge (`judge/gpt_rejudge/`) was merged into `main` from branch `pools-pilot` on the same day. `data/` and the superseded results are not in git. Every fitted result directory listed below was regenerated on Oct 29–30; the pre-fix versions are in `results/pre_qrfix/<same name>/`.
+Paths are relative to the repository root. Scripts cited as `judge/<name>` are in `judge/scripts/`, and experiment shell scripts cited by name (`e14.sh`, `e15.sh`, `e16_beta.sh`, `e17_depth2.sh`) in `scripts/`; they are kept as run, with the paths of the machine they ran on. The writer's output folders, `judge/writer/s<seed>/` and `judge/writer_fix/s0/` when run, are in the repository as `judge/inputs/s<seed>/` and `judge/inputs_fix/s0/`. `data/` and the superseded results are not in git. Every fitted result directory listed below was regenerated on Oct 29–30; the pre-fix versions are in `results/pre_qrfix/<same name>/`.
 
 | What | Where |
 |---|---|
@@ -2951,7 +2935,7 @@ Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spe
 | E6 graphs | `scripts/build_pool_expanded.py` → `data/graphs_dsf/`, superseded by `data/graphs_small/` (2506.00832 rebuilt) |
 | E6 fits | `scripts/fit_variants.py --fits d8 eta0 cv` and `scripts/fit_sensitivity.py` (targets 4, 16; `--kind symmetric`) → `results/e8_small/operators/` |
 | E6 evaluation | `scripts/pilot_selection.py --operators results/e8_small/operators --kept_dir …` → `results/pilot_dsf/` (expanded), `results/pilot_dsf_strict/` (pool-only) |
-| Selection lists for Mateo's writer | `scripts/export_final.py` → `selections/final/s{0,1,2}/` (the old `selections/final_s0/` is in `selections/pre_qrfix/`) |
+| Selection lists for the writer | `scripts/export_final.py` → `selections/final/s{0,1,2}/` (the old `selections/final_s0/` is in `selections/pre_qrfix/`) |
 | E8 graphs | `data/graphs_small/` (E6's, with 2506.00832 rebuilt), `data/graphs_big/` (`build_pool_expanded.py --n_refs 500 --n_citers 260`) |
 | E8 fits | `scripts/fit_variants.py` → `results/e8_small/operators/`, `results/e8_big/operators/` (with `*_full.npz`: every fitted quantity) |
 | E8 evaluation | `scripts/pilot_selection.py --variants` → `results/e8_{small,big}/` (expanded), `results/e8_{small,big}_strict/` (pool-only) |
@@ -2963,43 +2947,40 @@ Everything is under `/home/eftychia/Spectra/d-spectra/` (GitHub: `eftymakr/d-spe
 | E14 | `scripts/fit_variants.py --fits tmin tmed` → `results/e14_s{0,1,2}/`; tests → `results/e14_tests/` |
 | E15 | `scripts/variants_e15.py` → `results/e15_s{0,1,2}/rows.csv`; tests → `results/e15_tests/` |
 | E16 | `scripts/fit_variants.py --fits d8 eta0 cv --beta_max 20` → `results/e16_beta20_s{0,1,2}/` (operators, `per_query/`, `e11/`, `e13/`); the 20-query pilot → `results/e15_beta20/`; tests → `results/e16_tests/` |
-| The judge | `/home/eftychia/Spectra/judge/` (`serve_judge.sh`, `relay.py`, `run_judge.sh`, `deepscholar-bench-local-judge.patch`), results in `judge/results/dsbase_s0/`; the benchmark clone at `/home/eftychia/Spectra/deepscholar-bench` |
+| The judge | `judge/scripts/` (`serve_judge.sh`, `relay.py`, `run_judge.sh`) and `judge/deepscholar-bench-local-judge.patch`, results in `judge/results/dsbase_s0/`; applied to a clone of DeepScholar-Bench |
 | E17 | `scripts/build_pool_expanded.py --n_refs2 2500` → `data/graphs_d2/`; fits → `results/e17_d2/`, `results/e17_d2_d8/`; tests → `results/e17_tests/` |
 | E19 | `scripts/linkpred_e19.py` → `results/e19_linkpred/` (`per_graph.csv`, `tests.csv`); `scripts/frontier_e19.py` → `frontier_r32.png` |
 | E20 | `scripts/fit_variants.py --rank 64/128 --fits cv` → `results/e20_r64/`, `results/e20_r128/`; tests and per-graph AUC → `results/e20_r64/e20_tests.csv`, `e20_per_graph.csv`; `scripts/frontier_e20.py` → `results/e19_linkpred/frontier_caps.png` |
-| E21 | `scripts/coldstart_e21.py` → `results/e21/` (`fits/`, `pseudo_rows.csv`, `real_rows.csv`, `tests.csv`); rules `scratchpad/e21_rules.md` |
-| E22 | `scripts/sparse_frontier.sh` (`fit_variants.py --fits cv --edge_keep 0.5/0.25/0.1`) → `results/sparse_k{50,25,10}/operators/`; `scripts/sparse_frontier.py` → `results/sparse/` (`stats.csv`, `tests.csv`, `summary.md`, `frontier_sparse.png`); rules `scratchpad/sparse_rules.md` |
+| E21 | `scripts/coldstart_e21.py` → `results/e21/` (`fits/`, `pseudo_rows.csv`, `real_rows.csv`, `tests.csv`); rules `rules/e21_rules.md` |
+| E22 | `scripts/sparse_frontier.sh` (`fit_variants.py --fits cv --edge_keep 0.5/0.25/0.1`) → `results/sparse_k{50,25,10}/operators/`; `scripts/sparse_frontier.py` → `results/sparse/` (`stats.csv`, `tests.csv`, `summary.md`, `frontier_sparse.png`); rules `rules/sparse_rules.md` |
 | E23 | `scripts/e23_sparse_select.sh` → `results/e23_k50_e{0,1,2}/operators/`; `scripts/sparse_select_e23.py` → `results/e23/` (`rows.csv`, `tests.csv`, `summary.md`, `reading.md`), script check `results/e23_check/`; rules `rules/e23_sparse_selection_rules.md` |
 | The writer on every list | `judge/run_writer.py`, `judge/serve_qwen.sh`, `judge/run_writer_all.sh` → `judge/writer/s0/<system>/<row>/` (`final_report.md`, `intro.md`, `paper.csv`, `stats.json`); E18 with `--mode_taxonomy` → `judge/writer/s0/<system>_modes/` |
-| The judge on every list | `judge/judge_chain2.sh`, `judge/chain3.sh`, `judge/chain4_repair.sh` → `judge/results/writer_s0/<system>/<metric>/`; analysis `scripts/judged_eval.py` → `results/judged/` (`rows.csv`, `tests.csv`, `frontier.png`); rules `scratchpad/judged_rules.md` |
-| Seeds 1 and 2 through the writer and judge | `judge/seeds12_chain.sh` → `judge/writer/s{1,2}/<system>/`, `judge/results/writer_s{1,2}/<system>/<metric>/`; analysis `scripts/judged_seeds.py` → `results/judged_s12/` (`rows.csv`, `avg.csv`, `tests.csv`); rules `scratchpad/seeds12_rules.md` |
+| The judge on every list | `judge/judge_chain2.sh`, `judge/chain3.sh`, `judge/chain4_repair.sh` → `judge/results/writer_s0/<system>/<metric>/`; analysis `scripts/judged_eval.py` → `results/judged/` (`rows.csv`, `tests.csv`, `frontier.png`); rules `rules/judged_rules.md` |
+| Seeds 1 and 2 through the writer and judge | `judge/seeds12_chain.sh` → `judge/writer/s{1,2}/<system>/`, `judge/results/writer_s{1,2}/<system>/<metric>/`; analysis `scripts/judged_seeds.py` → `results/judged_s12/` (`rows.csv`, `avg.csv`, `tests.csv`); rules `rules/seeds12_rules.md` |
 | The corrected writer rerun and its judging (bug 5) | `judge/run_writer.py` (fixed) → `judge/writer_fix/s0/` (in the repository: `judge/inputs_fix/s0/`); `judge/judge_fix_chain{,2,3}.sh` → `judge/results/writerfix_s0/`; analysis `scripts/judged_fix_eval.py` → `results/judged_fix/`; note `judge/BUG5_writer_truncation.md` |
 | This document's sources | `docs/source/` (`results_template_v2.md`, `tables_all.md`, `fill_template.py`) |
 | Pre-fix results | `results/pre_qrfix/`, `selections/pre_qrfix/` |
-| Mateo's pools and outputs | `data/ds_pools_final/`, `data/ds_outputs_final/` (from branch `pools-pilot`) |
+| The frozen pools and DeepScholar-base's outputs | `pools/final_r2_s{0,1,2}/`, `outputs/dsbase_final/s{0,1,2}/` |
 | Superseded | `results/pilot/` and `results/synthetic/` (1,500 epochs); `results/pilot_ds*/` and `data/graphs_ds/` (pilot pools, bug 3); `data/_backup/` (before the bug fixes) |
 
 ---
 
 ## 7. Open items
 
-- **Judged:** seeds 0–2 were judged on truncated reports (3.20); the corrected rerun is done for seed 0 (3.25). Open: the corrected writer and judge on seeds 1 and 2, and Mateo's GPT-4.1 rejudge of `judge/inputs_fix/s0/`.
+- **Judged:** seeds 0–2 were judged on truncated reports (3.20); the corrected rerun is done for seed 0 (3.25). Open: the corrected writer and judge on seeds 1 and 2, and the GPT-4.1 rejudge of `judge/inputs_fix/s0/`.
 - **Document importance:** not computed. The free OpenAlex key allows about 1,000 title lookups a day; the eight corrected systems need over 3,000, plus the human reference lists. It needs a lookup cache spread over about a week, or a few dollars of OpenAlex credit.
-- **Needs Mateo:** a second backbone; agree on how his part is described; whether to rerun his seed-0 reports with the current writer so that 3.11 and 3.20 match.
-- **Commit and push:** done on Dec 10. `main` has everything through E23, the corrected reports and their judge outputs (`judge/results/writerfix_s0/`, `results/judged_fix/`), the E24 outputs, and Mateo's GPT-4.1 rejudge.
-- **E24, the baseline's LLM filter on our expanded candidates** (`rules/e24_llm_filter_rules.md`): run with my harness, not analysed. Its replication check on the pool missed one of its two criteria (papers kept 26.5 against 21.1, limit ±5; recall 0.049 against 0.045 passed), and the rule stops the analysis until the harness matches Mateo's wrapper. 39 of the 43 held-out queries completed in the expanded arm. Outputs: `outputs/filter_pool/s0/`, `outputs/filter_expanded/s0/`; the check: `scripts/e24_replication_check.py` → `results/e24/replication_check.md`.
+- **E24, the baseline's LLM filter on our expanded candidates** (`rules/e24_llm_filter_rules.md`): run with our harness, not analysed. Its replication check on the pool missed one of its two criteria (papers kept 26.5 against 21.1, limit ±5; recall 0.049 against 0.045 passed), and the rule stops the analysis until the harness matches the baseline wrapper. 39 of the 43 held-out queries completed in the expanded arm. Outputs: `outputs/filter_pool/s0/`, `outputs/filter_expanded/s0/`; the check: `scripts/e24_replication_check.py` → `results/e24/replication_check.md`.
 - **Still open from the proposal:** the closed loop (step 4) against relevance-driven expansion at equal lookups, with the stopping diagnostic; ResearchQA (a stratified 200-question sample) and DeepResearch Bench II; blinded spot-checks of the judge; citation lookups charged against a matched budget; the public release.
 - **Not rerun after bug 4:** E3 and Appendix A (superseded pilots).
 - **Open questions about the model:** none on the model side after E16 and E20 (the β bound and the rank cap are settled; section 5, item 3), none on the input side after E17 (the second hop hurts), and none on the query side after E21 (the inductive role wins against graph ground truth and ties against the human lists). E22 places the graphs a factor of two above the density at which η would have mattered; the selection rerun on the half-density graphs is E23 (3.24): capacity control lowers recall there. The d_ev = 8 search's 2% tolerance is often unreachable because d_ev now moves in steps as a mode switches off (54% within 2%, 97% within 5%).
-- **Report:** the second progress report (Nov 18) predates bug 5 and E23; its section on the writer and judge needs the correction described in section 4.
 
 ---
 
 ## Appendix A. Superseded: the 20 pilot pools
 
-> **Superseded by E6, kept for the record.** This was the proposal's version run on Mateo's 20 *pilot* pools (3 search rounds, temperature 1.0) before the final pools existed. It is affected by bug 3 (about 12% of each pool's papers missing; bug 2 was fixed) and by bug 4 (its fits were not redone). Means over the 19 queries with at least one human-cited reference in the graph, at fixed budgets only (no matched budget, no DeepScholar picks).
+> **Superseded by E6, kept for the record.** This was the proposal's version run on the 20 *pilot* pools (3 search rounds, temperature 1.0) before the final pools existed. It is affected by bug 3 (about 12% of each pool's papers missing; bug 2 was fixed) and by bug 4 (its fits were not redone). Means over the 19 queries with at least one human-cited reference in the graph, at fixed budgets only (no matched budget, no DeepScholar picks).
 
-**Expanded graphs built from Mateo's pools (Semantic Scholar), per query**
+**Expanded graphs built from the pilot pools (Semantic Scholar), per query**
 
 | query      | nodes   | pool papers   | refs added   | citers added   | edges   | human refs   | in pool   | in expanded graph   |
 |:-----------|:--------|:--------------|:-------------|:---------------|:--------|:-------------|:----------|:--------------------|
@@ -3087,81 +3068,3 @@ Totals: 510 human-cited references; 37 (7.3%) in the pools, 229 (44.9%) in the e
 | raw_svd                        | -0.010 (0/4, p=0.068) | -0.008 (0/3, p=0.109) | -0.003 (0/1, p=0.317) | +0.000 (0/0, p=1.000) | +0.000 (0/0, p=1.000) |
 | usvt                           | -0.012 (0/4, p=0.068) | -0.008 (0/3, p=0.109) | -0.003 (0/1, p=0.317) | +0.000 (0/0, p=1.000) | +0.000 (0/0, p=1.000) |
 | dspectra_eta0                  | +0.000 (0/0, p=1.000) | -0.005 (0/2, p=0.180) | -0.003 (0/1, p=0.317) | +0.000 (0/0, p=1.000) | +0.000 (0/0, p=1.000) |
-
----
-
-## Appendix B. Mateo's pilot report (verbatim)
-
-> Mateo's report from Oct 21 (`D-SPECTRA_pilot_report.md`), included unchanged except that its headings are moved down two levels. It describes his 20-query pilot; his final runs came later (section 3.5). His three questions in it have since been answered: every system selects from his frozen pool, and D-SPECTRA is fitted on the pool plus its references and citing papers (E6); 2 search rounds are fine, since within-pool citations, not pool size, limit the fit; and Qwen's sampling settings with seeds 0–2 were adopted.
-
-### D-SPECTRA pilot report: DeepScholar-base on Qwen3-8B
-
-Oct 21, 2026 · Mateo
-
-DeepScholar-base runs end to end on a local Qwen3-8B and yields about 125 arXiv candidates per query. Takeaways: search arXiv only, give every arm the same frozen pool per query, and settle sampling before the final runs.
-
-#### Setup
-
-I ran the first 20 queries three times on my RTX 3090: twice searching arXiv only (runs A and B, to measure run-to-run noise) and once searching arXiv plus the web. The model was Qwen3-8B-AWQ (a 4-bit version of Qwen3-8B) served through vLLM, with a 32k context and thinking off. In every run, search only returns papers published before the target paper, and DeepScholar's own LLM filter then picks which papers go to the writer.
-
-| Setting | DeepScholar paper | Repo default | Our pilot | Final runs |
-| --- | --- | --- | --- | --- |
-| Search mode | recursive | agentic | recursive | recursive |
-| Rounds × queries per round | 2 × 2 | 3 × 2 | 3 × 2 | 2 × 2 |
-| Results kept per query | 50 | 10 | 50 | 50 |
-| Papers passed to the writer | up to 30 | up to 30 | up to 30 | up to 30 |
-| Corpus | arXiv only | arXiv + web | arXiv (+ one web run) | arXiv only |
-| Model | GPT-4.1 or Llama-4-Scout | GPT-5-mini | Qwen3-8B-AWQ | Qwen3-8B-AWQ |
-| Sampling | not stated | temperature 1.0 | temperature 1.0 | 0.7 / top_p 0.8 / top_k 20, seeds 0–2 (question 3) |
-
-Our pilot matches the paper's setup except for the extra search round and the model.
-
-#### Results
-
-| Run | Papers in pool (mean) | Papers DeepScholar kept (mean) | Minutes per query |
-| --- | --- | --- | --- |
-| arXiv A | 125.9 | 22.1 | 3.8 |
-| arXiv B | 123.1 | 21.4 | 2.6 |
-| arXiv + web | 176.3 | 27.2 | 4.1 |
-
-- **Search is noisy.** A and B share only 46% of their arXiv papers (range 14–86%). Every arm must select from the same frozen pool, or search noise swamps the comparison.
-- **Web adds no arXiv coverage** (overlap 41% vs 46% noise, p = 0.39) **and leaks:** about 5 post-cutoff papers per query, and the model searched for the target paper by name.
-- **Backbone:** Qwen3-4B kept only 2–3 papers per query; the 8B keeps about 22.
-
-#### From the DeepScholar paper (arXiv 2508.20033, Table 3)
-
-- **Retrieval is the bottleneck:** giving the writer the true references lifts their score from .286 to .808.
-- **arXiv only, by design:** they restrict every system to the arXiv API to keep the corpus the same across systems, and in their test Tavily scores below arXiv on reference coverage (.070 vs .152). Our leakage finding is a second, independent reason.
-- **Single runs only, no variance.** With our 46% run-to-run overlap, one run isn't enough; we'll report three seeds.
-
-#### DeepScholar bugs I fixed (in my wrapper; their code is untouched)
-
-| Bug | Fix |
-| --- | --- |
-| Every LLM call silently capped at 512 tokens; the filter rejected almost everything | pass the 10k limit to each stage |
-| Only the last search round is kept | save all rounds as `pool_all.csv` |
-| Model writes 5–10 search queries instead of 2, overflowing the context | keep the first 2 |
-| LaTeX braces in an abstract crash the filter | replace `{ }` with `( )` |
-
-#### Pools
-
-The 20 pilot pools are on the `pools-pilot` branch in `pools/qwen3-8b-awq_k50/`. Each query has its own folder with two files:
-
-- `query.json`: the target paper and its cutoff date.
-- `pool_all.csv`: every paper search found, one row per paper. The useful columns are `title`, `snippet` (the abstract), `date`, `arxiv_id_from_url` (use this to look the paper up in OpenAlex) and `n_hits` (how many searches found it).
-
-These are for building and testing your side. I'll replace them with the final pools once we lock the settings.
-
-#### Questions for you
-
-1. **Same pool: needs a change in `build_graphs.py`.** You said our method has to start from the same papers, so every arm selects from the DeepScholar pool. Right now `build_graphs.py` builds its own pool from OpenAlex (seed search, then their references and citers). For the same-pool setup it should take the papers in `pool_all.csv` and use OpenAlex only for the citation edges between them. Its cutoff already matches DeepScholar's and it removes the target paper, so there's no leak to fix.
-2. **Pool size.** Pools have 40–170 papers (125 on average). With 2 search rounds they'd be about 16% smaller (about 107 on average, 39–157), going by the first two rounds of the pilot runs. To try that size, filter `pool_all.csv` to rows with `_call` ≤ 1. How many papers does your fit need to be stable? If it needs more, I can return more results per search without adding arXiv calls.
-3. **Sampling.** Temperature 1.0 is the repo's default for GPT-5-mini, not something chosen for Qwen. The final runs use Qwen's recommended non-thinking settings (temperature 0.7, top_p 0.8, top_k 20) with seeds 0, 1, 2. Tell me if you'd rather keep 1.0.
-
-#### Next on my side
-
-1. **Runner updated for the final runs (done):**
-   - 2 search rounds instead of 3, to match the paper (trimming a 3-round pool gives the right papers, but DeepScholar's filter and report still come from round 3, so its own scores need a real 2-round run);
-   - Qwen's sampling settings with seeds 0–2 (question 3);
-   - a record of which round found each paper, so the pools can be cut by round without guessing.
-2. **Building the final pools for all 63 queries tonight, one per seed, then freezing them.** Every arm selects from the same frozen pool, so differences between arms come from selection, not from search noise. Running all three seeds gives us the run-to-run spread the paper doesn't report.

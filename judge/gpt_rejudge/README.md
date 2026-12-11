@@ -1,4 +1,4 @@
-# Rejudging with the paper's judges (Mateo)
+# Rejudging with the paper's judges
 
 These results rejudge the frozen selection lists with the judges used in the DeepScholar-Bench paper
 (arXiv 2508.20033, App. A.2): GPT-4.1 for nugget coverage and GPT-4o for the other metrics. They
@@ -7,14 +7,14 @@ cover the 43 held-out queries (rows 20–62) for search seed 0.
 ## Contents
 - `scripts/write_reports.py` runs DeepScholar's own intro writer (`generate_intro_section`) with
   any model on a fixed paper list. With `--papers-dir judge/inputs/s0/<system>` it uses exactly the
-  papers in Efty's judge inputs, with the same topic text and search background as DeepScholar-base.
+  papers in the judge inputs, with the same topic text and search background as DeepScholar-base.
 - `scripts/run_judge.py` judges many systems with DeepScholar-Bench's eval code. It runs two passes
   (nuggets, then the other metrics) and skips any pass that already has results. It writes
   `per_query.csv` and warns about failed judge calls (see the note below).
 - `scripts/compare_judges.py` compares each system with `dsbase_rerun` using a paired Wilcoxon test,
   Holm-corrected. It also gives the per-query and system-level Spearman correlation against the
   Llama judge (`judge/results/writer_s0`).
-- `results/qwen_writer_s0/`: Efty's Qwen-written reports (`judge/inputs/s0`), judged with GPT-4.1
+- `results/qwen_writer_s0/`: the Qwen-written reports (`judge/inputs/s0`), judged with GPT-4.1
   for nugget coverage and with reference coverage.
 - `results/mini_writer_s0/`: the same paper lists, rewritten by GPT-4.1-mini and judged the same way.
 - `inputs_mini_s0/<system>/<row>/`: the GPT-4.1-mini reports (`intro.md`, `paper.csv`, `meta.json`).

@@ -15,7 +15,7 @@ matched budget (as many papers as DeepScholar-base kept for the query):
   oracle             the benchmark's important human-cited references (the ideal-sources
                      upper bound; up to 30, those with an abstract first)
 
-DeepScholar-base's own picks are Mateo's kept.csv files. Columns:
+DeepScholar-base's own picks are the kept.csv files of its runs. Columns:
   query, rank, arxiv_id, s2_id, url, title, abstract, date, in_pool, source
 `url` is the arXiv link when there is one and the Semantic Scholar link
 otherwise, so the writer cites a link the judge's parser can resolve.

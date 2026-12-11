@@ -95,7 +95,7 @@ Generic papers are [0.02, 0.02, 0.02, 0.04] of nodes for n = 50, 100, 200, 500.
 | pool nodes matching a reference that came from search seeds | 127/489 (26.0%)  |
 | queries with at least one reference in the pool             | 53               |
 
-#### Mateo's 20 pools: citations between pool papers, OpenAlex vs Semantic Scholar (means over 20 queries)
+#### The 20 pilot pools: citations between pool papers, OpenAlex vs Semantic Scholar (means over 20 queries)
 
 | pool     | papers (mean)   | OpenAlex: resolved   | OpenAlex: with refs   | OpenAlex: within-pool citations   | S2: resolved   | S2: within-pool citations   | S2: per paper   | S2: isolated   |
 |:---------|:----------------|:---------------------|:----------------------|:----------------------------------|:---------------|:----------------------------|:----------------|:---------------|
@@ -111,7 +111,7 @@ Semantic Scholar: 87.8% of pool papers have a reference list.
 | 3 rounds | 41/510 = 8.0%      | 167/510 = 32.7%              |
 | 2 rounds | 35/510 = 6.9%      | 167/510 = 32.7%              |
 
-#### Expanded graphs built from Mateo's pools (Semantic Scholar), per query
+#### Expanded graphs built from the pilot pools (Semantic Scholar), per query
 
 | query      | nodes   | pool papers   | refs added   | citers added   | edges   | human refs   | in pool   | in expanded graph   |
 |:-----------|:--------|:--------------|:-------------|:---------------|:--------|:-------------|:----------|:--------------------|
@@ -423,7 +423,7 @@ Totals: 510 human-cited references; 37 (7.3%) in the pools, 229 (44.9%) in the e
 | dspectra_eta0                  | 0.649  | 0.865  | 0.946  | 0.973  | 0.973  |
 | dspectra                       | 0.649  | 0.811  | 0.892  | 0.973  | 0.973  |
 
-Semantic Scholar batch requests per Mateo-pool graph: mean 11.8 (min 8, max 14).
+Semantic Scholar batch requests per pool graph: mean 11.8 (min 8, max 14).
 
 #### Review check: Spearman correlation of d_ev(S) with recall at a fixed budget, across methods
 
@@ -453,7 +453,7 @@ Semantic Scholar batch requests per Mateo-pool graph: mean 11.8 (min 8, max 14).
 | dspectra                       | 0.96                              | 0.98                                  |
 | dspectra_d16                   | 0.96                              |                                       |
 
-#### Mateo's final DeepScholar-base runs: costs and sizes per seed
+#### The final DeepScholar-base runs: costs and sizes per seed
 
 |                                           | seed 0           | seed 1           | seed 2           |
 |:------------------------------------------|:-----------------|:-----------------|:-----------------|
@@ -469,14 +469,14 @@ Semantic Scholar batch requests per Mateo-pool graph: mean 11.8 (min 8, max 14).
 | kept papers per query, mean (min-max)     | 21.2 (3-30)      | 21.8 (5-30)      | 22.9 (11-30)     |
 | references cited inline in the report     | 11.3 of 21.2     | 12.2 of 21.8     | 13.0 of 22.9     |
 
-#### Mateo's final runs: how much the pools and kept papers agree across seeds
+#### The final runs: how much the pools and kept papers agree across seeds
 
 |                                                | seed 0 vs 1                  | seed 0 vs 2                  | seed 1 vs 2                  |
 |:-----------------------------------------------|:-----------------------------|:-----------------------------|:-----------------------------|
 | pool: overlap (Jaccard), mean (min-max)        | 0.58 (0.12-1.00), 63 queries | 0.55 (0.21-0.97), 54 queries | 0.59 (0.19-1.00), 54 queries |
 | kept papers: overlap (Jaccard), mean (min-max) | 0.19 (0.00-0.58), 63 queries | 0.19 (0.00-0.54), 54 queries | 0.19 (0.00-0.50), 54 queries |
 
-#### Mateo's final runs: human-cited references in DeepScholar-base's pool and kept papers
+#### The final runs: human-cited references in DeepScholar-base's pool and kept papers
 
 |                                                          | seed 0             | seed 1             | seed 2             |
 |:---------------------------------------------------------|:-------------------|:-------------------|:-------------------|
@@ -951,7 +951,7 @@ Leakage check: graphs with a node title at least 80% similar to the query: 3 —
 
 #### DSF: costs per query
 
-|                                                 | DeepScholar-base (Mateo, seed 0)       | D-SPECTRA pipeline (DeepScholar's search, our selection, the same writer)                                                            |
+|                                                 | DeepScholar-base (seed 0)               | D-SPECTRA pipeline (DeepScholar's search, our selection, the same writer)                                                            |
 |:------------------------------------------------|:---------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
 | wall time per query                             | 3.6 min (search + filter + writer)     | search and writer as DeepScholar, plus 29.2 min of fitting (3 fits, shared GPUs, 12 jobs in parallel) and graph building (not timed) |
 | LLM calls per query                             | 215 (all stages; not logged per stage) | 0 for selection; search and writer calls unchanged                                                                                   |

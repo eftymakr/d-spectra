@@ -49,7 +49,7 @@ def main():
                 continue
             for method, S in matched.items():
                 if method not in NAMES:
-                    continue  # DeepScholar's own picks are already in Mateo's outputs
+                    continue  # DeepScholar's own picks are already in the baseline's outputs
                 for rank, i in enumerate(S, 1):
                     nd = g["nodes"][i]
                     rows.setdefault(NAMES[method], []).append({

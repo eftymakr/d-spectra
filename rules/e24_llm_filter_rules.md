@@ -11,8 +11,8 @@ the LLM filter given the same documents, or only has more documents.
 - filter_pool: deepscholar_base.filter.filter (sem_filter with chain-of-thought, then sem_topk to
   30; upstream prompts and defaults) over the graph's pool nodes (source = seed), with Qwen3-8B-AWQ
   and the sampling of the baseline runs (temperature 0.7, top_p 0.8, top_k 20, thinking off, seed 0,
-  max_tokens 10,000). This replicates the baseline's filter stage with our harness; Mateo's wrapper
-  is not on this machine. Replication check before the other arm is read: mean number kept within
+  max_tokens 10,000). This replicates the baseline's filter stage with our harness; the wrapper of the
+  baseline runs is not on this machine. Replication check before the other arm is read: mean number kept within
   21.2 +/- 5 and held-out recall within 0.047 +/- 0.02 of DeepScholar-base's own kept lists (exact
   overlap is not expected: two baseline runs share only 19-46% of their papers).
 - filter_expanded: the same call over all nodes of the graph (pool + references + citing papers),

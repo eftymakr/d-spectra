@@ -10,3 +10,6 @@ results/*/operators/
 results/pre_qrfix/
 selections/pre_qrfix/
 results/e23_check/
+
+# course report drafts (kept locally)
+report/
