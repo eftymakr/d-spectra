@@ -26,7 +26,7 @@ OpenAlex rate-limited the lookups (HTTP 429), so the metric was dropped. A two-q
 - The first full run was discarded as the rule requires: 55-589 log lines with HTTP 429 per system
   (the evaluator pauses 0.05 s between lookups, OpenAlex allows 10 per second). The lookup in our
   local patch of eval/utils.py now retries a 429 with exponential backoff; scores are unchanged.
-- The reports of writer/s0 turned out to be truncated (judge/BUG5_writer_truncation.md), so the
+- The reports of writer/s0 turned out to be truncated (results document, section 4, bug 5), so the
   metric is run on the corrected reports instead (judge/inputs_fix/s0), held-out rows 20-62, inside
   judge_fix_chain.sh. A run is valid if it logs no failed lookup ("Error fetching citation count").
 

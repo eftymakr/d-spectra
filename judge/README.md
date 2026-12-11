@@ -21,7 +21,6 @@ Systems: `dsbase_rerun` (DeepScholar-base's own kept papers, rewritten by the sa
 | `results/dsbase_s0/` | Judge outputs on DeepScholar-base's own reports |
 | `results/writerfix_s0/<system>/<metric>/` | Judge outputs on `inputs_fix/s0/`, held-out queries |
 | `gpt_rejudge/` | A rejudge of search seed 0 with GPT-4.1 ([gpt_rejudge/README.md](gpt_rejudge/README.md)) |
-| `BUG5_writer_truncation.md` | The truncation bug in the first writer runs and what it affects |
 
 In every results folder, `<metric>/deepscholar_base.csv` has the per-query scores and
 `aggregated_results.csv` the mean.
@@ -61,7 +60,7 @@ and `../scripts/judged_fix_eval.py` (corrected reports), which write `../results
 
 - **Truncated reports.** The reports in `inputs/s{0,1,2}/` and their scores in
   `results/writer_s{0,1,2}/` were cut at 512 generated tokens per writer call
-  ([BUG5_writer_truncation.md](BUG5_writer_truncation.md)). They are kept as run.
+  (section 4 of [the results document](../docs/D-SPECTRA_results_full.md)). They are kept as run.
 - **Corrected reports.** `inputs_fix/s0/` and `results/writerfix_s0/` are search seed 0 on the 43
   held-out queries (rows 20–62), with five metrics: nugget coverage, reference coverage, citation
   precision, claim coverage and coverage relevance. `results/writerfix_s0/judge_fix.progress` is

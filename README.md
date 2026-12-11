@@ -159,8 +159,8 @@ they ran on. Adjust the paths before reusing them.
 ## Known issues
 
 - The reports written on Nov 2–6, 2026 (`judge/inputs/`) were cut at 512 generated tokens per model
-  call. The corrected reports for search seed 0 are in `judge/inputs_fix/s0/`. See
-  [judge/BUG5_writer_truncation.md](judge/BUG5_writer_truncation.md).
+  call. The corrected reports for search seed 0 are in `judge/inputs_fix/s0/`. See section 4 of
+  the [results document](docs/D-SPECTRA_results_full.md).
 - Two of the benchmark's seven metrics are not usable with the local judge: organization, which
   scores 0.5 on every report, and document importance, which is limited by the OpenAlex lookup
   budget.
