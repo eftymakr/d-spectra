@@ -20,7 +20,7 @@ Systems: `dsbase_rerun` (DeepScholar-base's own kept papers, rewritten by the sa
 | `results/writer_s{0,1,2}/<system>/<metric>/` | Judge outputs on `inputs/` |
 | `results/dsbase_s0/` | Judge outputs on DeepScholar-base's own reports |
 | `results/writerfix_s{0,1}/<system>/<metric>/` | Judge outputs on `inputs_fix/`, held-out queries |
-| `gpt_rejudge/` | A rejudge of search seed 0 with GPT-4.1 ([gpt_rejudge/README.md](gpt_rejudge/README.md)) |
+| `gpt_rejudge/` | A rejudge of search seed 0 with GPT-4.1, on the truncated and on the corrected reports ([gpt_rejudge/README.md](gpt_rejudge/README.md)) |
 
 In every results folder, `<metric>/deepscholar_base.csv` has the per-query scores and
 `aggregated_results.csv` the mean.
@@ -52,7 +52,7 @@ bash scripts/serve_judge.sh & python scripts/relay.py &
 EVALS="nugget_coverage reference_coverage" bash scripts/run_judge.sh writer/s0/dspectra results/writer_s0/dspectra 20 21 22
 ```
 
-Summaries and tests: `../scripts/judged_eval.py` (seed 0), `../scripts/judged_seeds.py` (seeds 0–2)
+Summaries and tests: `../scripts/judged_eval.py` (seed 0), `../scripts/judged_seeds.py` (seeds 0–2),
 `../scripts/judged_fix_eval.py` (corrected reports, seed 0) and `../scripts/judged_fix_seeds.py`
 (corrected reports, seeds 0 and 1), which write `../results/judged/`,
 `../results/judged_s12/`, `../results/judged_fix/` and `../results/judged_fix_s1/`.
