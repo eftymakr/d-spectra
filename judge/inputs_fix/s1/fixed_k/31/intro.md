@@ -1,0 +1,27 @@
+## Related Works
+
+Recent advances in deep learning have seen a shift towards self-supervised pre-training paradigms, which have demonstrated success in fields such as natural language processing and computer vision \[[4](http://arxiv.org/abs/2007.00800)\]. In the context of genomics, similar approaches have been explored, with models like GeneBERT \[[1](http://arxiv.org/abs/2110.05231)\] and SNP2Vec \[[2](http://arxiv.org/abs/2204.06699)\] being introduced to pre-train on genomic data. These models focus on sequence-based representations but often overlook the importance of genomic profiles such as chromatin accessibility, which are crucial for understanding regulatory mechanisms \[[1](http://arxiv.org/abs/2110.05231)\]. 
+
+While self-supervised methods have shown promise, they are limited in their ability to capture the complex interactions between DNA sequences and genomic profiles. This is because pure DNA sequences lack the contextual information necessary for accurate prediction of regulatory functions \[[1](http://arxiv.org/abs/2110.05231)\]. In contrast, supervised training methods, such as those used in Deep Motif \[[15](http://arxiv.org/abs/1605.01133)\], have been applied to classify genomic sequences and extract meaningful motifs. However, these methods often focus on specific tasks and do not generalize well across different genomic profiles and species \[[15](http://arxiv.org/abs/1605.01133)\].
+
+To address these limitations, researchers have explored hybrid approaches that combine both self-supervised and supervised learning. For instance, the work by \[[17](http://arxiv.org/abs/2204.02130)\] introduces SemanticCAP, which leverages a language model to learn contextual features from gene sequences, enhancing the prediction of chromatin accessibility. This approach demonstrates the value of incorporating contextual information into genomic models \[[17](http://arxiv.org/abs/2204.02130)\]. Similarly, the work on featureCounts \[[23](http://arxiv.org/abs/1305.3347)\] highlights the importance of efficient read summarization in genomic analysis, which is a foundational step in many downstream tasks \[[23](http://arxiv.org/abs/1305.3347)\].
+
+Furthermore, the application of self-supervised learning to image and 3D data has also inspired similar approaches in genomics. For example, the work on self-supervised pre-training of 3D point cloud networks \[[20](http://arxiv.org/abs/2211.11801)\] demonstrates how combining image and point cloud modalities can improve performance in tasks where labeled data is scarce. This concept has parallels in genomic data, where integrating multiple modalities such as DNA sequences and epigenomic profiles could enhance predictive power \[[20](http://arxiv.org/abs/2211.11801)\].
+
+In addition, the integration of epigenomic data with 3D genomic structure has been explored using measures like chromatin assortativity \[[28](http://arxiv.org/abs/1512.00268)\]. This work highlights the importance of network topology in understanding chromatin interactions and how specific epigenomic features can influence these interactions \[[28](http://arxiv.org/abs/1512.00268)\].
+
+Finally, the development of models for genomic prediction, such as those used in the prediction of celiac disease \[[24](http://arxiv.org/abs/1301.5948)\], has shown that statistical learning approaches can generate robust and accurate predictive models. These models can be adapted to different clinical settings and provide clinically relevant information for improving diagnostic pathways \[[24](http://arxiv.org/abs/1301.5948)\].
+
+In summary, while self-supervised pre-training methods have been widely adopted in genomics, they are limited in their ability to capture the full complexity of genomic profiles. Supervised training methods, when combined with contextual information and multi-modal data integration, offer a more effective alternative for learning DNA representations \[[1](http://arxiv.org/abs/2110.05231)\]\[[2](http://arxiv.org/abs/2204.06699)\]\[[15](http://arxiv.org/abs/1605.01133)\]\[[17](http://arxiv.org/abs/2204.02130)\]\[[20](http://arxiv.org/abs/2211.11801)\]\[[23](http://arxiv.org/abs/1305.3347)\]\[[24](http://arxiv.org/abs/1301.5948)\]\[[28](http://arxiv.org/abs/1512.00268)\].
+
+References:
+1. Multi-modal Self-supervised Pre-training for Regulatory Genome Across Cell Types [http://arxiv.org/abs/2110.05231]
+2. SNP2Vec: Scalable Self-Supervised Pre-Training for Genome-Wide Association Study [http://arxiv.org/abs/2204.06699]
+3. Leveraging genomic deep learning models for the prediction of noncoding variant effects [http://arxiv.org/abs/2411.11158]
+4. A Survey on Self-supervised Pre-training for Sequential Transfer Learning in Neural Networks [http://arxiv.org/abs/2007.00800]
+5. Deep Motif: Visualizing Genomic Sequence Classifications [http://arxiv.org/abs/1605.01133]
+6. SemanticCAP: Chromatin Accessibility Prediction Enhanced by Features Learning from a Language Model [http://arxiv.org/abs/2204.02130]
+7. Self-Supervised Pre-training of 3D Point Cloud Networks with Image Data [http://arxiv.org/abs/2211.11801]
+8. featureCounts: an efficient general purpose program for assigning sequence reads to genomic features [http://arxiv.org/abs/1305.3347]
+9. Accurate and Robust Genomic Prediction of Celiac Disease Using Statistical Learning [http://arxiv.org/abs/1301.5948]
+10. Integrating epigenomic data and 3D genomic structure with a new measure of chromatin assortativity [http://arxiv.org/abs/1512.00268]

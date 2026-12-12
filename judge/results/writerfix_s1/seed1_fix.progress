@@ -1,0 +1,29 @@
+seed1 fix started 12-10_21:30
+writer server up (pid 563146) 12-10_21:31
+s1 dsbase_rerun pass 1: 43 reports, 0 failed, 0 truncated 12-10_22:00
+s1 fixed_k pass 1: 43 reports, 0 failed, 0 truncated 12-10_22:30
+s1 relevance_only pass 1: 43 reports, 0 failed, 0 truncated 12-10_22:58
+s1 dspectra pass 1: 43 reports, 0 failed, 0 truncated 12-10_23:26
+s1 cocite_rel pass 1: 43 reports, 0 failed, 0 truncated 12-10_23:56
+s1 usvt_cocite_rel pass 1: 43 reports, 0 failed, 0 truncated 12-11_00:26
+s1 qlink_rel pass 1: 43 reports, 0 failed, 0 truncated 12-11_00:56
+s1 oracle pass 1: 43 reports, 0 failed, 0 truncated 12-11_01:22
+s1 dsbase_rerun pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:22
+s1 fixed_k pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:22
+s1 relevance_only pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:22
+s1 dspectra pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:22
+s1 cocite_rel pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:23
+s1 usvt_cocite_rel pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:23
+s1 qlink_rel pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:23
+s1 oracle pass 2: 43 reports, 0 failed, 0 truncated 12-11_01:23
+WRITER DONE 12-11_01:23
+judge up (pid 668669, relay 669183) 12-11_01:25
+s1 oracle judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_03:04
+s1 dsbase_rerun judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_03:58
+s1 qlink_rel judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_06:48
+s1 dspectra judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_06:53
+s1 cocite_rel judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_09:26
+s1 usvt_cocite_rel judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_09:59
+s1 relevance_only judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_12:39
+s1 fixed_k judged (nugget_coverage reference_coverage cite_p claim_coverage coverage_relevance_rate) exit 0 12-11_13:01
+SEED1FIX DONE 12-11_13:01 missing: none

@@ -1,0 +1,27 @@
+## Related Works
+
+Maximum Inner Product Search (MIPS) has been extensively studied in recent years due to its critical role in machine learning and information retrieval, especially in high-dimensional settings \[[1](http://arxiv.org/abs/2503.06882)\]. Early approaches to MIPS either relied solely on inner product similarity, which can lead to local optima and redundant computations \[[1](http://arxiv.org/abs/2503.06882)\], or reduced the problem to Euclidean Nearest Neighbor Search (NNS) through space projection, which often results in topology distortion and information loss \[[1](http://arxiv.org/abs/2503.06882)\]. This paper argues that there is no inherent binary opposition between inner product and Euclidean metrics and that combining both can significantly enhance MIPS performance \[[1](http://arxiv.org/abs/2503.06882)\].
+
+Several works have explored approximate MIPS using graph-based methods. The inner-product navigable small world graph (ip-NSW) represents a state-of-the-art method for approximate MIPS, achieving an order of magnitude speedup over existing baselines \[[3](http://arxiv.org/abs/1909.13459)\]. However, ip-NSW suffers from a strong norm bias, where large-norm items dominate the search process, potentially missing relevant smaller-norm vectors \[[3](http://arxiv.org/abs/1909.13459)\]. To address this, ip-NSW+ was proposed, which introduces an angular proximity graph to improve search robustness across different data distributions \[[3](http://arxiv.org/abs/1909.13459)\].
+
+Another approach, BanditMIPS, presents a randomized algorithm with complexity independent of the dimensionality, offering significant speedups in high-dimensional settings \[[4](http://arxiv.org/abs/2212.07551)\]. It uses adaptive sampling inspired by multi-armed bandits to estimate inner products efficiently \[[4](http://arxiv.org/abs/2212.07551)\]. Similarly, the work by \[[12](http://arxiv.org/abs/1812.06360)\] introduces a bandit-based approach that allows users to control the suboptimality of results with theoretical guarantees, without requiring any preprocessing \[[12](http://arxiv.org/abs/1812.06360)\].
+
+Locality Sensitive Hashing (LSH) has also been widely used for approximate MIPS \[[11](http://arxiv.org/abs/1405.5869)\]. However, the original LSH framework was found insufficient for solving MIPS, prompting the development of Asymmetric LSH (ALSH), which converts the problem into approximate near neighbor search \[[11](http://arxiv.org/abs/1405.5869)\]. NORM-RANGING LSH further improves upon this by addressing the normalization issue in real datasets, leading to lower query time complexity \[[17](http://arxiv.org/abs/1809.08782)\].
+
+Clustering-based approaches, such as spherical $k$-means, have also been explored for approximate MIPS \[[10](http://arxiv.org/abs/1507.05910)\]. These methods partition vectors into clusters and only search a subset of clusters during retrieval, reducing computational overhead \[[10](http://arxiv.org/abs/1507.05910)\]. The work by \[[18](http://arxiv.org/abs/2301.10622)\] extends this to streaming sparse vectors, proposing an algorithm called Sinnamon that efficiently retrieves top-k results while trading off memory, latency, and accuracy \[[18](http://arxiv.org/abs/2301.10622)\].
+
+In addition, quantization-based methods have been proposed to accelerate MIPS. NEQ (Norm-Explicit Quantization) improves upon existing vector quantization techniques by explicitly quantizing norms to reduce errors critical for inner product search \[[23](http://arxiv.org/abs/1911.04654)\]. This approach has shown significant improvements in performance across various datasets \[[23](http://arxiv.org/abs/1911.04654)\].
+
+Finally, the work by \[[13](http://arxiv.org/abs/2110.07131)\] introduces a novel algorithm, Simpfer, for reverse MIPS, which efficiently finds users interested in a given item by maintaining a lower-bound of the maximum inner product \[[13](http://arxiv.org/abs/2110.07131)\]. This approach has been shown to be significantly faster than existing methods \[[13](http://arxiv.org/abs/2110.07131)\].
+
+### References
+
+1. \[[1](http://arxiv.org/abs/2503.06882)\] Maximum Inner Product is Query-Scaled Nearest Neighbor [http://arxiv.org/abs/2503.06882]
+2. \[[3](http://arxiv.org/abs/1909.13459)\] Understanding and Improving Proximity Graph based Maximum Inner Product Search [http://arxiv.org/abs/1909.13459]
+3. \[[4](http://arxiv.org/abs/2212.07551)\] Faster Maximum Inner Product Search in High Dimensions [http://arxiv.org/abs/2212.07551]
+4. \[[10](http://arxiv.org/abs/1507.05910)\] Clustering is Efficient for Approximate Maximum Inner Product Search [http://arxiv.org/abs/1507.05910]
+5. \[[11](http://arxiv.org/abs/1405.5869)\] Asymmetric LSH (ALSH) for Sublinear Time Maximum Inner Product Search (MIPS) [http://arxiv.org/abs/1405.5869]
+6. \[[13](http://arxiv.org/abs/2110.07131)\] Reverse Maximum Inner Product Search: How to efficiently find users who would like to buy my item? [http://arxiv.org/abs/2110.07131]
+7. \[[17](http://arxiv.org/abs/1809.08782)\] Norm-Ranging LSH for Maximum Inner Product Search [http://arxiv.org/abs/1809.08782]
+8. \[[18](http://arxiv.org/abs/2301.10622)\] An Approximate Algorithm for Maximum Inner Product Search over Streaming Sparse Vectors [http://arxiv.org/abs/2301.10622]
+9. \[[23](http://arxiv.org/abs/1911.04654)\] Norm-Explicit Quantization: Improving Vector Quantization for Maximum Inner Product Search [http://arxiv.org/abs/1911.04654]

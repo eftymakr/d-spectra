@@ -1,0 +1,22 @@
+## Related Works
+
+Modern databases often trade strong transaction isolation for weak isolation levels to achieve high throughput and partition tolerance, which is a key design choice in distributed systems \[[1](http://arxiv.org/abs/2107.11458)\]. However, this trade-off has led to the emergence of isolation bugs, which can compromise data consistency \[[1](http://arxiv.org/abs/2107.11458)\]. Black-box testing has emerged as a prominent technique for detecting such bugs by verifying whether transaction histories adhere to prescribed isolation levels \[[1](http://arxiv.org/abs/2107.11458)\]. 
+
+Several studies have explored the efficiency of black-box isolation testing, particularly for weak isolation levels. For example, Plume was introduced as the first efficient and complete black-box checker for weak isolation levels, supporting read committed, read atomicity, and transactional causal consistency \[[3](https://www.semanticscholar.org/paper/cbe191bda20907994d45bc835d20446968370add)\]. It leverages vectors and tree clocks to accelerate isolation checking, demonstrating effectiveness in detecting anomalies in production databases \[[3](https://www.semanticscholar.org/paper/cbe191bda20907994d45bc835d20446968370add)\]. Similarly, MonkeyDB was designed as a mock storage system to test correctness under weak isolation levels, supporting key-value interfaces and SQL queries under various isolation levels \[[6](https://www.semanticscholar.org/paper/615ff2896b52bee2cbfd64ced324106a29b73397)\]. It uses logical specifications to compute possible return values for read operations, enabling robust testing of application resilience to weak isolation behaviors \[[6](https://www.semanticscholar.org/paper/615ff2896b52bee2cbfd64ced324106a29b73397)\].
+
+The complexity of isolation testing has also been a focus of research. While testing strong isolation levels is known to be NP-complete, weak isolation levels have been shown to be testable in polynomial time, enabling scalability of testing tools \[[1](http://arxiv.org/abs/2107.11458)\]. However, existing testers often have large polynomial complexity, limiting their applicability to large-scale workloads \[[1](http://arxiv.org/abs/2107.11458)\]. To address this, the paper introduces AWDIT, a highly-efficient and provably optimal tester for weak isolation levels, achieving time complexities of $O(n^(3/2))$, $O(n^(3/2))$, and $O(n \cdot k)$ for Read Committed (RC), Read Atomic (RA), and Causal Consistency (CC), respectively \[[1](http://arxiv.org/abs/2107.11458)\]. This represents a significant improvement over the state of the art. Furthermore, AWDIT is shown to be essentially optimal, with a conditional lower bound of $n^(3/2)$ for any weak isolation level between RC and CC \[[1](http://arxiv.org/abs/2107.11458)\].
+
+Efforts to improve the efficiency of isolation testing have also been explored in other works. For instance, Boosting End-to-End Database Isolation Checking via Mini-Transactions introduced Mini-Transactions (MTs) as compact transactions that execute faster than general workloads, reducing overhead during history generation and enabling efficient verification of strong isolation levels \[[5](http://arxiv.org/abs/2504.02344)\]. Additionally, Faster Algorithms for Testing under Conditional Sampling presented improved algorithms for identity and closeness testing, reducing sample and time complexities \[[9](http://arxiv.org/abs/1504.04103)\]. These advancements highlight the ongoing research into optimizing isolation testing for both weak and strong isolation levels.
+
+In summary, while existing tools and techniques have made progress in detecting and testing isolation bugs, the work presented in this paper introduces AWDIT, which significantly improves the efficiency and scalability of weak isolation testing \[[1](http://arxiv.org/abs/2107.11458)\].
+
+References:
+1. \[[1](http://arxiv.org/abs/2107.11458)\] Abstract
+2. \[[2](https://www.semanticscholar.org/paper/eaffef2e8d56d454e77f5b67ecd85ce69e8cc511)\] Document 2
+3. \[[3](https://www.semanticscholar.org/paper/cbe191bda20907994d45bc835d20446968370add)\] Document 3
+4. \[[4](http://arxiv.org/abs/2103.02830)\] Document 4
+5. \[[5](http://arxiv.org/abs/2504.02344)\] Document 5
+6. \[[6](https://www.semanticscholar.org/paper/615ff2896b52bee2cbfd64ced324106a29b73397)\] Document 6
+7. \[[7](http://arxiv.org/abs/1411.7346)\] Document 7
+8. \[[8](https://www.semanticscholar.org/paper/24991f8982dbf109ddc83e053132b61fc5722133)\] Document 8
+9. \[[9](http://arxiv.org/abs/1504.04103)\] Document 9

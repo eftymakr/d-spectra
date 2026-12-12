@@ -1,8 +1,8 @@
 # D-SPECTRA: what we did and what we found
 
-*State as of Nov 29, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, summary item 16); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both parts of the project: directed SPECTRA, the citation graphs and the selection experiments; and the DeepScholar-base reproduction with its frozen candidate pools. Every number in a table is generated directly from the result files listed in [section 5](#5-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
+*State as of Dec 12, 2026: sections 3.24–3.25, bug 5 and the notes that point to them were added on Nov 27–29, and section 3.26 on Dec 12; everything else is as of Nov 6. Every fitted result below was recomputed on Oct 29–30 after a bug in the model's optimizer was found and fixed (bug 4, summary item 16); only E3 and Appendix A were not rerun and still come from the buggy fits. E15–E22 (Oct 31–Nov 5) were run on the corrected code. The writer and judge have now been run on every frozen selection list for all three search seeds (Nov 2–6, sections 3.20–3.21). This document covers both parts of the project: directed SPECTRA, the citation graphs and the selection experiments; and the DeepScholar-base reproduction with its frozen candidate pools. Every number in a table is generated directly from the result files listed in [section 5](#5-files-and-how-to-reproduce); nothing is typed in by hand. Text numbers were checked against those tables.*
 
-> **Correction (Nov 24–29; bug 5).** Every report our writer produced on Nov 2–6 was cut at 512 generated tokens per model call. The judged numbers in summary items 19–20, sections 3.20–3.21 and section 4 item 4 therefore come from truncated reports; they are kept below as run and marked. The corrected rerun for search seed 0 is section 3.25: the nugget-coverage tie between our methods and the baseline holds, the oracle now separates from the baseline after Holm, and the statement that the judge is the limit is withdrawn. Nothing on recall (sections 3.1–3.19 and 3.22–3.24) is affected.
+> **Correction (Nov 24–29; bug 5).** Every report our writer produced on Nov 2–6 was cut at 512 generated tokens per model call. The judged numbers in summary items 19–20, sections 3.20–3.21 and section 4 item 4 therefore come from truncated reports; they are kept below as run and marked. The corrected rerun for search seed 0 is section 3.25: the nugget-coverage tie between our methods and the baseline holds, the oracle now separates from the baseline after Holm, and the statement that the judge is the limit is withdrawn. Search seed 1 was rerun the same way on Dec 10–11 and agrees (section 3.26). Nothing on recall (sections 3.1–3.19 and 3.22–3.24) is affected.
 
 ## Contents
 
@@ -50,11 +50,11 @@
 | E23 | Selection on the half-density graphs | All 63 graphs with half of the citations, three random thinnings, refitted | Does the capacity control that helps prediction at half density (E22) also help selection there? |
 | **Judged** | **The writer and judge on every frozen list** | **Seed 0, 63 queries, 9 systems through the same writer and the same local judge; then seeds 1 and 2, 8 systems each** | **The endpoint the proxy stood in for: judged nugget coverage against DeepScholar-base's own picks, at a third of the tokens** |
 | E18 | The fitted modes as the report's taxonomy | The three graph lists, same writer and judge | Does organising the report by the spectral modes help? (null by construction, 3.21) |
-| Judged, corrected | The writer rerun without the 512-token cap (bug 5) | Seed 0, the 43 held-out queries, 8 systems, same writer and judge | Do the judged conclusions survive complete reports? |
+| Judged, corrected | The writer rerun without the 512-token cap (bug 5) | Seed 0, then seed 1; the 43 held-out queries, 8 systems, same writer and judge | Do the judged conclusions survive complete reports, and a second seed? |
 
 **Main results:**
 
-Items 1–18 and 21–24 are on the proxy metric: recall of the references the human authors cited in the related-work section (E21 also uses the graph's own citations as ground truth; E22 is held-out citation prediction only). Items 19–20 are the judged evaluation: every frozen list through the same writer and the same local judge (sections 3.20–3.21). **Items 19–20 were computed on reports cut short by bug 5; item 25 is the corrected rerun.**
+Items 1–18 and 21–24 are on the proxy metric: recall of the references the human authors cited in the related-work section (E21 also uses the graph's own citations as ground truth; E22 is held-out citation prediction only). Items 19–20 are the judged evaluation: every frozen list through the same writer and the same local judge (sections 3.20–3.21). **Items 19–20 were computed on reports cut short by bug 5; items 25–26 are the corrected reruns.**
 
 1. **Main result (E6, 43 held-out queries, matched budget B = kept, about 21 papers).** D-SPECTRA recovers **0.120** of the human-cited references. DeepScholar-base's own picks recover **0.047** (+0.073, better on 29 queries and worse on 5, p < 0.001). Fixed-k gets **0.059** (p < 0.001), and relevance-only selection over the same expanded graph, the main ablation in its α = 1 reading, gets **0.090** (+0.030, 22 vs 5 queries, p = 0.006). D-SPECTRA also beats Vendi, semantic modes and symmetrized SPECTRA (p ≤ 0.038). Averaged over the three search seeds with a Holm correction over 16 comparisons (E12), D-SPECTRA (0.115) still beats relevance only (0.090, Holm p = 0.030), fixed-k and DeepScholar-base's picks (0.044).
 2. **But it is not the best method.** It ties most-cited (0.096, p = 0.19). Plain spectral baselines do as well or better: USVT 0.138 (D-SPECTRA −0.018, p = 0.066; USVT ahead at B = 20, 30 and 45, p ≤ 0.036) and raw SVD 0.134 (−0.014, p = 0.087). Seed-averaged: D-SPECTRA vs USVT −0.020, Holm p = 0.28.
@@ -99,7 +99,8 @@ Items 1–18 and 21–24 are on the proxy metric: recall of the references the h
 22. **E21: giving the query its own fitted citing role is the best selector against graph ground truth and changes nothing against the human one.** On 1,260 pseudo-queries (pool papers removed from their graph, their in-graph references as the target) a ridge map from text to the fitted citing factors recovers 0.303 at B = 15 (mixed with relevance) against 0.281 for SPECTRA co-citation and 0.244 for USVT co-citation + relevance, winning on 31–42 of 43 held-out graphs (Holm p < 0.001). On the 43 real queries, with the human-cited references as the target, it gets 0.165 against 0.175 and 0.168 (Holm p ≥ 0.64). By the rule written beforehand, the gap that remains is in the human reference lists, not in the predictor.
 23. **E22: capacity control starts to matter at half the citations, and the benchmark's graphs sit just above that density.** Refitting the η grid with half of each graph's citations (2,370 instead of 4,704), the smallest model on the grid (d_ev ≈ 4) beats η = 0 (d_ev ≈ 30) on 52 of 63 graphs, by +0.011 held-out AUC (Holm p < 0.001 against the full graphs' −0.001), and the best η is −0.1 on 47 of 63 graphs. At a quarter and a tenth of the citations the frontier turns U-shaped: η = 0 is best again, the intermediate capacities are 0.02–0.13 AUC worse, and the smallest model loses outright at a tenth (−0.083, 59 of 63 graphs). The density at which SPECTRA's η would have changed our fits is a factor of two below DeepScholar-Bench's graphs, and only there; thinner graphs are not helped by the penalty either.
 24. **E23: at half density, the smaller model that predicts better selects worse.** On three random thinnings to half the citations, choosing η by held-out links (d_ev 7.4 instead of 30.3) lowers D-SPECTRA's held-out recall from 0.128 to 0.099 (7 wins / 25 losses, Holm p = 0.004); d_ev = 8 and the query link are not significantly different from η = 0. The model-based link scores lose less from thinning than the count-based ones (SPECTRA co-citation 0.168 → 0.154, USVT co-citation 0.175 → 0.148) and become nominally the best, not significantly (+0.008, Holm p = 0.23). E22's capacity benefit is confined to prediction.
-25. **Judged, corrected (bug 5): the tie between the methods holds on complete reports, and the oracle separates.** With the cap removed (introductions of 520–569 words instead of 385–406), seed 0, 43 held-out queries: nugget coverage is 0.052 for the baseline, 0.048–0.071 for our six methods (every Holm p = 1.0; D-SPECTRA −0.001, 5 wins / 5 losses) and 0.144 for the oracle (+0.091, 15 / 2, Holm p = 0.005; on the truncated reports +0.046, Holm 0.087). Reference coverage is above the baseline for every graph method (+0.074 to +0.103, uncorrected p ≤ 0.007) and coverage relevance by +0.19 to +0.25. Item 19's tie stands for the methods; its explanation does not: this writer and judge do resolve a retrieval difference as large as the oracle's once the reports are complete. Seeds 1–2 are not rerun, and the GPT-4.1 rejudge of the corrected reports is pending.
+25. **Judged, corrected (bug 5): the tie between the methods holds on complete reports, and the oracle separates.** With the cap removed (introductions of 520–569 words instead of 385–406), seed 0, 43 held-out queries: nugget coverage is 0.052 for the baseline, 0.048–0.071 for our six methods (every Holm p = 1.0; D-SPECTRA −0.001, 5 wins / 5 losses) and 0.144 for the oracle (+0.091, 15 / 2, Holm p = 0.005; on the truncated reports +0.046, Holm 0.087). Reference coverage is above the baseline for every graph method (+0.074 to +0.103, uncorrected p ≤ 0.007) and coverage relevance by +0.19 to +0.25. Item 19's tie stands for the methods; its explanation does not: this writer and judge do resolve a retrieval difference as large as the oracle's once the reports are complete. The GPT-4.1 rejudge of the corrected reports is pending.
+26. **Judged, corrected, search seed 1: the same answer.** The corrected writer and the same judge on seed 1 (43 held-out queries, eight systems), by rules written before the run. Averaged over seeds 0 and 1, nugget coverage is 0.059 for the baseline, 0.050–0.073 for the six methods (every difference within −0.010 to +0.013, every Holm p ≥ 0.41) and 0.134 for the oracle (+0.073, 17 wins / 2 losses, Holm p = 0.001). On seed 1 alone the oracle is +0.054 (11 / 1, Holm p = 0.020) and no method separates. Reference coverage is above the baseline for every graph list in seed 1 (+0.069 to +0.118, uncorrected p ≤ 0.010) and coverage relevance by +0.14 to +0.24. All four predictions hold. Seed 2 is not rerun.
 
 ---
 
@@ -113,7 +114,7 @@ For each query, D-SPECTRA builds a local **directed citation graph** (the search
 | 2. Per-query graphs, fit directed SPECTRA and raw SVD; gate: d_ev must correlate with judged coverage | **Done; the gate fails.** Graphs and fits for all 63 queries × 3 search seeds. On recall, higher d_ev(S) goes with lower recall; on the judge's nugget coverage of DeepScholar-base's reports, d_ev(S) does not track it (ρ = −0.07 and −0.03). It tracks claim coverage weakly (E12) |
 | 3. Selection-only D-SPECTRA with core ablations | **Done on the proxy** (E6, E8–E17) **and judged on seed 0** (3.20): the judge does not separate D-SPECTRA from the baseline or from any other method. Selection lists for every frozen method and the oracle are exported for all three seeds (E12) |
 | 4. Closed-loop acquisition and stopping | Not started; the "coverage lost by stopping early" diagnostic is therefore not done either |
-| 5. Full runs, seeds, significance, judge spot-checks | **Partly.** Three search seeds and three fit seeds, Holm-corrected paired tests on recall (E12); writer and judge on every frozen list for seed 0 with Holm-corrected paired tests and the cost–coverage frontier (3.20). Seeds 1–2 were judged on Nov 5–6, on truncated reports (bug 5); the corrected rerun covers seed 0 (3.25). Not done: blinded judge spot-checks, a second backbone, the public release |
+| 5. Full runs, seeds, significance, judge spot-checks | **Partly.** Three search seeds and three fit seeds, Holm-corrected paired tests on recall (E12); writer and judge on every frozen list for seed 0 with Holm-corrected paired tests and the cost–coverage frontier (3.20). Seeds 1–2 were judged on Nov 5–6, on truncated reports (bug 5); the corrected rerun covers seeds 0 and 1 (3.25, 3.26). Not done: blinded judge spot-checks, a second backbone, the public release |
 
 ---
 
@@ -370,6 +371,13 @@ The one place the spectral modes could help the *report* rather than the *list*:
 - **Rules:** those of the first judged run (`rules/judged_rules.md`), unchanged: nugget coverage primary; each system against the baseline rerun, Holm over the seven; USVT co-citation + relevance against D-SPECTRA and against relevance only, Holm over 2; the other metrics without a claim.
 - **Two judge-server failures on the way**, neither touching a score: the chain script waited on the server process and stalled for 23 hours (Nov 26–27), and one long report's claim-coverage request grew past 8,192 tokens and crashed vLLM 0.6.3 (fixed with `--max-seq-len-to-capture 12288`; the two affected metrics of two systems were rerun).
 - **Code:** `judge/judge_fix_chain.sh`, `judge_fix_chain2.sh`, `judge_fix_chain3.sh` → `judge/results/writerfix_s0/`; `scripts/judged_fix_eval.py` → `results/judged_fix/` (`rows.csv`, `tests.csv`).
+
+### The corrected writer and judge on search seed 1
+
+- **Why:** 3.25 is one search seed. Seed 1 was taken because it is the next in order, a choice made before any seed-1 result on complete reports existed.
+- **Rules, written before the run** (`rules/seed1_fix_rules.md`, Dec 10). The corrected writer on the seed-1 lists of the same eight systems, the 43 held-out queries only, two passes; the same judge and five metrics. Two readings: seed 1 alone, and seeds 0 and 1 averaged per query. Family 1 (primary, on the average): each of the seven systems against the baseline rerun on nugget coverage, paired Wilcoxon, Holm over 7. Family 2: USVT co-citation + relevance against D-SPECTRA and against relevance only, Holm over 2. Other metrics without a claim. Predictions: (1) the oracle separates after Holm on the average and by at least +0.05 on seed 1 alone; (2) no method separates, every difference within ±0.03 on the average; (3) reference coverage and coverage relevance are above the baseline for every graph list on seed 1; (4) USVT co-citation + relevance and D-SPECTRA do not differ.
+- **Run:** all 344 reports written with no failure and no truncation; every metric judged at the first attempt (Dec 10–11).
+- **Code:** `judge/seed1_fix_chain.sh` → `judge/inputs_fix/s1/`, `judge/results/writerfix_s1/`; `scripts/judged_fix_seeds.py` → `results/judged_fix_s1/` (`rows.csv`, `avg.csv`, `tests.csv`, `summary.md`).
 
 ### Decisions and settings
 
@@ -1083,7 +1091,7 @@ The lists were regenerated after bug 4 and reproduce the held-out recall of the 
 
 ### 3.20 The judged evaluation of the selection lists
 
-> **These numbers come from truncated reports (bug 5; see the correction at the top).** They are kept as run. The corrected seed-0 rerun is 3.25; seeds 1 and 2 are not rerun.
+> **These numbers come from truncated reports (bug 5; see the correction at the top).** They are kept as run. The corrected reruns are 3.25 (seed 0) and 3.26 (seed 1); seed 2 is not rerun.
 
 Nine systems, search seed 0, the same writer and the same local judge for all (rules and set-up in section 2). The baseline is DeepScholar-base's own kept lists rerun through that writer, not the original DeepScholar-base reports (3.11).
 
@@ -1213,7 +1221,39 @@ Search seed 0, the 43 held-out queries, eight systems; the same writer without t
 - **The oracle separates.** 0.144 against 0.053 on its 42 queries (+0.091, 15 wins / 2 losses, Holm p = 0.005). On the truncated reports the same test gave +0.046 and Holm 0.087. The oracle's reports gained the most from the restored text (0.089 → 0.144, 14 queries up and 1 down); the other lists moved by at most +0.012.
 - **What this changes in 3.20's reading.** "A metric averaging 0.04–0.09 cannot resolve these differences" was half right. With complete reports this writer and judge do resolve a retrieval difference of the oracle's size, so the instrument is not blind. The differences between our methods and the baseline are not there on nugget coverage, at a sample that detects +0.09 and has no power for ±0.02.
 - **Reference coverage and coverage relevance keep their direction and grow.** Every graph method is above the baseline on reference coverage (+0.074 to +0.103, uncorrected p ≤ 0.007; on the truncated reports +0.047 to +0.088) and on coverage relevance (+0.19 to +0.25). Claim coverage is 0.01–0.08 lower for the graph lists and citation precision within ±0.06, none significant.
-- **Limits.** One search seed (seeds 1 and 2 are not rerun, so 3.20's three-seed tables remain truncated-report results); one writer and one local judge; document importance and organization unavailable. The GPT-4.1 rejudge (`judge/gpt_rejudge/`) judged the truncated Qwen reports in its Qwen column, so its comparison of the Qwen writer with GPT-4.1-mini mixes model strength with truncation; the corrected reports are in `judge/inputs_fix/s0/` and have not been rejudged with GPT-4.1.
+- **Limits.** One search seed here (seed 1 is 3.26; seed 2 is not rerun, so 3.20's three-seed tables remain truncated-report results); one writer and one local judge; document importance and organization unavailable. The GPT-4.1 rejudge (`judge/gpt_rejudge/`) judged the truncated Qwen reports in its Qwen column, so its comparison of the Qwen writer with GPT-4.1-mini mixes model strength with truncation; the corrected reports are in `judge/inputs_fix/s0/` and have not been rejudged with GPT-4.1.
+
+
+### 3.26 The corrected reports on search seed 1
+
+The same writer and judge as 3.25 on the seed-1 lists (rules and set-up in section 2).
+
+{{T:Judged fix seeds: seeds 0 and 1 averaged, mean scores on the held-out queries}}
+
+{{T:Judged fix seeds: seeds 0 and 1 averaged, each method vs the DeepScholar-base rerun on nugget coverage...}}
+
+{{T:Judged fix seeds: seeds 0 and 1 averaged, USVT co-citation + relevance vs D-SPECTRA...}}
+
+{{T:Judged fix seeds: seeds 0 and 1 averaged, every metric vs the DeepScholar-base rerun...}}
+
+{{T:Judged fix seeds: seed 1 alone, mean scores on the held-out queries}}
+
+{{T:Judged fix seeds: seed 1 alone, each method vs the DeepScholar-base rerun on nugget coverage...}}
+
+{{T:Judged fix seeds: seed 1 alone, USVT co-citation + relevance vs D-SPECTRA...}}
+
+{{T:Judged fix seeds: seed 1 alone, every metric vs the DeepScholar-base rerun...}}
+
+{{T:Judged fix seeds: per-seed means (seed 0 / seed 1)}}
+
+**Takeaways (seed 1), scored against the rules.**
+
+- **Prediction 1 (the oracle separates) holds.** Averaged over the two seeds the oracle is at 0.134 against 0.061 for the baseline on its 42 queries (+0.073, 17 wins / 2 losses, Holm p = 0.001). On seed 1 alone it is +0.054 (11 / 1, Holm p = 0.020), above the +0.05 the rule asked for and smaller than seed 0's +0.091.
+- **Prediction 2 (no method separates) holds.** On the average the six methods are at 0.050–0.073 against 0.059, every difference between −0.010 and +0.013, every Holm p ≥ 0.41. On seed 1 alone every Holm p is ≥ 0.37. The ordering of the methods is not stable: query link + relevance and relevance only were nominally highest in seed 0, fixed-k and co-citation + relevance in seed 1.
+- **Prediction 3 (reference coverage and coverage relevance) holds.** On seed 1 every graph list is above the baseline on reference coverage (+0.069 to +0.118, uncorrected p ≤ 0.010) and on coverage relevance (+0.14 to +0.24, p ≤ 0.023).
+- **Prediction 4 holds.** USVT co-citation + relevance and D-SPECTRA do not differ (+0.006 on the average, Holm 0.92). The seed-0 gap between USVT co-citation + relevance and relevance only (−0.023) is −0.011 on the average (Holm 0.13) and zero in seed 1.
+- **By the decision rule, 3.25's conclusions are stated for two seeds:** on complete reports the selection methods tie the baseline on nugget coverage, the oracle is separable from it, and the graph lists gain on reference coverage and coverage relevance at a third of the tokens.
+- **Limits.** Two of three search seeds; one writer and one local judge; organization and document importance not available.
 
 ---
 
@@ -1256,7 +1296,7 @@ Search seed 0, the 43 held-out queries, eight systems; the same writer without t
    - 41 of the 43 held-out queries have a reachable reference; seed-averaged tables count all 43.
    - E3, Appendix A and the E5 diagnostics were seen during design and were not rerun after bug 4.
    - F(S) deviates from the proposal in two documented ways (relevance term divided by B, z_k normalised by each mode's relevant mass) and the per-mode occupancy is σ/Σσ rather than SPECTRA's σ²/Σσ², as proposed.
-   - Not done from the proposal: the closed loop (step 4) and its "coverage lost by stopping early" diagnostic; ResearchQA and DeepResearch Bench II; a second backbone; blinded judge spot-checks; citation lookups charged against a matched budget. The corrected writer (bug 5) has been run on search seed 0 only.
+   - Not done from the proposal: the closed loop (step 4) and its "coverage lost by stopping early" diagnostic; ResearchQA and DeepResearch Bench II; a second backbone; blinded judge spot-checks; citation lookups charged against a matched budget. The corrected writer (bug 5) has been run on search seeds 0 and 1 only.
 
 ---
 
@@ -1308,7 +1348,7 @@ Paths are relative to the repository root. Scripts cited as `judge/<name>` are i
 
 ## 6. Open items
 
-- **Judged:** seeds 0–2 were judged on truncated reports (3.20); the corrected rerun is done for seed 0 (3.25). Open: the corrected writer and judge on seeds 1 and 2, and the GPT-4.1 rejudge of `judge/inputs_fix/s0/`.
+- **Judged:** seeds 0–2 were judged on truncated reports (3.20); the corrected rerun is done for seeds 0 and 1 (3.25, 3.26). Open: the corrected writer and judge on seed 2, and the GPT-4.1 rejudge of `judge/inputs_fix/`.
 - **Document importance:** not computed. The free OpenAlex key allows about 1,000 title lookups a day; the eight corrected systems need over 3,000, plus the human reference lists. It needs a lookup cache spread over about a week, or a few dollars of OpenAlex credit.
 - **E24, the baseline's LLM filter on our expanded candidates** (`rules/e24_llm_filter_rules.md`): run with our harness, not analysed. Its replication check on the pool missed one of its two criteria (papers kept 26.5 against 21.1, limit ±5; recall 0.049 against 0.045 passed), and the rule stops the analysis until the harness matches the baseline wrapper. 39 of the 43 held-out queries completed in the expanded arm. Outputs: `outputs/filter_pool/s0/`, `outputs/filter_expanded/s0/`; the check: `scripts/e24_replication_check.py` → `results/e24/replication_check.md`.
 - **Still open from the proposal:** the closed loop (step 4) against relevance-driven expansion at equal lookups, with the stopping diagnostic; ResearchQA (a stratified 200-question sample) and DeepResearch Bench II; blinded spot-checks of the judge; citation lookups charged against a matched budget; the public release.

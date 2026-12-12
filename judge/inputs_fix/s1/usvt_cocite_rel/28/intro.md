@@ -1,0 +1,26 @@
+## Related Works
+
+Federated learning (FL) has emerged as a promising paradigm for training machine learning models on decentralized data while preserving privacy \[[5](http://arxiv.org/abs/1912.04977)\]. In FL, a central server coordinates the training of a global model using updates from multiple clients, each holding their own private data \[[5](http://arxiv.org/abs/1912.04977)\]. However, the heterogeneity of data distributions across clients poses significant challenges to model convergence and accuracy \[[5](http://arxiv.org/abs/1912.04977)\]. This issue is further compounded by the non-IID (non-independent and identically distributed) nature of data in many real-world scenarios, which can lead to substantial performance degradation \[[5](http://arxiv.org/abs/1912.04977)\]. 
+
+Several studies have explored strategies to improve the communication efficiency and convergence of FL algorithms. For example, structured and sketched updates have been proposed to reduce the uplink communication costs by compressing model updates before transmission \[[2](http://arxiv.org/abs/1610.05492)\]. Similarly, adaptive optimization methods such as Adagrad, Adam, and Yogi have been adapted for federated settings to improve performance under heterogeneous data conditions \[[3](http://arxiv.org/abs/2003.00295)\]. These methods aim to address the convergence issues that arise when clients have varying data distributions and computational capabilities \[[3](http://arxiv.org/abs/2003.00295)\].
+
+Client selection has also been investigated as a means to enhance the efficiency of FL. FedCS, for instance, actively manages clients based on their resource conditions, allowing the server to aggregate more client updates and accelerate model improvement \[[4](http://arxiv.org/abs/1804.08333)\]. This approach is particularly useful in mobile edge computing environments where clients may have limited computational resources or face poor network conditions \[[4](http://arxiv.org/abs/1804.08333)\].
+
+To address the challenges of non-IID data, several works have proposed novel optimization objectives and algorithms. For example, q-Fair Federated Learning (q-FFL) introduces a fairness-aware objective that encourages a more uniform accuracy distribution across devices \[[6](http://arxiv.org/abs/1905.10497)\]. Similarly, FedProx generalizes FedAvg to handle statistical and system heterogeneity by incorporating a proximal term that allows for variable client participation \[[10](http://arxiv.org/abs/1812.06127)\]. These methods demonstrate that accounting for data and system heterogeneity is essential for achieving robust convergence in FL.
+
+In addition to addressing convergence, recent works have focused on improving the fairness of FL models. For example, the q-FedAvg algorithm, which is designed to work with q-FFL, ensures that the model performance is more uniform across clients \[[6](http://arxiv.org/abs/1905.10497)\]. Furthermore, the SCAFFOLD algorithm introduces control variates to reduce the drift between client updates, leading to faster convergence and fewer communication rounds \[[15](http://arxiv.org/abs/1910.06378)\]. These approaches highlight the importance of addressing both statistical and communication challenges in FL.
+
+The problem of class imbalance in FL has also been explored, with methods such as Ratio Loss proposed to mitigate its impact \[[22](https://www.semanticscholar.org/paper/2f970d898fead11c2504ba8f19e2ac919510a56b)\]. This loss function helps to balance the contributions of different classes during training, improving the overall performance of the model. 
+
+In summary, the related works demonstrate that FL faces significant challenges due to data heterogeneity and non-IID distributions, and various strategies have been proposed to address these issues. These include communication-efficient methods, adaptive optimization techniques, client selection strategies, fairness-aware objectives, and class imbalance mitigation approaches. These contributions form the foundation for the proposed CHASe method, which aims to improve the effectiveness and efficiency of federated active learning by addressing the heterogeneity of data distribution and model parameters \[[1](http://arxiv.org/abs/1812.01097)\].
+
+### References
+
+1. \[[5](http://arxiv.org/abs/1912.04977)\] Document 5: Advances and Open Problems in Federated Learning  
+2. \[[2](http://arxiv.org/abs/1610.05492)\] Document 2: Federated Learning: Strategies for Improving Communication Efficiency  
+3. \[[3](http://arxiv.org/abs/2003.00295)\] Document 3: Adaptive Federated Optimization  
+4. \[[4](http://arxiv.org/abs/1804.08333)\] Document 4: Client Selection for Federated Learning with Heterogeneous Resources in Mobile Edge  
+5. \[[6](http://arxiv.org/abs/1905.10497)\] Document 6: Fair Resource Allocation in Federated Learning  
+6. \[[10](http://arxiv.org/abs/1812.06127)\] Document 10: Federated Optimization in Heterogeneous Networks  
+7. \[[15](http://arxiv.org/abs/1910.06378)\] Document 15: SCAFFOLD: Stochastic Controlled Averaging for On-Device Federated Learning  
+8. \[[22](https://www.semanticscholar.org/paper/2f970d898fead11c2504ba8f19e2ac919510a56b)\] Document 22: Addressing Class Imbalance in Federated Learning

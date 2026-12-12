@@ -1,0 +1,8 @@
+{
+ "query": "041_2504.19283v1",
+ "n_papers": 18,
+ "n_linked": 18,
+ "seconds": 38.188639879226685,
+ "usage": "{'taxonomize_lm': LMStats.TotalUsage(prompt_tokens=289612, completion_tokens=98475, total_tokens=388087, total_cost=0.0, cached_prompt_tokens=0, cache_creation_tokens=0), 'generation_lm': LMStats.TotalUsage(prompt_tokens=166362, completion_tokens=23596, total_tokens=189958, total_cost=0.0, cached_prompt_tokens=0, cache_creation_tokens=0)}",
+ "mode_groups": null
+}

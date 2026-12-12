@@ -16,10 +16,10 @@ Systems: `dsbase_rerun` (DeepScholar-base's own kept papers, rewritten by the sa
 | `deepscholar-bench-local-judge.patch` | Our changes to DeepScholar-Bench's evaluation code |
 | `inputs/s{0,1,2}/<system>/<query>/` | The reports the judge read: `final_report.md`, `intro.md`, `paper.csv`, `stats.json` |
 | `inputs/dsbase_s0/` | DeepScholar-base's own reports, arranged for the judge (`../scripts/to_judge_format.py`) |
-| `inputs_fix/s0/<system>/<query>/` | The same eight systems rewritten without the 512-token cap (search seed 0) |
+| `inputs_fix/s{0,1}/<system>/<query>/` | The same eight systems rewritten without the 512-token cap (search seeds 0 and 1; seed 1 has the held-out queries only) |
 | `results/writer_s{0,1,2}/<system>/<metric>/` | Judge outputs on `inputs/` |
 | `results/dsbase_s0/` | Judge outputs on DeepScholar-base's own reports |
-| `results/writerfix_s0/<system>/<metric>/` | Judge outputs on `inputs_fix/s0/`, held-out queries |
+| `results/writerfix_s{0,1}/<system>/<metric>/` | Judge outputs on `inputs_fix/`, held-out queries |
 | `gpt_rejudge/` | A rejudge of search seed 0 with GPT-4.1 ([gpt_rejudge/README.md](gpt_rejudge/README.md)) |
 
 In every results folder, `<metric>/deepscholar_base.csv` has the per-query scores and
@@ -53,18 +53,20 @@ EVALS="nugget_coverage reference_coverage" bash scripts/run_judge.sh writer/s0/d
 ```
 
 Summaries and tests: `../scripts/judged_eval.py` (seed 0), `../scripts/judged_seeds.py` (seeds 0–2)
-and `../scripts/judged_fix_eval.py` (corrected reports), which write `../results/judged/`,
-`../results/judged_s12/` and `../results/judged_fix/`.
+`../scripts/judged_fix_eval.py` (corrected reports, seed 0) and `../scripts/judged_fix_seeds.py`
+(corrected reports, seeds 0 and 1), which write `../results/judged/`,
+`../results/judged_s12/`, `../results/judged_fix/` and `../results/judged_fix_s1/`.
 
 ## Status of the judged results
 
 - **Truncated reports.** The reports in `inputs/s{0,1,2}/` and their scores in
   `results/writer_s{0,1,2}/` were cut at 512 generated tokens per writer call
   (see the correction note at the top of [the results document](../docs/D-SPECTRA_results_full.md)). They are kept as run.
-- **Corrected reports.** `inputs_fix/s0/` and `results/writerfix_s0/` are search seed 0 on the 43
+- **Corrected reports.** `inputs_fix/s{0,1}/` and `results/writerfix_s{0,1}/` are search seeds 0 and 1 on the 43
   held-out queries (rows 20–62), with five metrics: nugget coverage, reference coverage, citation
   precision, claim coverage and coverage relevance. `results/writerfix_s0/judge_fix.progress` is
-  the run log. Seeds 1 and 2 have not been rerun with the corrected writer.
+  the run log for seed 0 and `results/writerfix_s1/seed1_fix.progress` for seed 1. Seed 2 has not
+  been rerun with the corrected writer. Tests over both seeds: `../results/judged_fix_s1/summary.md`.
 - **Organization** is 0.5 on every report with this judge and was not rerun.
 - **Document importance** is not available for the corrected reports. The metric looks every cited
   title up on OpenAlex, and a free key allows about 1,000 lookups a day. Only the oracle's run

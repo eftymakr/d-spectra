@@ -1,0 +1,40 @@
+## Related Works
+
+Personalized outfit generation has been a focal point in recent fashion technology research, with a growing emphasis on generating compatible and personalized fashion items. Early approaches to outfit recommendation were constrained by pre-defined outfit sets or simple item compatibility rules, limiting their ability to address diverse user preferences \[[1](http://arxiv.org/abs/1905.01866)\]. More recent work has introduced generative models to create new outfits based on user preferences or partial inputs, enabling greater flexibility and personalization \[[2](http://arxiv.org/abs/2402.17279)\]. However, these models often suffer from limitations in diversity and reliance on supervised learning paradigms, which can hinder their adaptability to real-world scenarios \[[3](http://arxiv.org/abs/2211.16353)\].
+
+Several studies have explored the use of deep learning and generative models for outfit generation. For instance, the POG model \[[1](http://arxiv.org/abs/1905.01866)\] leverages Transformer architecture to connect user preferences with outfit generation, demonstrating improved compatibility and personalization metrics. Similarly, the COutfitGAN framework \[[12](http://arxiv.org/abs/2502.08674)\] introduces a comprehensive outfit generation pipeline that includes a pyramid style extractor and a UNet-based discriminator, achieving high-quality and compatible outfit synthesis. These models primarily focus on compatibility and visual realism but often lack mechanisms for incorporating user preferences or diversity in generated outfits.
+
+To address the limitations of supervised learning, some researchers have proposed unsupervised or semi-supervised approaches. The work in \[[16](http://arxiv.org/abs/2109.08052)\] introduces a semi-supervised learning approach for fashion compatibility prediction, leveraging large unlabeled fashion corpora to create pseudo-outfits during training. This method significantly reduces the need for extensive labeled data while maintaining performance comparable to fully supervised methods. Similarly, the Hierarchical Fashion Graph Network (HFGN) \[[15](http://arxiv.org/abs/2005.12566)\] unifies fashion compatibility modeling and personalized outfit recommendation by integrating user-outfit and outfit-item relationships within a hierarchical graph structure, leading to more accurate and personalized recommendations.
+
+Recent advances in diffusion models have also contributed to the field. The DiFashion model \[[2](http://arxiv.org/abs/2402.17279)\] employs diffusion-based generation to produce high-fidelity and visually compatible outfits, guided by user-specific conditions. This approach enhances the alignment between generated images and user preferences through Classifier-Free-Guidance. Additionally, the work in \[[25](http://arxiv.org/abs/1902.01096)\] introduces a two-stage framework for fashion image inpainting, ensuring visual compatibility and diversity in generated outfits. This method disentangles shape and appearance generation, leading to more realistic and varied results.
+
+To further improve personalization and user alignment, the work in \[[8](http://arxiv.org/abs/2409.12150)\] presents a framework that fine-tunes large language models (LLMs) for image-guided outfit recommendation, incorporating direct preference optimization. This approach enables the model to adapt to user preferences without requiring task-specific reward functions. Similarly, the DreamDPO framework \[[4](http://arxiv.org/abs/2502.04370)\] aligns text-to-3D generation with human preferences through direct preference optimization, reducing reliance on precise pointwise quality evaluations while enabling fine-grained controllability.
+
+In summary, the field of personalized outfit generation has evolved from rule-based systems to sophisticated generative models, with increasing emphasis on compatibility, diversity, and personalization. These advancements highlight the importance of integrating user preferences, leveraging large-scale datasets, and employing advanced learning paradigms to improve the effectiveness of outfit generation systems.
+
+References:
+1. \[[1](http://arxiv.org/abs/1905.01866)\] POG: Personalized Outfit Generation for Fashion Recommendation at Alibaba iFashion [http://arxiv.org/abs/1905.01866]
+2. \[[2](http://arxiv.org/abs/2402.17279)\] Diffusion Models for Generative Outfit Recommendation [http://arxiv.org/abs/2402.17279]
+3. \[[3](http://arxiv.org/abs/2211.16353)\] Outfit Generation and Recommendation - An Experimental Study [http://arxiv.org/abs/2211.16353]
+4. \[[4](http://arxiv.org/abs/2502.04370)\] DreamDPO: Aligning Text-to-3D Generation with Human Preferences via Direct Preference Optimization [http://arxiv.org/abs/2502.04370]
+5. \[[5](http://arxiv.org/abs/1906.07273)\] Coherent and controllable outfit generation [http://arxiv.org/abs/1906.07273]
+6. \[[6](http://arxiv.org/abs/1807.03133)\] Outfit Generation and Style Extraction via Bidirectional LSTM and Autoencoder [http://arxiv.org/abs/1807.03133]
+7. \[[7](http://arxiv.org/abs/2502.00992)\] FCBoost-Net: A Generative Network for Synthesizing Multiple Collocated Outfits via Fashion Compatibility Boosting [http://arxiv.org/abs/2502.00992]
+8. \[[8](http://arxiv.org/abs/2409.12150)\] Decoding Style: Efficient Fine-Tuning of LLMs for Image-Guided Outfit Recommendation with Preference [http://arxiv.org/abs/2409.12150]
+9. \[[9](http://arxiv.org/abs/1906.06619)\] Generating Diverse and Informative Natural Language Fashion Feedback [http://arxiv.org/abs/1906.06619]
+10. \[[10](http://arxiv.org/abs/2404.13846)\] Filtered Direct Preference Optimization [http://arxiv.org/abs/2404.13846]
+11. \[[11](http://arxiv.org/abs/1806.08977)\] Explainable Outfit Recommendation with Joint Outfit Matching and Comment Generation [http://arxiv.org/abs/1806.08977]
+12. \[[12](http://arxiv.org/abs/2502.08674)\] COutfitGAN: Learning to Synthesize Compatible Outfits Supervised by Silhouette Masks and Fashion Styles [http://arxiv.org/abs/2502.08674]
+13. \[[13](http://arxiv.org/abs/2304.08098)\] Transformer-Based Graph Neural Networks for Outfit Generation [http://arxiv.org/abs/2304.08098]
+14. \[[14](http://arxiv.org/abs/2502.06827)\] Learning to Synthesize Compatible Fashion Items Using Semantic Alignment and Collocation Classification: An Outfit Generation Framework [http://arxiv.org/abs/2502.06827]
+15. \[[15](http://arxiv.org/abs/2005.12566)\] Hierarchical Fashion Graph Network for Personalized Outfit Recommendation [http://arxiv.org/abs/2005.12566]
+16. \[[16](http://arxiv.org/abs/2109.08052)\] Semi-Supervised Visual Representation Learning for Fashion Compatibility [http://arxiv.org/abs/2109.08052]
+17. \[[17](http://arxiv.org/abs/1908.08847)\] Generating High-Resolution Fashion Model Images Wearing Custom Outfits [http://arxiv.org/abs/1908.08847]
+18. \[[18](http://arxiv.org/abs/2008.01437)\] Addressing the Cold-Start Problem in Outfit Recommendation Using Visual Preference Modelling [http://arxiv.org/abs/2008.01437]
+19. \[[19](http://arxiv.org/abs/2402.05941)\] Character-based Outfit Generation with Vision-augmented Style Extraction via LLMs [http://arxiv.org/abs/2402.05941]
+20. \[[20](http://arxiv.org/abs/2005.06584)\] Fashion Recommendation and Compatibility Prediction Using Relational Network [http://arxiv.org/abs/2005.06584]
+21. \[[21](http://arxiv.org/abs/1906.07251)\] Pose Guided Fashion Image Synthesis Using Deep Generative Model [http://arxiv.org/abs/1906.07251]
+22. \[[22](http://arxiv.org/abs/1905.03703)\] Learning Fashion Compatibility Across Apparel Categories for Outfit Recommendation [http://arxiv.org/abs/1905.03703]
+23. \[[23](http://arxiv.org/abs/2310.11523)\] Group Preference Optimization: Few-Shot Alignment of Large Language Models [http://arxiv.org/abs/2310.11523]
+24. \[[24](http://arxiv.org/abs/1803.09196)\] Learning Type-Aware Embeddings for Fashion Compatibility [http://arxiv.org/abs/1803.09196]
+25. \[[25](http://arxiv.org/abs/1902.01096)\] FiNet: Compatible and Diverse Fashion Image Inpainting [http://arxiv.org/abs/1902.01096]

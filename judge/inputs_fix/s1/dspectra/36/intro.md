@@ -1,0 +1,25 @@
+## Related Works
+
+Deploying large language models (LLMs) on edge devices presents significant challenges due to the limited storage, memory, and power available on such platforms \[[24](http://arxiv.org/abs/2211.10438)\]. Prior work has explored various techniques to address these limitations, including model compression, quantization, and efficient inference strategies. For instance, **Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference** \[[7](http://arxiv.org/abs/1712.05877)\] proposes a quantization scheme that allows inference to be carried out using integer-only arithmetic, improving the tradeoff between accuracy and on-device latency. This work is foundational to many subsequent efforts in reducing the computational footprint of LLMs for edge deployment.
+
+Similarly, **LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale** \[[12](http://arxiv.org/abs/2208.07339)\] introduces a method for performing inference with 8-bit matrix multiplication, significantly reducing memory usage while maintaining performance. This technique has been widely adopted in practical deployments of large models on edge devices. **AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration** \[[16](http://arxiv.org/abs/2306.00978)\] further advances this field by proposing an activation-aware quantization method that preserves model performance while reducing size and improving inference speed. These methods are critical for enabling efficient LLM inference on resource-constrained devices.
+
+Efficient inference is also a focus of **LLM in a flash: Efficient Large Language Model Inference with Limited Memory** \[[6](http://arxiv.org/abs/2312.11514)\], which stores model parameters in flash memory and brings them on demand to DRAM, enabling the execution of models up to twice the size of available DRAM. This approach is particularly relevant for edge devices with limited memory capacity. Additionally, **Efficient Memory Management for Large Language Model Serving with PagedAttention** \[[3](http://arxiv.org/abs/2309.06180)\] introduces a novel attention mechanism inspired by virtual memory techniques, enabling near-zero waste in KV cache memory and flexible sharing across requests, which is essential for high-throughput serving on edge devices.
+
+**SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models** \[[24](http://arxiv.org/abs/2211.10438)\] presents a training-free, accuracy-preserving quantization method that enables 8-bit weight and activation quantization, achieving up to 1.56x speedup and 2x memory reduction. This work is particularly relevant for deploying large models on edge devices with limited resources. **AccLLM: Accelerating Long-Context LLM Inference via Algorithm-Hardware Co-Design** \[[20](http://arxiv.org/abs/2505.03745)\] further extends these ideas by integrating pruning, $\Lambda$-shaped attention, and a novel W2A8KV4 quantization scheme, reducing memory and bandwidth requirements while enabling long-sequence generation.
+
+In addition to algorithmic improvements, **Designing Efficient LLM Accelerators for Edge Devices** \[[9](http://arxiv.org/abs/2408.00462)\] explores FPGA-based accelerators for LLM inference, highlighting their reconfigurability and performance per watt. **FPGA/DNN Co-Design: An Efficient Design Methodology for 1oT Intelligence on the Edge** \[[18](http://arxiv.org/abs/1904.04421)\] proposes a co-design methodology combining bottom-up DNN model search with top-down FPGA accelerator design, achieving significant improvements in accuracy, throughput, and energy efficiency.
+
+These works collectively highlight the importance of algorithm-hardware co-design in enabling efficient LLM inference on edge devices, addressing the critical challenges of memory, latency, and energy consumption.
+
+References:
+
+1. \[[3](http://arxiv.org/abs/2309.06180)\] Efficient Memory Management for Large Language Model Serving with PagedAttention
+2. \[[6](http://arxiv.org/abs/2312.11514)\] LLM in a flash: Efficient Large Language Model Inference with Limited Memory
+3. \[[7](http://arxiv.org/abs/1712.05877)\] Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference
+4. \[[9](http://arxiv.org/abs/2408.00462)\] Designing Efficient LLM Accelerators for Edge Devices
+5. \[[12](http://arxiv.org/abs/2208.07339)\] LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale
+6. \[[16](http://arxiv.org/abs/2306.00978)\] AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration
+7. \[[18](http://arxiv.org/abs/1904.04421)\] FPGA/DNN Co-Design: An Efficient Design Methodology for 1oT Intelligence on the Edge
+8. \[[20](http://arxiv.org/abs/2505.03745)\] AccLLM: Accelerating Long-Context LLM Inference via Algorithm-Hardware Co-Design
+9. \[[24](http://arxiv.org/abs/2211.10438)\] SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models

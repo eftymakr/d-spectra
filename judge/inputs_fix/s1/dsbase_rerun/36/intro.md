@@ -1,0 +1,38 @@
+## Related Works
+
+Deploying Large Language Models (LLMs) on edge devices has garnered significant attention due to its potential to enhance privacy, reduce latency, and improve resource utilization \[[1' 2024-12-13](http://arxiv.org/abs/2412.12178v2)\]. However, the computational and memory demands of LLMs pose substantial challenges for deployment on resource-constrained edge hardware \[[2' 2025-02-19](http://arxiv.org/abs/2502.15816v1)\]. Prior research has explored various strategies to address these challenges, including model compression, quantization, and hardware acceleration \[[3' 2024-02-22](http://arxiv.org/abs/2402.14800v2)\].
+
+Model compression techniques such as pruning and quantization have been widely studied to reduce the size and computational cost of LLMs \[[4' 2024-06-03](http://arxiv.org/abs/2406.01698v3)\]. For instance, activation sparsity methods have been proposed to achieve up to 50% memory and computing reductions with minimal accuracy degradation \[[1' 2024-12-13](http://arxiv.org/abs/2412.12178v2)\]. These methods are orthogonal to existing compression techniques and can be combined to maximize compression while maintaining performance \[[1' 2024-12-13](http://arxiv.org/abs/2412.12178v2)\]. Similarly, low-rank pruning and factorization approaches have been used to reduce the parameter count of large models while preserving their effectiveness \[[24' 2023-06-25](http://arxiv.org/abs/2306.14152v1)\].
+
+Quantization is another critical technique for deploying LLMs on edge devices, as it reduces both memory usage and computational load \[[6' 2022-05-30](http://arxiv.org/abs/2205.15437v2)\]. Mixed-precision quantization, in particular, has been shown to offer better utilization of hardware that supports different bitwidths \[[6' 2022-05-30](http://arxiv.org/abs/2205.15437v2)\]. Recent work has also emphasized the importance of considering the hardware-specific characteristics when designing quantization strategies \[[7' 2024-10-06](http://arxiv.org/abs/2410.04466v4)\]. For example, automatic mixed-precision quantization (AMED) has demonstrated superior performance in balancing accuracy and hardware efficiency \[[6' 2022-05-30](http://arxiv.org/abs/2205.15437v2)\].
+
+Hardware acceleration plays a crucial role in enabling efficient LLM inference on edge devices \[[8' 2024-10-01](http://arxiv.org/abs/2410.00531v1)\]. FPGA-based accelerators, in particular, have been proposed due to their reconfigurability and ability to achieve high throughput with low power consumption \[[5' 2021-10-01](http://arxiv.org/abs/2110.00478v1)\]. Several studies have focused on designing FPGA accelerators tailored for LLM inference, such as SECDA-LLM, which streamlines the design process and improves performance \[[12' 2024-08-01](http://arxiv.org/abs/2408.00462v1)\]. Additionally, the use of hardware-software co-design methodologies has been highlighted as a promising approach to optimize LLM inference on edge platforms \[[9' 2025-04-07](http://arxiv.org/abs/2505.03745v1)\].
+
+Collaborative inference strategies have also emerged as a viable solution for deploying large LLMs on edge devices with limited resources \[[11' 2025-04-11](http://arxiv.org/abs/2504.08242v1)\]. These approaches leverage multiple edge devices to distribute the computational load, thereby reducing latency and improving scalability. For example, TPI-LLM enables efficient inference of 70B-scale models by introducing a sliding window memory scheduler and optimizing communication bottlenecks \[[8' 2024-10-01](http://arxiv.org/abs/2410.00531v1)\]. Similarly, Jupiter introduces a pipelined architecture that enhances the efficiency of both prefill and decoding phases in generative LLMs \[[11' 2025-04-11](http://arxiv.org/abs/2504.08242v1)\].
+
+In summary, the deployment of LLMs on edge devices requires a combination of algorithmic optimizations and hardware innovations. While prior work has made significant strides in these areas, the integration of algorithm-hardware co-design remains a key challenge \[[1' 2024-12-13](http://arxiv.org/abs/2412.12178v2)\]. The CLONE framework proposed in this paper builds upon these advances by introducing a novel algorithm-hardware co-design approach that maximizes the synergistic benefits of both domains \[[1' 2024-12-13](http://arxiv.org/abs/2412.12178v2)\].
+
+1. \[[1' 2024-12-13](http://arxiv.org/abs/2412.12178v2)\] Activation Sparsity Opportunities for Compressing General Large Language Models  
+2. \[[2' 2025-02-19](http://arxiv.org/abs/2502.15816v1)\] GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices  
+3. \[[3' 2024-02-22](http://arxiv.org/abs/2402.14800v2)\] Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models  
+4. \[[4' 2024-06-03](http://arxiv.org/abs/2406.01698v3)\] Low-Rank Prune-And-Factorize for Language Model Compression  
+5. \[[5' 2021-10-01](http://arxiv.org/abs/2110.00478v1)\] SECDA: Efficient Hardware/Software Co-Design of FPGA-based DNN Accelerators for Edge Inference  
+6. \[[6' 2022-05-30](http://arxiv.org/abs/2205.15437v2)\] AMED: Automatic Mixed-Precision Quantization for Edge Devices  
+7. \[[7' 2024-10-06](http://arxiv.org/abs/2410.04466v4)\] Large Language Model Inference Acceleration: A Comprehensive Hardware Perspective  
+8. \[[8' 2024-10-01](http://arxiv.org/abs/2410.00531v1)\] TPI-LLM: Serving 70B-scale LLMs Efficiently on Low-resource Edge Devices  
+9. \[[9' 2025-04-07](http://arxiv.org/abs/2505.03745v1)\] AccLLM: Accelerating Long-Context LLM Inference Via Algorithm-Hardware Co-Design  
+10. \[[10' 2023-02-01](http://arxiv.org/abs/2302.00282v1)\] Xenos: Dataflow-Centric Optimization to Accelerate Model Inference on Edge Devices  
+11. \[[11' 2025-04-11](http://arxiv.org/abs/2504.08242v1)\] Jupiter: Fast and Resource-Efficient Collaborative Inference of Generative LLMs on Edge Devices  
+12. \[[12' 2024-08-01](http://arxiv.org/abs/2408.00462v1)\] Designing Efficient LLM Accelerators for Edge Devices  
+13. \[[13' 2024-02-19](http://arxiv.org/abs/2402.12065v2)\] WKVQuant: Quantizing Weight and Key/Value Cache for Large Language Models Gains More  
+14. \[[14' 2023-05-23](http://arxiv.org/abs/2305.14019v4)\] ChipGPT: How far are we from natural language hardware design  
+15. \[[15' 2023-09-05](http://arxiv.org/abs/2309.02144v1)\] Making Large Language Models Better Reasoners with Alignment  
+16. \[[16' 2024-12-08](http://arxiv.org/abs/2412.05830v1)\] Large Language Models Merging for Enhancing the Link Stealing Attack on Graph Neural Networks  
+17. \[[17' 2024-02-18](http://arxiv.org/abs/2402.11651v2)\] Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents  
+18. \[[18' 2021-04-06](http://arxiv.org/abs/2104.02251v1)\] Being-ahead: Benchmarking and Exploring Accelerators for Hardware-Efficient AI Deployment  
+19. \[[19' 2024-02-05](http://arxiv.org/abs/2402.05964v2)\] A Survey on Transformer Compression  
+20. \[[20' 2022-10-11](http://arxiv.org/abs/2210.05476v2)\] Medha: Microcoded Hardware Accelerator for computing on Encrypted Data  
+21. \[[21' 2018-01-08](http://arxiv.org/abs/1801.06027v2)\] In-RDBMS Hardware Acceleration of Advanced Analytics  
+22. \[[22' 2024-07-01](http://arxiv.org/abs/2407.01505v1)\] Self-Cognition in Large Language Models: An Exploratory Study  
+23. \[[23' 2023-05-05](http://arxiv.org/abs/2305.03715v1)\] Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management  
+24. \[[24' 2023-06-25](http://arxiv.org/abs/2306.14152v1)\] Low-Rank Prune-And-Factorize for Language Model Compression

@@ -1,0 +1,25 @@
+## Related Works
+
+Vision Transformers (ViTs) have emerged as a powerful alternative to convolutional neural networks (CNNs) in computer vision tasks, leveraging the transformer architecture to effectively capture global context \[[2](http://arxiv.org/abs/2405.00314)\]. However, the deployment of ViTs on hardware platforms, particularly FPGAs, remains challenging due to the high computational and memory demands of their non-linear operations, such as Softmax and LayerNorm, which are sensitive to model accuracy \[[1](http://arxiv.org/abs/2211.08110)\]. Existing methods often only exploit parallelism in matrix multiplication operations, leaving complex operations to the CPU, resulting in suboptimal performance due to communication overhead \[[1](http://arxiv.org/abs/2211.08110)\]. 
+
+Several studies have explored hardware-efficient methods for ViT acceleration. HeatViT proposes a hardware-efficient image-adaptive token pruning framework that dynamically identifies and consolidates non-informative tokens, achieving up to 65.3% computation reduction while maintaining high accuracy \[[1](http://arxiv.org/abs/2211.08110)\]. Similarly, ME-ViT introduces a single-load policy to minimize memory traffic, significantly improving memory bandwidth and throughput \[[3](http://arxiv.org/abs/2402.09709)\]. Trio-ViT focuses on post-training quantization and acceleration for efficient ViTs, eliminating the problematic Softmax and integrating linear attention, achieving up to 7.3× DSP efficiency improvements \[[4](http://arxiv.org/abs/2405.03882)\]. 
+
+ViTA is a configurable hardware accelerator designed for resource-constrained edge devices, reducing off-chip memory accesses and achieving nearly 90% hardware utilization efficiency \[[6](http://arxiv.org/abs/2302.09108)\]. ViTCoD introduces a dedicated algorithm and accelerator co-design framework, pruning and polarizing attention maps to reduce attention computations and data movement costs, achieving up to 235.3× speedups over general computing platforms \[[7](http://arxiv.org/abs/2210.09573)\]. SuperViT reduces computational costs by training a single model capable of handling various computational budgets, achieving performance improvements while maintaining hardware efficiency \[[8](http://arxiv.org/abs/2205.11397)\]. 
+
+The VITALITY framework unifies low-rank and sparse approximations for ViT acceleration, using linear Taylor attention to reduce the quadratic cost of attention matrices and improve hardware efficiency \[[10](http://arxiv.org/abs/2211.05109)\]. Evo-ViT introduces a slow-fast token evolution approach, maintaining spatial structure and information flow to accelerate ViTs from the beginning of training \[[11](http://arxiv.org/abs/2108.01390)\]. 
+
+Recent efforts have also focused on data formats to improve hardware efficiency. Microscaling (MX) data formats combine per-block scaling factors with narrow floating-point and integer types, achieving both high memory density and dynamic range \[[13](http://arxiv.org/abs/2307.15517)\]. PEANO-ViT introduces power-efficient approximations for non-linearities like LayerNorm, Softmax, and GELU, reducing resource usage and improving power efficiency \[[15](http://arxiv.org/abs/2406.14854)\]. 
+
+These works collectively highlight the challenges and opportunities in ViT hardware acceleration, particularly in reducing computational and memory demands while maintaining accuracy. The proposed method in this work addresses these challenges by mapping all ViT operations onto FPGAs using the MXInt format, achieving significant speedups and hardware efficiency improvements \[[1](http://arxiv.org/abs/2211.08110)\]. 
+
+1. \[[1](http://arxiv.org/abs/2211.08110)\] HeatViT: Hardware-Efficient Adaptive Token Pruning for Vision Transformers  
+2. \[[2](http://arxiv.org/abs/2405.00314)\] Model Quantization and Hardware Acceleration for Vision Transformers: A Comprehensive Survey  
+3. \[[3](http://arxiv.org/abs/2402.09709)\] ME-ViT: A Single-Load Memory-Efficient FPGA Accelerator for Vision Transformers  
+4. \[[4](http://arxiv.org/abs/2405.03882)\] Trio-ViT: Post-Training Quantization and Acceleration for Softmax-Free Efficient Vision Transformer  
+5. \[[6](http://arxiv.org/abs/2302.09108)\] ViTA: A Vision Transformer Inference Accelerator for Edge Applications  
+6. \[[7](http://arxiv.org/abs/2210.09573)\] ViTCoD: Vision Transformer Acceleration via Dedicated Algorithm and Accelerator Co-Design  
+7. \[[8](http://arxiv.org/abs/2205.11397)\] Super Vision Transformer  
+8. \[[10](http://arxiv.org/abs/2211.05109)\] ViTALiTy: Unifying Low-rank and Sparse Approximation for Vision Transformer Acceleration with a Linear Taylor Attention  
+9. \[[11](http://arxiv.org/abs/2108.01390)\] Evo-ViT: Slow-Fast Token Evolution for Dynamic Vision Transformer  
+10. \[[13](http://arxiv.org/abs/2307.15517)\] A Dataflow Compiler for Efficient LLM Inference using Custom Microscaling Formats  
+11. \[[15](http://arxiv.org/abs/2406.14854)\] PEANO-ViT: Power-Efficient Approximations of Non-Linearities in Vision Transformers
